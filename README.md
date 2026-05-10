@@ -60,12 +60,6 @@ Jika memakai file utama:
 pip install -r requirements.txt
 ```
 
-Jika memakai versi revisi yang sudah mendukung GUI Streamlit:
-
-```bash
-pip install -r requirements_revisi.txt
-```
-
 Library utama yang digunakan:
 
 ```text
@@ -145,13 +139,6 @@ Jalankan:
 ```bash
 streamlit run simulator_gui_streamlit.py
 ```
-
-Jika memakai file versi tertentu, misalnya `simulator_gui_streamlit_v13.py`, jalankan:
-
-```bash
-streamlit run simulator_gui_streamlit_v13.py
-```
-
 ---
 
 ## Mode pada GUI Simulator
