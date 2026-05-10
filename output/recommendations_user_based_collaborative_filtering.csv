@@ -1,0 +1,991 @@
+﻿algorithm,username,rank,track_key,score,track_name,artist_name,release_name,recording_mbid
+User-Based Collaborative Filtering,Fet_,1,mbid::fd125370-5ac9-45eb-86ad-ab99e258404b,0.9358365555115865,Crazy Little Thing Called Love,Queen,Greatest Hits,fd125370-5ac9-45eb-86ad-ab99e258404b
+User-Based Collaborative Filtering,Fet_,2,text::house of asmodeus||richard horvitz james monroe iglehart alex brightman cristina vee brandon rogers jinkx monsoon,0.9358365555115865,House of Asmodeus,"Richard Horvitz, James Monroe Iglehart, Alex Brightman, Cristina Vee, Brandon Rogers & Jinkx Monsoon",Helluva Boss: Season One (Original Soundtrack),
+User-Based Collaborative Filtering,Fet_,3,text::gold||kiiara,0.9358365555115865,Gold,Kiiara,lil kiiwi,
+User-Based Collaborative Filtering,Fet_,4,text::crazy train||ozzy osbourne,0.9358365555115865,Crazy Train,Ozzy Osbourne,Blizzard of Ozz,
+User-Based Collaborative Filtering,Fet_,5,text::ni4ni||vylet pony,0.5910227331741137,NI4NI,Vylet Pony,,
+User-Based Collaborative Filtering,Fet_,6,text::touch fluffy tail||ken ashcorp,0.3826719268395978,Touch Fluffy Tail,Ken Ashcorp,Touch Fluffy Tail,
+User-Based Collaborative Filtering,Fet_,7,text::20 percent cooler||ken ashcorp,0.3394573752977682,20 Percent Cooler,Ken Ashcorp,20 Percent Cooler,
+User-Based Collaborative Filtering,Fet_,8,text::absolute territory||ken ashcorp,0.2855950437057794,Absolute Territory,Ken Ashcorp,Absolute Territory,
+User-Based Collaborative Filtering,Fet_,9,text::||imperial circus dead decadence,0.28204578368905964,血塗られた醜聯に耽る葬ら,Imperial Circus Dead Decadence,狂おしく咲いた凄惨な骸は奏で、愛おしく裂いた少女は聖餐の詞を謳う。,
+User-Based Collaborative Filtering,Fet_,10,text::flow||creo,0.25866387790978496,Flow,Creo,Flow,
+User-Based Collaborative Filtering,HtOW,1,mbid::dc6fcb62-72cd-4936-b60b-7905b3bb5f84,3.1217170701962313,I Have Nothing,Whitney Houston,Dynamic Live,dc6fcb62-72cd-4936-b60b-7905b3bb5f84
+User-Based Collaborative Filtering,HtOW,2,mbid::7029d60c-101f-4c1d-94bd-18f29323a89a,2.728574054187953,No Ordinary Love,Sade,NOW That’s What I Call 40 Years,7029d60c-101f-4c1d-94bd-18f29323a89a
+User-Based Collaborative Filtering,HtOW,3,mbid::41e42ef5-e0e0-4d8f-a439-cd526983c4f6,2.495391387319328,Two Tribes: '93,Frankie Goes to Hollywood,Bang!… The Greatest Hits of Frankie Goes to Hollywood,41e42ef5-e0e0-4d8f-a439-cd526983c4f6
+User-Based Collaborative Filtering,HtOW,4,mbid::c181fb92-5699-43ee-9f6e-c7ddc338aea3,2.3387348195757696,Linger,The Cranberries,Linger,c181fb92-5699-43ee-9f6e-c7ddc338aea3
+User-Based Collaborative Filtering,HtOW,5,mbid::3bbeb4e3-ab6d-460d-bfc5-de49e4251061,2.302123660711284,Zombie,The Cranberries,No Need to Argue,3bbeb4e3-ab6d-460d-bfc5-de49e4251061
+User-Based Collaborative Filtering,HtOW,6,mbid::58d7b39e-e2e3-46d1-b39d-38132c1ade03,2.2988198793151886,Stop Crying Your Heart Out,Oasis,Calling All the Stars,58d7b39e-e2e3-46d1-b39d-38132c1ade03
+User-Based Collaborative Filtering,HtOW,7,mbid::7b315413-f44a-43fc-9900-e70b1bafeca3,2.1454670929677255,Run,Leona Lewis,Run,7b315413-f44a-43fc-9900-e70b1bafeca3
+User-Based Collaborative Filtering,HtOW,8,mbid::8b0ccafc-5ac8-4acf-b841-4f166362dfcb,2.1055521527071446,Can’t Fight This Feeling,REO Speedwagon,The Ballads,8b0ccafc-5ac8-4acf-b841-4f166362dfcb
+User-Based Collaborative Filtering,HtOW,9,mbid::d4249a2f-467a-42c2-acb9-2ba911b12214,2.1022483713110494,Man in the Mirror,Michael Jackson,Number Ones,d4249a2f-467a-42c2-acb9-2ba911b12214
+User-Based Collaborative Filtering,HtOW,10,mbid::5024b11e-6021-4ffd-a212-fe5f8bd00540,2.068940993842659,Yellow,Coldplay,"Y-100: Sonic Sessions, Volume 5",5024b11e-6021-4ffd-a212-fe5f8bd00540
+User-Based Collaborative Filtering,Sky',1,text::new adventure||pascal michael stiefel,0.3357976772665573,New Adventure,Pascal Michael Stiefel,A Hat In Time OST,
+User-Based Collaborative Filtering,Sky',2,text::into it||chase atlantic,0.3357976772665573,Into It,Chase Atlantic,Chase Atlantic,
+User-Based Collaborative Filtering,Sky',3,mbid::0e8e182d-8d7d-4510-8e5a-365b673f400b,0.3357976772665573,Shadow,Kesha,High Road,0e8e182d-8d7d-4510-8e5a-365b673f400b
+User-Based Collaborative Filtering,Sky',4,text::be kind with halsey||marshmello halsey,0.3357976772665573,Be Kind (with Halsey),"Marshmello, Halsey",Be Kind (with Halsey),
+User-Based Collaborative Filtering,Sky',5,text::crazy chicks||ken ashcorp,0.3357976772665573,Crazy Chicks,Ken Ashcorp,Crazy Chicks,
+User-Based Collaborative Filtering,Sky',6,text::are you smiling yet||artikal sound system,0.33000855311161476,Are You Smiling Yet?,Artikal Sound System,Are You Smiling Yet?,
+User-Based Collaborative Filtering,Sky',7,text::luck s last luster||yves jarvis,0.33000855311161476,Luck's Last Luster,Yves Jarvis,All Cylinders,
+User-Based Collaborative Filtering,Sky',8,text::spring hall convert||deerhunter,0.33000855311161476,Spring Hall Convert,Deerhunter,Cryptograms,
+User-Based Collaborative Filtering,Sky',9,text::better off alone pt iii||alan walker dash berlin vikkstar,0.33000855311161476,"Better Off (Alone, Pt. III)","Alan Walker, Dash Berlin, Vikkstar",Walkerworld,
+User-Based Collaborative Filtering,Sky',10,text::someone you loved||lewis capaldi,0.33000855311161476,Someone You Loved,Lewis Capaldi,Divinely Uninspired to a Hellish Extent,
+User-Based Collaborative Filtering,UbdU,1,mbid::65c4288d-e4ee-4006-bb6d-22b17c712657,0.33555745842275014,神樹,华晨宇,新世界,65c4288d-e4ee-4006-bb6d-22b17c712657
+User-Based Collaborative Filtering,UbdU,2,text::||city girls,0.33319414781247836,城市少女,City Girls,拉手,
+User-Based Collaborative Filtering,UbdU,3,text::just like a baby||sly the family stone,0.33319414781247836,Just Like a Baby,Sly & The Family Stone,There's a Riot Goin' On,
+User-Based Collaborative Filtering,UbdU,4,text::kannukkul kannai||a r rahman,0.33319414781247836,Kannukkul Kannai,A.R. Rahman,Vinnaithaandi Varuvaayaa (Original Motion Picture Soundtrack),
+User-Based Collaborative Filtering,UbdU,5,text::nilamay poru nilamy||shankar mahadevan,0.33319414781247836,Nilamay Poru Nilamy,Shankar Mahadevan,Rhythm*,
+User-Based Collaborative Filtering,UbdU,6,mbid::7b9d5494-2c08-49cb-a0c0-7d86f825c51c,0.33319414781247836,Outerbody,Sidewalks and Skeletons,Exorcism,7b9d5494-2c08-49cb-a0c0-7d86f825c51c
+User-Based Collaborative Filtering,UbdU,7,text::vendetta||iceage,0.3329007330159042,Vendetta,Iceage,Seek Shelter,
+User-Based Collaborative Filtering,UbdU,8,text::iceheart||yung lean,0.3329007330159042,Iceheart,Yung Lean,Starz,
+User-Based Collaborative Filtering,UbdU,9,text::je t aime||vald,0.3329007330159042,Je t'aime,Vald,Vald - Agartha - Screwed and Chopped,
+User-Based Collaborative Filtering,UbdU,10,mbid::65d1200f-43b8-43d8-8870-25fc0fad9fce,0.3329007330159042,1 PM,"片岡真央, 朝日温子 & 戸高一生",Animal Crossing: New Leaf,65d1200f-43b8-43d8-8870-25fc0fad9fce
+User-Based Collaborative Filtering,Uxorious,1,text::the stench of burning death||repulsion,0.5006187418280145,The Stench of Burning Death,Repulsion,Horrified,
+User-Based Collaborative Filtering,Uxorious,2,text::elizabeth||ghost,0.4927371946736972,Elizabeth,Ghost,Opus Eponymous,
+User-Based Collaborative Filtering,Uxorious,3,text::object oriented||grind bot,0.4927371946736972,Object.Oriented,GRIND.bot,object.Oriented,
+User-Based Collaborative Filtering,Uxorious,4,mbid::c51b0db6-7709-4347-a44a-297adeca0afa,0.4927371946736972,Cupid (Twin ver.),FIFTY FIFTY,The Beginning,c51b0db6-7709-4347-a44a-297adeca0afa
+User-Based Collaborative Filtering,Uxorious,5,mbid::97bd1ca8-1349-4fe4-a94d-1c096a63fbd0,0.4927371946736972,History,One Direction,Made in the A.M.,97bd1ca8-1349-4fe4-a94d-1c096a63fbd0
+User-Based Collaborative Filtering,Uxorious,6,text::d n a||25,0.4855531364963777,D/N/A,25時、ナイトコドで。,余花にみとれて/D/N/A,
+User-Based Collaborative Filtering,Uxorious,7,text::yaar azhaippadhu from maara||m ghibran sid sriram,0.4855531364963777,"Yaar Azhaippadhu (From ""Maara"")","M. Ghibran, Sid Sriram","Yaar Azhaippadhu (From ""Maara"")",
+User-Based Collaborative Filtering,Uxorious,8,mbid::5d211d02-e372-4804-8219-c225a9b5b5ec,0.4855531364963777,30 Minutes,t.A.T.u.,200 km/h in the Wrong Lane,5d211d02-e372-4804-8219-c225a9b5b5ec
+User-Based Collaborative Filtering,Uxorious,9,text::sajin no kanata e||revo yuki kajiura kaori oda yuuki yoshida 1 3 remi wakana ootaki keiko kubota yuriko kaida ike nelson,0.4855531364963777,Sajin no kanata e...,"Revo, Yuki Kajiura, Kaori Oda, Yuuki Yoshida (1, 3), REMI, Wakana Ootaki, Keiko Kubota, Yuriko Kaida, Ike Nelson",Dream Port,
+User-Based Collaborative Filtering,Uxorious,10,text::fascinaci n||carlos rivera mario domm,0.4855531364963777,Fascinación,Carlos Rivera • Mario Domm,El Hubiera No Existe,
+User-Based Collaborative Filtering,Xaw,1,text::scattered faith||,0.3379056847801826,Scattered Faith,黒皇帝,Scattered Faith,
+User-Based Collaborative Filtering,Xaw,2,text::just like a baby||sly the family stone,0.3355668482409381,Just Like a Baby,Sly & The Family Stone,There's a Riot Goin' On,
+User-Based Collaborative Filtering,Xaw,3,text::echoes of the eye||jsolo,0.3355668482409381,Echoes of The Eye,Jsolo,Outer Wilds,
+User-Based Collaborative Filtering,Xaw,4,text::anbe anbe||osho venkat,0.3355668482409381,Anbe Anbe,Osho Venkat,Mr. Housekeeping (Original Motion Picture Soundtrack),
+User-Based Collaborative Filtering,Xaw,5,text::what do you do for money honey||ac dc,0.3355668482409381,What Do You Do For Money Honey,AC-DC,Back In Black,
+User-Based Collaborative Filtering,Xaw,6,text::a lot can happen||parannoul,0.33185966261711153,A Lot Can Happen,Parannoul,Sky Hundred,
+User-Based Collaborative Filtering,Xaw,7,text::talk to me||jill scott,0.33185966261711153,Talk to Me,Jill Scott,Beautifully Human: Words and Sounds Vol. 2,
+User-Based Collaborative Filtering,Xaw,8,text::intro||the xx,0.33185966261711153,Intro,The xx,xx,
+User-Based Collaborative Filtering,Xaw,9,mbid::21937b01-2421-4e09-8163-0fdd219b1051,0.33185966261711153,Perfect,Selena Gomez,Revival,21937b01-2421-4e09-8163-0fdd219b1051
+User-Based Collaborative Filtering,Xaw,10,text::te vas||pantoja,0.33185966261711153,Te Vas,Pantoja,Tan Difícil de Entender,
+User-Based Collaborative Filtering,dummy_user_1,1,mbid::b40bca50-273f-488f-811c-a37857916c3f,3.0450352649195254,Manchild,Sabrina Carpenter,Man’s Best Friend,b40bca50-273f-488f-811c-a37857916c3f
+User-Based Collaborative Filtering,dummy_user_1,2,mbid::5b1c893a-16da-4e3d-b9b7-6cc57afc360c,2.768836810745033,Dracula,Tame Impala,Deadbeat,5b1c893a-16da-4e3d-b9b7-6cc57afc360c
+User-Based Collaborative Filtering,dummy_user_1,3,mbid::e33b0965-9031-496e-814e-fe498d061bca,2.71630051313178,Bed Chem,Sabrina Carpenter,Short n’ Sweet,e33b0965-9031-496e-814e-fe498d061bca
+User-Based Collaborative Filtering,dummy_user_1,4,mbid::3e48bced-3faa-441a-beaa-1bf24a9201b2,2.677182789219908,Never Gonna Give You Up,Rick Astley,Ultimate Collection,3e48bced-3faa-441a-beaa-1bf24a9201b2
+User-Based Collaborative Filtering,dummy_user_1,5,mbid::28b3c503-a01c-40a9-acff-bfc12f07e194,2.475126257366123,Please Please Please,Sabrina Carpenter,Short n’ Sweet,28b3c503-a01c-40a9-acff-bfc12f07e194
+User-Based Collaborative Filtering,dummy_user_1,6,mbid::c26df55a-f46f-4121-9206-841eea9797a7,2.3484480374321626,Cumin’ Atcha Live,Tesla,"Grand Theft Auto: Vice City, Volume 1: V‐Rock",c26df55a-f46f-4121-9206-841eea9797a7
+User-Based Collaborative Filtering,dummy_user_1,7,text::killer queen||queen,1.6868850083536353,Killer Queen,Queen,Greatest Hits,
+User-Based Collaborative Filtering,dummy_user_1,8,mbid::d94ed20c-e412-4392-aa3b-0d777dc068f8,1.6868850083536353,Not Gonna Get Us,t.A.T.u.,200 km/h in the Wrong Lane,d94ed20c-e412-4392-aa3b-0d777dc068f8
+User-Based Collaborative Filtering,dummy_user_1,9,mbid::5c2ac9aa-8d8a-4c77-a284-29cfc27d110c,1.6868850083536353,Yankee Rose,David Lee Roth,"Grand Theft Auto: Vice City, Volume 1: V‐Rock",5c2ac9aa-8d8a-4c77-a284-29cfc27d110c
+User-Based Collaborative Filtering,dummy_user_1,10,mbid::d3b22f15-102c-4f73-968d-eb70df8a4e7c,1.3756623557703078,Cum On Feel the Noize,Quiet Riot,"Grand Theft Auto: Vice City, Volume 1: V‐Rock",d3b22f15-102c-4f73-968d-eb70df8a4e7c
+User-Based Collaborative Filtering,dummy_user_10,1,text::i thi n b ng chidori remix||chidori remix,2.337972573964852,ĐẠI THIÊN BỒNG - CHIDORI REMIX,CHIDORI REMIX,,
+User-Based Collaborative Filtering,dummy_user_10,2,text::hyp3rlaps3 re one||hyp3rlaps3,1.6666042802636158,HYP3RLAPS3 - Re: One,Hyp3rLaps3,,
+User-Based Collaborative Filtering,dummy_user_10,3,text::heavenly jumpstyle slowed||innxcence twxny sxilwix,1.34615720036445,HEAVENLY JUMPSTYLE (Slowed),"INNXCENCE, TWXNY, & Sxilwix",,
+User-Based Collaborative Filtering,dummy_user_10,4,text::tr c xinh ciray remix minh v ng m4u ft vi t||minh vuong m4u viet nh vi t,1.3427365874024726,Trúc Xinh (Ciray Remix) - Minh Vương M4U ft. Việt,Minh Vuong M4U & VIET. / Như Việt,,
+User-Based Collaborative Filtering,dummy_user_10,5,text::fairy tail remix instrumental||quang nh t topic,1.0222895075033065,Fairy Tail (Remix) (Instrumental),Quang Nhật - Topic,,
+User-Based Collaborative Filtering,dummy_user_10,6,text::tiao lou ji jumping machine swave emercy remix||lbi,0.9952359865623795,Tiao Lou Ji 跳楼机 Jumping Machine (Swave Emercy Remix),LBI利比,,
+User-Based Collaborative Filtering,dummy_user_10,7,text::astronomia thom ares remix 2023||tony igy,0.9952359865623795,Astronomia (Thom Ares Remix) 2023,Tony Igy,,
+User-Based Collaborative Filtering,dummy_user_10,8,text::stamp on the ground||nightcore,0.9952359865623795,Stamp On The Ground,Nightcore,,
+User-Based Collaborative Filtering,dummy_user_10,9,text::ba fang lai cai krusen remix||skai isyourgod,0.9952359865623795,八方來財 Ba Fang Lai Cai (Krusen Remix),攬佬 SKAI ISYOURGOD,,
+User-Based Collaborative Filtering,dummy_user_10,10,text::holding out for a hero official hd video||bonnie tyler,0.9952359865623795,Holding Out For A Hero (Official HD Video),Bonnie Tyler,,
+User-Based Collaborative Filtering,dummy_user_11,1,text::fuck the system||system of a down,3.3245324165328713,Fuck the System,System of a Down,Steal This Album!,
+User-Based Collaborative Filtering,dummy_user_11,2,text::bibbidiba||hoshimachi suisei,1.51137553296348,BIBBIDIBA,Hoshimachi Suisei,SHINSEI MOKUROKU,
+User-Based Collaborative Filtering,dummy_user_11,3,text::cigaro||system of a down,1.0266570005835751,Cigaro,System of a Down,Mezmerize,
+User-Based Collaborative Filtering,dummy_user_11,4,text::my generation||limp bizkit,0.995844884079499,My Generation,Limp Bizkit,Greatest Hitz,
+User-Based Collaborative Filtering,dummy_user_11,5,text::no more||disturbed,0.995844884079499,No More,Disturbed,Evolution (Deluxe),
+User-Based Collaborative Filtering,dummy_user_11,6,text::nestling heartache||tomohiko togashi,0.995844884079499,Nestling Heartache,Tomohiko Togashi,AD:TRANCE 8,
+User-Based Collaborative Filtering,dummy_user_11,7,text::diabolical incantation chaotic ver||,0.995844884079499,Diabolical Incantation (Chaotic Ver.),寺山 善也,Devil May Cry 5 (Original Soundtrack),
+User-Based Collaborative Filtering,dummy_user_11,8,text::collective consciousness maniac agenda mix||jamie christopherson,0.995844884079499,Collective Consciousness (Maniac Agenda Mix),Jamie Christopherson,Metal Gear Rising: Revengeance: Vocal Tracks,
+User-Based Collaborative Filtering,dummy_user_11,9,text::here we are||breaking benjamin,0.995844884079499,Here We Are,Breaking Benjamin,Phobia (Explicit Version),
+User-Based Collaborative Filtering,dummy_user_11,10,text::class trial revival edition||masafumi takada,0.995844884079499,Class Trial Revival Edition,Masafumi Takada,Danganronpa V3: Killing Harmony O.S.T. BLACK,
+User-Based Collaborative Filtering,dummy_user_12,1,text::violence||yung lean,2.0461095068766584,Violence,Yung Lean,Starz,
+User-Based Collaborative Filtering,dummy_user_12,2,text::pile no pile pile||brave little abacus,1.9749314459786103,Pile! No Pile! Pile!,Brave Little Abacus,Just Got Back from the Discomfort We're Alright,
+User-Based Collaborative Filtering,dummy_user_12,3,text::yxguden||evian christ bladee,1.7347993408111801,Yxguden,"Evian Christ, Bladee",Revanchist,
+User-Based Collaborative Filtering,dummy_user_12,4,text::starz||yung lean ariel pink,1.6665617525973284,Starz,"Yung Lean, Ariel Pink",Starz,
+User-Based Collaborative Filtering,dummy_user_12,5,text::right now feat pi erre bourne||playboi carti pi erre bourne,1.6665617525973284,Right Now (feat. Pi'erre Bourne),"Playboi Carti, Pi’erre Bourne",Die Lit,
+User-Based Collaborative Filtering,dummy_user_12,6,text::dullscythe||porter robinson,1.364073004584439,dullscythe,Porter Robinson,Nurture,
+User-Based Collaborative Filtering,dummy_user_12,7,text::foreign||playboi carti,1.3611325319002427,Foreign,Playboi Carti,Die Lit,
+User-Based Collaborative Filtering,dummy_user_12,8,text::bald remix||jpegmafia denzel curry,1.3611325319002427,BALD! REMIX,"JPEGMAFIA, Denzel Curry",LP!,
+User-Based Collaborative Filtering,dummy_user_12,9,text::vititus||aesop rock,1.3581920592160464,Vititus,Aesop Rock,Integrated Tech Solutions,
+User-Based Collaborative Filtering,dummy_user_12,10,text::solid gold||aesop rock,1.055703311203157,Solid Gold,Aesop Rock,Integrated Tech Solutions,
+User-Based Collaborative Filtering,dummy_user_13,1,text::nevada slowed reverb||vicetone,4.988985797461352,Nevada (slowed + reverb),Vicetone,,
+User-Based Collaborative Filtering,dummy_user_13,2,text::egoist all alone with you music video||egoist,2.669317116449522,EGOIST『All Alone With You』Music Video,Egoist,,
+User-Based Collaborative Filtering,dummy_user_13,3,text::moon sun||xomu,1.9879640363618176,Moon & Sun,Xomu,,
+User-Based Collaborative Filtering,dummy_user_13,4,text::garnidelia mirai sls piano cover||slsmusic,1.364969991713655,GARNiDELiA - Mirai - SLS Piano Cover,SLSMusic,,
+User-Based Collaborative Filtering,dummy_user_13,5,text::tr c xinh ciray remix minh v ng m4u ft vi t||minh vuong m4u viet nh vi t,1.3245547470617962,Trúc Xinh (Ciray Remix) - Minh Vương M4U ft. Việt,Minh Vuong M4U & VIET. / Như Việt,,
+User-Based Collaborative Filtering,dummy_user_13,6,text::fairy tail remix instrumental||quang nh t topic,1.013057724737715,Fairy Tail (Remix) (Instrumental),Quang Nhật - Topic,,
+User-Based Collaborative Filtering,dummy_user_13,7,text::kickcheeze presents 4theculture live cin saigon vietnam 2025||kickcheeze,0.9939820181809088,KICKCHEEZE PRESENTS #4THECULTURE LIVE @ CINÉ SAIGON VIETNAM 2025,Kickcheeze,,
+User-Based Collaborative Filtering,dummy_user_13,8,text::i m good blue||david guetta bebe rexha,0.9939820181809088,I'm Good (Blue),David Guetta & Bebe Rexha,I’m Good (Blue),
+User-Based Collaborative Filtering,dummy_user_13,9,text::my life is a party rio remix low quality||italobrothers,0.9939820181809088,My Life Is A Party (RIO Remix) (low quality),Italobrothers,,
+User-Based Collaborative Filtering,dummy_user_13,10,text::my life is a party official video hd||italobrothers,0.9939820181809088,My Life Is A Party (Official Video HD),Italobrothers,,
+User-Based Collaborative Filtering,dummy_user_14,1,text::on that fateful night||evan call,2.773402049174356,On That Fateful Night,Evan Call,VIOLET EVERGARDEN: Echo Through Eternity,
+User-Based Collaborative Filtering,dummy_user_14,2,text::libera pt i saturnine spheres||ne obliviscaris,1.8489346994495706,"Libera, Pt. I: Saturnine Spheres",Ne Obliviscaris,Urn,
+User-Based Collaborative Filtering,dummy_user_14,3,text::sympathy||kitri,1.8489346994495706,Sympathy,Kitri,Hikare Inochi,
+User-Based Collaborative Filtering,dummy_user_14,4,text::cry baby||official hige dandism,1.8489346994495706,Cry Baby,Official HIGE DANdism,Editorial,
+User-Based Collaborative Filtering,dummy_user_14,5,text::i f||release hallucination,0.9833336845164428,I.F.,Release Hallucination,Imperfection of Imaginary Number,
+User-Based Collaborative Filtering,dummy_user_14,6,text::circle of serpents||extortionist,0.9244673497247853,Circle of Serpents,Extortionist,Self Titled,
+User-Based Collaborative Filtering,dummy_user_14,7,text::clown||korn,0.9244673497247853,Clown,Korn,Korn,
+User-Based Collaborative Filtering,dummy_user_14,8,text::collision wall||umek,0.9244673497247853,Collision Wall,UMEK,Collision Wall,
+User-Based Collaborative Filtering,dummy_user_14,9,text::descending||sleep token,0.9244673497247853,Descending,Sleep Token,This Place Will Become Your Tomb,
+User-Based Collaborative Filtering,dummy_user_14,10,text::barrenschat||bones grayera,0.9244673497247853,BarrensChat,"BONES, grayera",WITHERED,
+User-Based Collaborative Filtering,dummy_user_15,1,text::no sound but the wind||editors,1.4432470542653713,No Sound but the Wind,Editors,The Twilight Saga: New Moon: Original Motion Picture Soundtrack,
+User-Based Collaborative Filtering,dummy_user_15,2,text::wolf||aliceband,1.2487760793424836,Wolf,AlicebanD,Aliceband,
+User-Based Collaborative Filtering,dummy_user_15,3,text::walking the streets of a former hell||zun,1.24254206688995,Walking the Streets of a Former Hell,ZUN,Touhou Chireiden ~ Subterranean Animism Original Soundtrack,
+User-Based Collaborative Filtering,dummy_user_15,4,text::ending theme||nobuo uematsu,0.9999999999996859,Ending Theme,Nobuo Uematsu,Final Fantasy Pixel Remaster Soundtrack,
+User-Based Collaborative Filtering,dummy_user_15,5,text::body and soul||the benny goodman trio,0.9999999999996859,Body and Soul,The Benny Goodman Trio,"The Smithsonian Collection of Classic Jazz, Volume 2",
+User-Based Collaborative Filtering,dummy_user_15,6,text::silly go round||fictionjunction yuuka,0.9999999999996859,Silly-Go-Round,FictionJunction YUUKA,.hack//Link GAME MUSIC O.S.T.,
+User-Based Collaborative Filtering,dummy_user_15,7,text::the arrival of baby harry||john williams,0.9999999999996859,The Arrival of Baby Harry,John Williams,Harry Potter and the Philosopher’s Stone,
+User-Based Collaborative Filtering,dummy_user_15,8,text::beginning 2||c418,0.9999999999996859,Beginning 2,C418,Minecraft – Volume Beta,
+User-Based Collaborative Filtering,dummy_user_15,9,mbid::4673c288-d037-4f65-805f-adfe24848b34,0.9999999999996859,A Fight to the Death,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),4673c288-d037-4f65-805f-adfe24848b34
+User-Based Collaborative Filtering,dummy_user_15,10,text::flip||tsutchie,0.9999999999996859,flip,Tsutchie,samurai champloo music record: playlist,
+User-Based Collaborative Filtering,dummy_user_16,1,text::lonely day||system of a down,2.269151960753841,Lonely Day,System of a Down,Hypnotize,
+User-Based Collaborative Filtering,dummy_user_16,2,text::n guns||system of a down,2.265910561068428,Nüguns,System of a Down,Steal This Album!,
+User-Based Collaborative Filtering,dummy_user_16,3,text::a d d american dream denial||system of a down,2.033869791603136,A.D.D. (American Dream Denial),System of a Down,Steal This Album!,
+User-Based Collaborative Filtering,dummy_user_16,4,text::chic n stu||system of a down,1.5151884482820954,Chic 'N' Stu,System of a Down,Steal This Album!,
+User-Based Collaborative Filtering,dummy_user_16,5,text::question||system of a down,1.5116875072740896,Question!,System of a Down,Mezmerize,
+User-Based Collaborative Filtering,dummy_user_16,6,text::xion||hoshimachi suisei,1.5116875072740896,XION,Hoshimachi Suisei,SHINSEI MOKUROKU,
+User-Based Collaborative Filtering,dummy_user_16,7,text::awake||hoshimachi suisei,1.0411231689726812,AWAKE,Hoshimachi Suisei,SHINSEI MOKUROKU,
+User-Based Collaborative Filtering,dummy_user_16,8,text::perestroika 2004 zangief||k shi,0.9930061639530485,perestroika 2004 / ZANGIEF,k-shi,Diverse VS CAPCOM,
+User-Based Collaborative Filtering,dummy_user_16,9,text::frozen fingers||musicarus,0.9930061639530485,Frozen Fingers,MusIcarus,AD:HOUSE Winter 4,
+User-Based Collaborative Filtering,dummy_user_16,10,text::concentration chun li||k shi,0.9930061639530485,concentration / CHUN-LI,k-shi,Diverse VS CAPCOM,
+User-Based Collaborative Filtering,dummy_user_17,1,text::cats on mars||gabriela robin,1.6173785721641245,Cats on Mars,Gabriela Robin,COWBOY BEBOP Original Soundtrack 2 No Disc,
+User-Based Collaborative Filtering,dummy_user_17,2,text::radiator||acoustic guitar,1.4536832041929495,Radiator,Acoustic Guitar,"The Best Jazz Audiophile Recommended, Volume 5",
+User-Based Collaborative Filtering,dummy_user_17,3,text::arabian dream||yoko shimomura,1.258208244529054,Arabian Dream,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+User-Based Collaborative Filtering,dummy_user_17,4,mbid::3a90ffeb-cafe-4f67-b60d-91e927b45fb2,1.2495603250288831,Shampoodle,"片岡真央, 朝日温子 & 戸高一生",Animal Crossing: New Leaf,3a90ffeb-cafe-4f67-b60d-91e927b45fb2
+User-Based Collaborative Filtering,dummy_user_17,5,text::harvest festival thanksgiving||,1.2434050638290641,Harvest Festival (Thanksgiving),"片岡真央, 朝日温子 & 戸高一生",Animal Crossing: New Leaf,
+User-Based Collaborative Filtering,dummy_user_17,6,text::bella s lullaby||carter burwell,1.2325839140361528,Bella’s Lullaby,Carter Burwell,Twilight: Original Motion Picture Soundtrack,
+User-Based Collaborative Filtering,dummy_user_17,7,mbid::791604a4-8c28-4438-8765-ac964c02193f,0.999999999999678,Reconciliation,The Track Team,Avatar: The Last Airbender Soundtrack,791604a4-8c28-4438-8765-ac964c02193f
+User-Based Collaborative Filtering,dummy_user_17,8,text::deaf to all but the song||zun,0.999999999999678,Deaf to All but the Song,ZUN,Touhou Eiyashou ~ Imperishable Night Original Soundtrack,
+User-Based Collaborative Filtering,dummy_user_17,9,text::the singing sea||tulivu donna cumberbatch,0.999999999999678,The Singing Sea,Tulivu-Donna Cumberbatch,COWBOY BEBOP Original Soundtrack 2 No Disc,
+User-Based Collaborative Filtering,dummy_user_17,10,text::shuumatsu no yonkishi||elements garden,0.999999999999678,Shuumatsu no Yonkishi,Elements Garden,Senki Zesshou Symphogear GX Original Soundtrack,
+User-Based Collaborative Filtering,dummy_user_18,1,text::impending diabolical conquest||incantation,2.0452654505423857,Impending Diabolical Conquest,Incantation,Diabolical Conquest,
+User-Based Collaborative Filtering,dummy_user_18,2,text::chainsaw dismemberment live in holland feb 3 2002||mortician,1.6309278182658302,"Chainsaw Dismemberment - Live in Holland Feb 3, 2002",Mortician,Zombie Massacre Live,
+User-Based Collaborative Filtering,dummy_user_18,3,text::at mournings twilight||immolation,1.6309278182658302,At Mournings Twilight,Immolation,Harnessing Ruin,
+User-Based Collaborative Filtering,dummy_user_18,4,text::burn with jesus||immolation,1.3515034416684635,Burn With Jesus,Immolation,Here In After,
+User-Based Collaborative Filtering,dummy_user_18,5,text::those left behind||immolation,1.3515034416684635,Those Left Behind,Immolation,Dawn Of Possession,
+User-Based Collaborative Filtering,dummy_user_18,6,text::nocturnal dominium||incantation,1.3515034416684635,Nocturnal Dominium,Incantation,Upon the Throne of Apocalypse (Reissue),
+User-Based Collaborative Filtering,dummy_user_18,7,text::spoils 1994 spoils demo||primitive brutality,1.3515034416684635,Spoils - 1994 Spoils Demo,Primitive Brutality,Ten Years,
+User-Based Collaborative Filtering,dummy_user_18,8,text::grotesque laceration of mortified flesh||general surgery,1.3154828655890822,Grotesque Laceration of Mortified Flesh,General Surgery,Necrology - Reissue,
+User-Based Collaborative Filtering,dummy_user_18,9,text::dawn of possession||immolation,1.072079065071097,Dawn of Possession,Immolation,Dawn Of Possession,
+User-Based Collaborative Filtering,dummy_user_18,10,text::mindlock 1999 xenomorph demo||primitive brutality,1.0360584889917157,Mindlock - 1999 Xenomorph Demo,Primitive Brutality,Ten Years,
+User-Based Collaborative Filtering,dummy_user_19,1,text::crazy train||ozzy osbourne,1.2538142174701077,Crazy Train,Ozzy Osbourne,Blizzard of Ozz,
+User-Based Collaborative Filtering,dummy_user_19,2,text::purple haze||jimi hendrix,1.0729481705939055,Purple Haze,Jimi Hendrix,The Ultimate Experience,
+User-Based Collaborative Filtering,dummy_user_19,3,text::heart of gold||johnny cash,0.9999999999996428,Heart Of Gold,Johnny Cash,Unearthed,
+User-Based Collaborative Filtering,dummy_user_19,4,text::forevermore||whitesnake,0.9999999999996428,ForeverMore,Whitesnake,The Rock Album,
+User-Based Collaborative Filtering,dummy_user_19,5,text::turn up the radio||autograph,0.9999999999996428,Turn Up the Radio,Autograph,"Grand Theft Auto: Vice City, Volume 1: V-Rock",
+User-Based Collaborative Filtering,dummy_user_19,6,text::paint it black||the rolling stones,0.9999999999996428,Paint It Black,The Rolling Stones,Aftermath,
+User-Based Collaborative Filtering,dummy_user_19,7,text::delia s gone||johnny cash,0.9999999999996428,Delia’s Gone,Johnny Cash,Unearthed,
+User-Based Collaborative Filtering,dummy_user_19,8,text::iron man||black sabbath,0.876791676133039,Iron Man,Black Sabbath,Paranoid,
+User-Based Collaborative Filtering,dummy_user_19,9,text::get rhythm||johnny cash,0.8180749914677959,Get Rhythm,Johnny Cash,The Survivors,
+User-Based Collaborative Filtering,dummy_user_19,10,text::iron fist live at sala aqualung madrid 1st june 1995||mot rhead,0.8180749914677959,"Iron Fist (Live At Sala Aqualung, Madrid, 1St June 1995)",Motörhead,The Löst Tapes - The Collection (Vol. 1-5),
+User-Based Collaborative Filtering,dummy_user_2,1,text::witchcraft||king gizzard the lizard wizard,1.8056044984741235,Witchcraft,King Gizzard & The Lizard Wizard,"PetroDragonic Apocalypse; or, Dawn of Eternal Night: An Annihilation of Planet Earth and the Beginning of Merciless Damnation",
+User-Based Collaborative Filtering,dummy_user_2,2,text::please||tomora aurora tom rowlands,1.5119205470424621,PLEASE,"TOMORA, AURORA, Tom Rowlands",COME CLOSER,
+User-Based Collaborative Filtering,dummy_user_2,3,text::when the fires come||kero kero bonito,1.4923292443160547,When the Fires Come,Kero Kero Bonito,Civilisation,
+User-Based Collaborative Filtering,dummy_user_2,4,text::field of vision live in lithuania 25||bootleg gizzard,1.2873685723909447,Field of Vision (Live in Lithuania '25),bootleg gizzard,Live in Lithuania '25,
+User-Based Collaborative Filtering,dummy_user_2,5,text::horology||king gizzard the lizard wizard,1.2873685723909447,Horology,King Gizzard & The Lizard Wizard,Polygondwanaland,
+User-Based Collaborative Filtering,dummy_user_2,6,text::painless||parannoul,1.2839918509676136,Painless,Parannoul,Sky Hundred,
+User-Based Collaborative Filtering,dummy_user_2,7,text::nuclear fusion||king gizzard the lizard wizard,1.2839918509676136,Nuclear Fusion,King Gizzard & The Lizard Wizard,Flying Microtonal Banana,
+User-Based Collaborative Filtering,dummy_user_2,8,text::the moon cave feat asha puthli bobby womack dave jolicoeur jalen ngonda||gorillaz,1.2677772696645375,"The Moon Cave (feat. Asha Puthli, Bobby Womack, Dave Jolicoeur & Jalen Ngonda)",Gorillaz,The Mountain,
+User-Based Collaborative Filtering,dummy_user_2,9,text::eat men eat||black midi,1.0594398763160964,Eat Men Eat,black midi,Hellfire,
+User-Based Collaborative Filtering,dummy_user_2,10,text::flyway||kero kero bonito,1.0432252950130203,Flyway,Kero Kero Bonito,Time 'n' Place,
+User-Based Collaborative Filtering,dummy_user_20,1,mbid::6aa82417-e992-4af5-a3ca-70a704d02a3d,2.6705672484582395,Busy Woman,Sabrina Carpenter,Short n’ Sweet,6aa82417-e992-4af5-a3ca-70a704d02a3d
+User-Based Collaborative Filtering,dummy_user_20,2,mbid::60d6e0f2-1306-410e-9657-9ea52fa84151,1.9788595959102941,New Jeans,NewJeans,Get Up,60d6e0f2-1306-410e-9657-9ea52fa84151
+User-Based Collaborative Filtering,dummy_user_20,3,mbid::e402f9c9-e35d-4374-b95a-07ce0a5e37d6,1.65661915617544,Honeymoon Avenue,Ariana Grande,Yours Truly (tenth anniversary),e402f9c9-e35d-4374-b95a-07ce0a5e37d6
+User-Based Collaborative Filtering,dummy_user_20,4,mbid::a40b893c-553a-4198-8ca2-d27fc23692c6,1.4061237838464749,A Bar Song (Tipsy),Shaboozey,"Where I’ve Been, isn’t Where I’m Going",a40b893c-553a-4198-8ca2-d27fc23692c6
+User-Based Collaborative Filtering,dummy_user_20,5,mbid::b6df9d04-2303-4ec7-a416-367b06a026cb,1.38341530509589,Sunflower (Spider‐Man: Into the Spider‐Verse),Post Malone & Swae Lee,Sunflower (Spider‐Man: Into the Spider‐Verse),b6df9d04-2303-4ec7-a416-367b06a026cb
+User-Based Collaborative Filtering,dummy_user_20,6,text::grenade||bruno mars,1.3588970107682379,Grenade,Bruno Mars,Doo-Wops & Hooligans,
+User-Based Collaborative Filtering,dummy_user_20,7,mbid::f942f4fd-e5ad-43b3-ba4b-e6c0384222ba,1.334378716440586,Boat,Ed Sheeran,-,f942f4fd-e5ad-43b3-ba4b-e6c0384222ba
+User-Based Collaborative Filtering,dummy_user_20,8,mbid::adf44a12-e5f4-48aa-9029-b9ef4b5f1d6d,1.0611748653610358,Ditto,NewJeans,Ditto,adf44a12-e5f4-48aa-9029-b9ef4b5f1d6d
+User-Based Collaborative Filtering,dummy_user_20,9,mbid::bba87b11-c389-4129-a3c2-8689e26bda62,1.036656571033384,Intro - Father Figure,Taylor Swift,The Life of a Showgirl: Track by Track,bba87b11-c389-4129-a3c2-8689e26bda62
+User-Based Collaborative Filtering,dummy_user_20,10,text::2002||anne marie,0.9894297979551471,2002,Anne-Marie,Speak Your Mind (Deluxe),
+User-Based Collaborative Filtering,dummy_user_21,1,text::quiero que sepas||cardenales de nuevo le n,2.346095632622211,Quiero Que Sepas,Cardenales De Nuevo León,Ranchero,
+User-Based Collaborative Filtering,dummy_user_21,2,text::algo m s||la quinta estacion natalia jim nez armando avila,2.0459095076162037,Algo Más,La Quinta Estacion • Natalia Jiménez • Armando Avila,Flores De Alquiler,
+User-Based Collaborative Filtering,dummy_user_21,3,text::persona ideal me tengo que ir||adolescent s orquesta,1.9810398322080625,Persona Ideal (Me Tengo Que Ir),Adolescent's Orquesta,Persona Ideal,
+User-Based Collaborative Filtering,dummy_user_21,4,text::ni que estuvieras tan buena||calibre 50,1.6808537072020546,Ni Que Estuvieras Tan Buena,Calibre 50,Las 20 Número 1 De Calibre 50 En Billboard,
+User-Based Collaborative Filtering,dummy_user_21,5,text::no me quiero enamorar||kalimba,1.6683077743631212,No Me Quiero Enamorar,Kalimba,Aerosoul,
+User-Based Collaborative Filtering,dummy_user_21,6,text::entra en mi vida||sin bandera leonel garcia noel schajris,1.4329913247652546,Entra en Mi Vida,Sin Bandera • Leonel Garcia • Noel Schajris,Sin Bandera,
+User-Based Collaborative Filtering,dummy_user_21,7,text::si t me amaras||cristian castro,1.380667582196047,Si Tú Me Amaras,Cristian Castro,Lo Mejor De Mi,
+User-Based Collaborative Filtering,dummy_user_21,8,text::corazon de acero||yiyo sarante,1.380667582196047,Corazon de Acero,Yiyo Sarante,Corazon de Acero,
+User-Based Collaborative Filtering,dummy_user_21,9,text::lo que no fue no ser||pepe aguilar,1.3681216493571136,Lo que no fue no será,Pepe Aguilar,Mi Historia: Con Mariachi,
+User-Based Collaborative Filtering,dummy_user_21,10,text::kil metros||sin bandera leonel garcia noel schajris,1.0679355243511057,Kilómetros,Sin Bandera • Leonel Garcia • Noel Schajris,Sin Bandera,
+User-Based Collaborative Filtering,dummy_user_22,1,mbid::d4249a2f-467a-42c2-acb9-2ba911b12214,3.446163177729997,Man in the Mirror,Michael Jackson,Number Ones,d4249a2f-467a-42c2-acb9-2ba911b12214
+User-Based Collaborative Filtering,dummy_user_22,2,mbid::e2ce530f-c710-4376-91dd-9940ac902254,2.9992153873386473,Here With Me,Dido,No Angel,e2ce530f-c710-4376-91dd-9940ac902254
+User-Based Collaborative Filtering,dummy_user_22,3,mbid::ec9e42f3-247f-4f74-b1d1-432a57b83732,2.47288543569966,The Scientist,Coldplay,"Y-100: Sonic Sessions, Volume 7",ec9e42f3-247f-4f74-b1d1-432a57b83732
+User-Based Collaborative Filtering,dummy_user_22,4,mbid::2b91e09b-428c-4338-a3be-581a1be30628,2.47288543569966,Fix You (edit),Coldplay,Fix You,2b91e09b-428c-4338-a3be-581a1be30628
+User-Based Collaborative Filtering,dummy_user_22,5,mbid::65bd202c-b641-4801-ab74-982afc173313,1.9465554840606731,Pump Up the Jam,Technotronic,Ministry of Sound: 90s,65bd202c-b641-4801-ab74-982afc173313
+User-Based Collaborative Filtering,dummy_user_22,6,mbid::e455af9f-a1c5-434a-bf64-b154327b0f20,1.5789898549169612,A Sky Full of Stars,Coldplay,Ghost Stories Live 2014,e455af9f-a1c5-434a-bf64-b154327b0f20
+User-Based Collaborative Filtering,dummy_user_22,7,mbid::676541a8-576c-4fe2-8f44-7ddfd482e4ee,1.4996076936693237,Turn Around (radio edit),Phats & Small,Ministry of Sound: 90s,676541a8-576c-4fe2-8f44-7ddfd482e4ee
+User-Based Collaborative Filtering,dummy_user_22,8,mbid::939f19b1-c1c4-4557-8307-9a04feb8d235,1.4996076936693237,Children (radio edit),Robert Miles,Ministry of Sound: 90s,939f19b1-c1c4-4557-8307-9a04feb8d235
+User-Based Collaborative Filtering,dummy_user_22,9,mbid::e492bc5b-469e-497b-903d-64a9713deee0,1.4996076936693237,Goodbye Yellow Brick Road,Elton John,Greatest Hits,e492bc5b-469e-497b-903d-64a9713deee0
+User-Based Collaborative Filtering,dummy_user_22,10,mbid::8bfb621c-6f06-44d3-b735-5cb06ff15c56,1.4996076936693237,Black or White,Michael Jackson,Number Ones,8bfb621c-6f06-44d3-b735-5cb06ff15c56
+User-Based Collaborative Filtering,dummy_user_23,1,text::anoint the chosen||incantation,1.9539021030978687,Anoint the Chosen,Incantation,Infernal Storm,
+User-Based Collaborative Filtering,dummy_user_23,2,text::the devil i know||immolation,1.6688455719962434,The Devil I Know,Immolation,Failures for Gods,
+User-Based Collaborative Filtering,dummy_user_23,3,text::unsaved||immolation,1.3689423465664086,Unsaved,Immolation,Failures for Gods,
+User-Based Collaborative Filtering,dummy_user_23,4,text::our savior sleeps||immolation,1.3689423465664086,Our Savior Sleeps,Immolation,Harnessing Ruin,
+User-Based Collaborative Filtering,dummy_user_23,5,text::bloody fire 1995 defiled demo||primitive brutality,1.3689423465664086,Bloody Fire - 1995 Defiled Demo,Primitive Brutality,Ten Years,
+User-Based Collaborative Filtering,dummy_user_23,6,text::disciples of blasphemous reprisal||incantation,1.3689423465664086,Disciples of Blasphemous Reprisal,Incantation,Diabolical Conquest,
+User-Based Collaborative Filtering,dummy_user_23,7,text::war ensemble live||slayer,1.3689423465664086,War Ensemble - Live,Slayer,"The Repentless Killogy (Live at the Forum in Inglewood, CA)",
+User-Based Collaborative Filtering,dummy_user_23,8,text::dawn of possession||immolation,1.0838858154647835,Dawn of Possession,Immolation,Dawn Of Possession,
+User-Based Collaborative Filtering,dummy_user_23,9,text::shadows of the ancient empire||incantation,1.0690391211365737,Shadows of the Ancient Empire,Incantation,Diabolical Conquest,
+User-Based Collaborative Filtering,dummy_user_23,10,text::lord of the dead live in holland feb 3 2002||mortician,1.0690391211365737,"Lord Of The Dead - Live in Holland Feb 3, 2002",Mortician,Zombie Massacre Live,
+User-Based Collaborative Filtering,dummy_user_24,1,mbid::85ae2c25-221f-4220-9f09-1512ed505739,4.019163176374728,Yesterday,Tiësto,Drive,85ae2c25-221f-4220-9f09-1512ed505739
+User-Based Collaborative Filtering,dummy_user_24,2,mbid::645d9b81-be14-4743-a17d-00640a5bffbb,2.4964661255049365,Bet My Dollar feat. Freya Ridings,Tiësto,Drive,645d9b81-be14-4743-a17d-00640a5bffbb
+User-Based Collaborative Filtering,dummy_user_24,3,mbid::bd43a388-8502-45ee-9c51-bd9b049bafb6,1.9475381492702886,WOMAN’S WORLD,Katy Perry,143,bd43a388-8502-45ee-9c51-bd9b049bafb6
+User-Based Collaborative Filtering,dummy_user_24,4,mbid::99b2141c-179b-4557-9ee3-68588cb458c2,1.9475381492702886,Love Me,Katy Perry,PRISM,99b2141c-179b-4557-9ee3-68588cb458c2
+User-Based Collaborative Filtering,dummy_user_24,5,mbid::c32426bf-570f-431a-aa78-ac6405a1f0d1,1.9475381492702886,Barbed Wire,Tom Grennan,Lighting Matches,c32426bf-570f-431a-aa78-ac6405a1f0d1
+User-Based Collaborative Filtering,dummy_user_24,6,mbid::cab40a92-b601-4a8c-9578-26c70073248e,1.522697050869792,Sweet Hallelujah,Tom Grennan,Lighting Matches,cab40a92-b601-4a8c-9578-26c70073248e
+User-Based Collaborative Filtering,dummy_user_24,7,mbid::dbc107a3-ef52-4d2b-92ed-a56815d544cf,1.522697050869792,WONDER,Katy Perry,143,dbc107a3-ef52-4d2b-92ed-a56815d544cf
+User-Based Collaborative Filtering,dummy_user_24,8,mbid::e0d14720-04a2-4665-bab6-0de1e2617a52,1.522697050869792,Tantalizing,Tiësto & Soaky Siren,Tantalizing,e0d14720-04a2-4665-bab6-0de1e2617a52
+User-Based Collaborative Filtering,dummy_user_24,9,mbid::289b6c21-9aea-4034-8c40-44153e264899,1.0978559524692948,Don’t Be Shy feat. KAROL G,Tiësto,Drive,289b6c21-9aea-4034-8c40-44153e264899
+User-Based Collaborative Filtering,dummy_user_24,10,mbid::cb3d9078-6d28-4537-90ca-321289891596,1.0978559524692948,Free Your Mind,Tiësto & Lucas & Steve,Free Your Mind,cb3d9078-6d28-4537-90ca-321289891596
+User-Based Collaborative Filtering,dummy_user_25,1,text::tennis court||lorde,2.0944977832904565,Tennis Court,Lorde,Pure Heroine,
+User-Based Collaborative Filtering,dummy_user_25,2,text::waiting game||banks,1.9354249893710682,Waiting Game,BANKS,Goddess (Deluxe),
+User-Based Collaborative Filtering,dummy_user_25,3,text::perfect places||lorde,1.5311051389879953,Perfect Places,Lorde,Melodrama,
+User-Based Collaborative Filtering,dummy_user_25,4,text::habits stay high hippie sabotage remix||tove lo hippie sabotage,1.5311051389879953,Habits (Stay High) - Hippie Sabotage Remix,"Tove Lo, Hippie Sabotage",Queen Of The Clouds,
+User-Based Collaborative Filtering,dummy_user_25,5,text::1998||chet faker banks,1.5311051389879953,1998,"Chet Faker, BANKS",1998,
+User-Based Collaborative Filtering,dummy_user_25,6,text::fineshrine||purity ring,1.5311051389879953,fineshrine,Purity Ring,shrines,
+User-Based Collaborative Filtering,dummy_user_25,7,text::the last goodbye||odesza bettye lavette,1.5311051389879953,The Last Goodbye,"ODESZA, Bettye LaVette",The Last Goodbye,
+User-Based Collaborative Filtering,dummy_user_25,8,text::dirty thoughts||chloe adams,1.5311051389879953,Dirty Thoughts,Chloe Adams,The Monster You Made Me,
+User-Based Collaborative Filtering,dummy_user_25,9,text::gemini feed||banks,1.126785288604922,Gemini Feed,BANKS,The Altar,
+User-Based Collaborative Filtering,dummy_user_25,10,text::beggin for thread||banks,1.126785288604922,Beggin For Thread,BANKS,Goddess (Deluxe),
+User-Based Collaborative Filtering,dummy_user_26,1,text::float on||modest mouse,2.708367657020965,Float On,Modest Mouse,Good News For People Who Love Bad News,
+User-Based Collaborative Filtering,dummy_user_26,2,text::pumped up kicks||foster the people,2.352730563835804,Pumped Up Kicks,Foster The People,Torches,
+User-Based Collaborative Filtering,dummy_user_26,3,text::no not now||hot hot heat,2.0351218004361833,"No, Not Now",Hot Hot Heat,Make Up The Breakdown,
+User-Based Collaborative Filtering,dummy_user_26,4,text::custom concern||modest mouse,2.027429685095265,Custom Concern,Modest Mouse,This Is a Long Drive for Someone with Nothing to Think About,
+User-Based Collaborative Filtering,dummy_user_26,5,text::convenient parking||modest mouse,2.019737569754347,Convenient Parking,Modest Mouse,The Lonesome Crowded West,
+User-Based Collaborative Filtering,dummy_user_26,6,text::bakenohana||nakiso,1.9817092399688057,BAKENOHANA,NAKISO,BAKENOHANA,
+User-Based Collaborative Filtering,dummy_user_26,7,text::everlong||foo fighters,1.6717925919101033,Everlong,Foo Fighters,The Colour And The Shape,
+User-Based Collaborative Filtering,dummy_user_26,8,text::on melancholy hill||gorillaz,1.6717925919101033,On Melancholy Hill,Gorillaz,Plastic Beach,
+User-Based Collaborative Filtering,dummy_user_26,9,text::japanese trees||modest mouse,1.6641004765691851,Japanese Trees,Modest Mouse,The Golden Casket,
+User-Based Collaborative Filtering,dummy_user_26,10,text::lump||the presidents of the united states of america,1.361875943851401,Lump,The Presidents Of The United States Of America,The Presidents of The United States of America: Ten Year Super Bonus Special Anniversary Edition,
+User-Based Collaborative Filtering,dummy_user_27,1,text::cormorant||moron police,1.4449640245261273,Cormorant,Moron Police,Pachinko,
+User-Based Collaborative Filtering,dummy_user_27,2,text::pachinko pt 1||moron police,1.259676573820511,"Pachinko, Pt. 1",Moron Police,Pachinko,
+User-Based Collaborative Filtering,dummy_user_27,3,text::protogod||wormed,0.9999999999996269,Protogod,Wormed,Omegon,
+User-Based Collaborative Filtering,dummy_user_27,4,text::eyes forward||jzzblk,0.9999999999996269,Eyes Forward,JZZBLK,[dʒæzblæk],
+User-Based Collaborative Filtering,dummy_user_27,5,text::5ive||josh meader matthew thomson alex hirlian,0.9999999999996269,5IVE,"Josh Meader, Matthew Thomson, Alex Hirlian",Tides of Time,
+User-Based Collaborative Filtering,dummy_user_27,6,text::would you rather||fievel is glauque,0.9999999999996269,Would You Rather?,Fievel Is Glauque,Rong Weicknes,
+User-Based Collaborative Filtering,dummy_user_27,7,text::innenwelt reprise the seismic sense||zeitgeber,0.9999999999996269,Innenwelt (reprise) - the seismic sense,Zeitgeber,Fellow Prisoners of the Splendour and Travail of the Earth - Part 2,
+User-Based Collaborative Filtering,dummy_user_27,8,text::hanabi||moron police,0.9999999999996269,Hanabi,Moron Police,Pachinko,
+User-Based Collaborative Filtering,dummy_user_27,9,mbid::68d2388a-492b-491d-b25e-00e1d1cf8c27,0.9999999999996269,Coastal Cadence,Secret Gardens feat. Brandon Ewing,everbloom,68d2388a-492b-491d-b25e-00e1d1cf8c27
+User-Based Collaborative Filtering,dummy_user_27,10,text::ill man on plane flight||milton man gogh,0.9999999999996269,Ill Man (on Plane Flight),Milton Man Gogh,Fully Stretched,
+User-Based Collaborative Filtering,dummy_user_28,1,text::boylife in eu||yung lean,2.968024865798847,Boylife in EU,Yung Lean,Starz,
+User-Based Collaborative Filtering,dummy_user_28,2,text::outta my head||yung lean,2.048277440135602,Outta My Head,Yung Lean,Starz,
+User-Based Collaborative Filtering,dummy_user_28,3,text::violence||yung lean,2.0389910780918883,Violence,Yung Lean,Starz,
+User-Based Collaborative Filtering,dummy_user_28,4,text::the its way||aesop rock,1.9786832438658981,The ITS Way,Aesop Rock,Integrated Tech Solutions,
+User-Based Collaborative Filtering,dummy_user_28,5,text::hellraiser||yung lean,1.678291676673959,Hellraiser,Yung Lean,Starz,
+User-Based Collaborative Filtering,dummy_user_28,6,text::biblical violence||hella,1.678291676673959,Biblical Violence,Hella,Hold Your Horse Is,
+User-Based Collaborative Filtering,dummy_user_28,7,text::by the river||aesop rock,1.678291676673959,By The River,Aesop Rock,Integrated Tech Solutions,
+User-Based Collaborative Filtering,dummy_user_28,8,text::exit||walrus,1.669005314630245,EXIT,WALRUS,光のカケラ,
+User-Based Collaborative Filtering,dummy_user_28,9,text::on failure||aesop rock,1.669005314630245,On Failure,Aesop Rock,Integrated Tech Solutions,
+User-Based Collaborative Filtering,dummy_user_28,10,text::kyanite toothpick||aesop rock hanni el khatib,1.368613747438306,Kyanite Toothpick,"Aesop Rock, Hanni El Khatib",Integrated Tech Solutions,
+User-Based Collaborative Filtering,dummy_user_29,1,mbid::6b03f838-c649-4be6-88f7-35977f6545dd,2.863678558688267,"Take Me Home, Country Roads",John Denver,John Denver’s Greatest Hits,6b03f838-c649-4be6-88f7-35977f6545dd
+User-Based Collaborative Filtering,dummy_user_29,2,mbid::a63a0d5e-d195-44f9-b07e-55fc6af32fa9,2.530218324634637,Silence,Delerium,Deeper Shades of Euphoria,a63a0d5e-d195-44f9-b07e-55fc6af32fa9
+User-Based Collaborative Filtering,dummy_user_29,3,mbid::95b471ad-50cd-49d4-9f23-2735c7dc3fe5,2.4343386408161383,Torn,Natalie Imbruglia,Glorious: The Singles 97–07,95b471ad-50cd-49d4-9f23-2735c7dc3fe5
+User-Based Collaborative Filtering,dummy_user_29,4,mbid::e455af9f-a1c5-434a-bf64-b154327b0f20,1.5756588050718818,A Sky Full of Stars,Coldplay,Ghost Stories Live 2014,e455af9f-a1c5-434a-bf64-b154327b0f20
+User-Based Collaborative Filtering,dummy_user_29,5,mbid::853e6d23-4a19-4dd0-9d00-b9bacfbe0d25,1.4797791212533828,Crown Imperial,[unknown],Classic FM: Anthems 2008,853e6d23-4a19-4dd0-9d00-b9bacfbe0d25
+User-Based Collaborative Filtering,dummy_user_29,6,mbid::cf4f2106-63f0-4504-bc55-5a1543ff70f7,1.4797791212533828,Stay (I Missed You),Lisa Loeb,Tails,cf4f2106-63f0-4504-bc55-5a1543ff70f7
+User-Based Collaborative Filtering,dummy_user_29,7,mbid::687971bf-d15c-4e63-8067-e9518fbe21bc,1.4797791212533828,Rock With You,Michael Jackson,Number Ones,687971bf-d15c-4e63-8067-e9518fbe21bc
+User-Based Collaborative Filtering,dummy_user_29,8,mbid::d17185df-a693-4bdf-8b43-9ab55881d1fb,1.4797791212533828,Total Eclipse of the Heart,Bonnie Tyler,Collections,d17185df-a693-4bdf-8b43-9ab55881d1fb
+User-Based Collaborative Filtering,dummy_user_29,9,mbid::15b32a80-3965-4061-80c4-894e13d99735,1.0504392033812546,Don’t Look Back in Anger,Oasis,Stop the Clocks,15b32a80-3965-4061-80c4-894e13d99735
+User-Based Collaborative Filtering,dummy_user_29,10,mbid::574eafc0-6909-4278-94fa-083ea5aefc61,1.0504392033812546,Paradise,Coldplay,Mylo Xyloto,574eafc0-6909-4278-94fa-083ea5aefc61
+User-Based Collaborative Filtering,dummy_user_3,1,text::neo||vald,1.07165340532189,Neo,Vald,Vald - Agartha - Screwed and Chopped,
+User-Based Collaborative Filtering,dummy_user_3,2,text::midnite madness||k a posse,0.9889176241219896,Midnite Madness,K.A. Posse,Strkes Again,
+User-Based Collaborative Filtering,dummy_user_3,3,text::holiday||sally shapiro,0.9889176241219896,Holiday,Sally Shapiro,Italians Do It Better,
+User-Based Collaborative Filtering,dummy_user_3,4,text::mrs robinson 2022 remastered edition||the lemonheads,0.9889176241219896,Mrs. Robinson - 2022 Remastered Edition,The Lemonheads,It's a Shame About Ray (Expanded Edition),
+User-Based Collaborative Filtering,dummy_user_3,5,text::she ra||gredin 8 bit nostalgia,0.9889176241219896,She-Ra,GREDIN (8 bit nostalgia),Récré A2,
+User-Based Collaborative Filtering,dummy_user_3,6,text::femme like u version edit||c ur de pirate,0.9889176241219896,Femme Like U - Version Edit,Cœur de Pirate,Femme Like U (Version Edit),
+User-Based Collaborative Filtering,dummy_user_3,7,text::infodynamics||renderer,0.9889176241219896,Infodynamics,Renderer,Infodynamics EP,
+User-Based Collaborative Filtering,dummy_user_3,8,text::vamos a la playa||dang dang,0.9889176241219896,Vamos a la Playa,Dang Dang,Liar,
+User-Based Collaborative Filtering,dummy_user_3,9,text::come as you are||princess chelsea,0.9889176241219896,Come As You Are,Princess Chelsea,Aftertouch,
+User-Based Collaborative Filtering,dummy_user_3,10,text::senderos||suicidas,0.9889176241219896,Senderos,Suicidas,Canciones Malditas,
+User-Based Collaborative Filtering,dummy_user_30,1,text::nothing breaks a port of call||moron police,1.2446746783400109,Nothing Breaks (A Port of Call),Moron Police,Pachinko,
+User-Based Collaborative Filtering,dummy_user_30,2,text::thy daily head||deathdotgov,0.9999999999996371,Thy Daily Head,deathdotgov,deathdotcom,
+User-Based Collaborative Filtering,dummy_user_30,3,mbid::11ed7d5b-469b-4b21-bea5-f1c4ca765e56,0.9999999999996371,Black Lazarus,Backxwash,Only Dust Remains,11ed7d5b-469b-4b21-bea5-f1c4ca765e56
+User-Based Collaborative Filtering,dummy_user_30,4,text::schizophrenia legacy||the callous daoboys,0.9999999999996371,Schizophrenia Legacy,The Callous Daoboys,I Don’t Want to See You in Heaven,
+User-Based Collaborative Filtering,dummy_user_30,5,text::norwegian shag||mei semones,0.9999999999996371,Norwegian Shag,Mei Semones,Animaru,
+User-Based Collaborative Filtering,dummy_user_30,6,text::interdaementional||void,0.9999999999996371,Interdaementional,Void,Jadjow,
+User-Based Collaborative Filtering,dummy_user_30,7,text::blood||pile,0.9999999999996371,Blood,Pile,All Fiction,
+User-Based Collaborative Filtering,dummy_user_30,8,mbid::0cc4ae9c-a4cd-4119-a435-24724a89f849,0.9999999999996371,Sunshower,Secret Gardens with Eidola,everbloom,0cc4ae9c-a4cd-4119-a435-24724a89f849
+User-Based Collaborative Filtering,dummy_user_30,9,text::make things easier||moron police,0.8906355971261173,Make Things Easier,Moron Police,Pachinko,
+User-Based Collaborative Filtering,dummy_user_30,10,text::everything here is black and blinding||we lost the sea,0.8207555655004334,Everything Here Is Black and Blinding,We Lost The Sea,A Single Flower,
+User-Based Collaborative Filtering,dummy_user_31,1,text::si yo fuera l||cardenales de nuevo le n,2.0691800396608264,Si Yo Fuera Él,Cardenales De Nuevo León,Gran Encuentro (20 Éxitos Originales),
+User-Based Collaborative Filtering,dummy_user_31,2,text::aunque ahora est s con l||calibre 50,1.9768392819029914,Aunque Ahora Estés Con Él,Calibre 50,Aunque Ahora Estés Con Él,
+User-Based Collaborative Filtering,dummy_user_31,3,text::sue os rotos||la quinta estacion pablo dominguez,1.9768392819029914,Sueños Rotos,La Quinta Estacion • Pablo Dominguez,El Mundo Se Equivoca,
+User-Based Collaborative Filtering,dummy_user_31,4,text::close your eyes||michael bubl alan chang jann arden richards michael bubl,1.686066921901774,Close Your Eyes,Michael Bublé • Alan Chang & Jann Arden Richards & Michael Bublé,To Be Loved,
+User-Based Collaborative Filtering,dummy_user_31,5,text::el amor de mi vida||calibre 50,1.3834136603055525,El Amor De Mi Vida,Calibre 50,Las Culebras,
+User-Based Collaborative Filtering,dummy_user_31,6,text::si t me amaras||cristian castro,1.3715327587105484,Si Tú Me Amaras,Cristian Castro,Lo Mejor De Mi,
+User-Based Collaborative Filtering,dummy_user_31,7,text::corazon de acero||yiyo sarante,1.3715327587105484,Corazon de Acero,Yiyo Sarante,Corazon de Acero,
+User-Based Collaborative Filtering,dummy_user_31,8,text::algo de mi||pepe aguilar,1.0807603987093308,Algo De Mi,Pepe Aguilar,Mi Historia: Con Mariachi,
+User-Based Collaborative Filtering,dummy_user_31,9,text::kil metros||sin bandera leonel garcia noel schajris,1.0807603987093308,Kilómetros,Sin Bandera • Leonel Garcia • Noel Schajris,Sin Bandera,
+User-Based Collaborative Filtering,dummy_user_31,10,text::siempre te voy a querer||calibre 50,1.0807603987093308,Siempre Te Voy A Querer,Calibre 50,Norteño Banda 2020,
+User-Based Collaborative Filtering,dummy_user_32,1,mbid::74c92180-3008-4494-a8dc-795c888c31f3,4.093940577581389,Eldest Daughter,Taylor Swift,The Life of a Showgirl: Track by Track,74c92180-3008-4494-a8dc-795c888c31f3
+User-Based Collaborative Filtering,dummy_user_32,2,mbid::2fa5c366-e8eb-4cc6-997e-c0f36cba0780,2.6580270825575023,Meet Me at Our Spot,"THE ANXIETY, WILLOW & Tyler Cole",THE ANXIETY,2fa5c366-e8eb-4cc6-997e-c0f36cba0780
+User-Based Collaborative Filtering,dummy_user_32,3,mbid::54420096-7077-4d13-baeb-a810e265f12c,2.039529098913308,후라이의 꿈,AKMU,Love Lee,54420096-7077-4d13-baeb-a810e265f12c
+User-Based Collaborative Filtering,dummy_user_32,4,mbid::2c80bca2-06b4-4026-9759-640358520a8a,1.6664546611385074,Old Phone,Ed Sheeran,Play,2c80bca2-06b4-4026-9759-640358520a8a
+User-Based Collaborative Filtering,dummy_user_32,5,mbid::b6df9d04-2303-4ec7-a416-367b06a026cb,1.3795292389485683,Sunflower (Spider‐Man: Into the Spider‐Verse),Post Malone & Swae Lee,Sunflower (Spider‐Man: Into the Spider‐Verse),b6df9d04-2303-4ec7-a416-367b06a026cb
+User-Based Collaborative Filtering,dummy_user_32,6,mbid::9f1edb6a-15cf-45a9-b87e-f88748628e9f,1.349764479439024,Bad Habits (acoustic version),Ed Sheeran,Bad Habits (acoustic version),9f1edb6a-15cf-45a9-b87e-f88748628e9f
+User-Based Collaborative Filtering,dummy_user_32,7,mbid::adf44a12-e5f4-48aa-9029-b9ef4b5f1d6d,1.0628390572490851,Ditto,NewJeans,Ditto,adf44a12-e5f4-48aa-9029-b9ef4b5f1d6d
+User-Based Collaborative Filtering,dummy_user_32,8,mbid::07ec60ec-3cb1-4bb2-9967-626aae7e7186,0.9915724214189952,South of the Border,Ed Sheeran feat. Camila Cabello & Cardi B,No.6 Collaborations Project,07ec60ec-3cb1-4bb2-9967-626aae7e7186
+User-Based Collaborative Filtering,dummy_user_32,9,mbid::bf391c65-b8d2-4e2b-a7ef-e1116f8c5f40,0.9915724214189952,Easy,Camila Cabello,Romance,bf391c65-b8d2-4e2b-a7ef-e1116f8c5f40
+User-Based Collaborative Filtering,dummy_user_32,10,mbid::bc8afdcc-08a8-4d7c-af7a-101b10c72478,0.9915724214189952,The Scientist,Coldplay,A Rush of Blood to the Head (instrumental),bc8afdcc-08a8-4d7c-af7a-101b10c72478
+User-Based Collaborative Filtering,dummy_user_33,1,mbid::98ce5ccd-e378-42d6-8853-921633018464,1.9525176201457108,Just Married,Michael Land,The Curse of Monkey Island,98ce5ccd-e378-42d6-8853-921633018464
+User-Based Collaborative Filtering,dummy_user_33,2,mbid::8488a3cf-7ba3-4445-b0cb-6058ce9937dd,1.9525176201457108,Danjer Cove,Michael Land,The Curse of Monkey Island,8488a3cf-7ba3-4445-b0cb-6058ce9937dd
+User-Based Collaborative Filtering,dummy_user_33,3,mbid::4358cb7a-9e7e-4aa9-aca9-2a6d33417b2a,1.9525176201457108,LeChuck Attacks Again,Michael Land,The Curse of Monkey Island,4358cb7a-9e7e-4aa9-aca9-2a6d33417b2a
+User-Based Collaborative Filtering,dummy_user_33,4,mbid::5ac83b2f-3aa2-4032-ba8e-70e7df3fc9f6,1.9525176201457108,The Lost Welshman,Michael Land,The Curse of Monkey Island,5ac83b2f-3aa2-4032-ba8e-70e7df3fc9f6
+User-Based Collaborative Filtering,dummy_user_33,5,mbid::45dee925-133d-49bb-ba28-1a4c979a13ed,1.9525176201457108,Mutual of Stan,Michael Land,The Curse of Monkey Island,45dee925-133d-49bb-ba28-1a4c979a13ed
+User-Based Collaborative Filtering,dummy_user_33,6,mbid::f2a28db1-7c07-4d05-9dce-02666590afc1,1.9525176201457108,Deck,Michael Land,The Curse of Monkey Island,f2a28db1-7c07-4d05-9dce-02666590afc1
+User-Based Collaborative Filtering,dummy_user_33,7,mbid::7793f74d-fd09-4510-8bd2-c705e30b4590,1.9525176201457108,Meadow,Michael Land,The Curse of Monkey Island,7793f74d-fd09-4510-8bd2-c705e30b4590
+User-Based Collaborative Filtering,dummy_user_33,8,mbid::3ad260ff-86f9-44a1-8c3a-26eb0d110762,1.5448586938512012,I'm Shaking,Michael Land,The Curse of Monkey Island,3ad260ff-86f9-44a1-8c3a-26eb0d110762
+User-Based Collaborative Filtering,dummy_user_33,9,mbid::cde91951-a782-474e-b87d-cc9aea4c9be4,1.5448586938512012,LeChuck's Booty,Michael Land,The Curse of Monkey Island,cde91951-a782-474e-b87d-cc9aea4c9be4
+User-Based Collaborative Filtering,dummy_user_33,10,mbid::e591fe76-dd7e-4dd5-8a2b-c56a7e6e0d60,1.5448586938512012,Griswold Goodsoup,Michael Land,The Curse of Monkey Island,e591fe76-dd7e-4dd5-8a2b-c56a7e6e0d60
+User-Based Collaborative Filtering,dummy_user_34,1,text::the river||kero kero bonito,1.990156594884937,The River,Kero Kero Bonito,Civilisation,
+User-Based Collaborative Filtering,dummy_user_34,2,text::when the fires come||kero kero bonito,1.4874294463209738,When the Fires Come,Kero Kero Bonito,Civilisation,
+User-Based Collaborative Filtering,dummy_user_34,3,text::her and i slow jam 2||king gizzard the lizard wizard,1.3107279982384452,Her and I (Slow Jam 2),King Gizzard & The Lizard Wizard,I'm in Your Mind Fuzz,
+User-Based Collaborative Filtering,dummy_user_34,4,text::the princess and the clock||kero kero bonito,1.291429984935127,The Princess and the Clock,Kero Kero Bonito,Civilisation,
+User-Based Collaborative Filtering,dummy_user_34,5,text::the moon cave feat asha puthli bobby womack dave jolicoeur jalen ngonda||gorillaz,1.2540989218354008,"The Moon Cave (feat. Asha Puthli, Bobby Womack, Dave Jolicoeur & Jalen Ngonda)",Gorillaz,The Mountain,
+User-Based Collaborative Filtering,dummy_user_34,6,text::invisible face||king gizzard the lizard wizard,1.077397473752872,Invisible Face,King Gizzard & The Lizard Wizard,Nonagon Infinity,
+User-Based Collaborative Filtering,dummy_user_34,7,text::flyway||kero kero bonito,1.0207683973498276,Flyway,Kero Kero Bonito,Time 'n' Place,
+User-Based Collaborative Filtering,dummy_user_34,8,text::fortune cookie||pipe eye,0.9950782974424685,Fortune Cookie,Pipe-Eye,Pipe-defy,
+User-Based Collaborative Filtering,dummy_user_34,9,text::gg||origami angel,0.9950782974424685,gg,Origami Angel,Gami Gang,
+User-Based Collaborative Filtering,dummy_user_34,10,text::possessing the witch||the melting minds,0.9950782974424685,Possessing The Witch,The Melting Minds,Possessing The Witch,
+User-Based Collaborative Filtering,dummy_user_35,1,text::netblocc||ytcracker yung innanet,2.917219660814123,Netblocc,ytcracker • Yung Innanet,A Side Quest for Fractional Cents,
+User-Based Collaborative Filtering,dummy_user_35,2,mbid::bb79fcf0-056e-498c-8688-b918d57d02a1,1.9448131072094155,unravel,Ado,"Ado ""Ready For My Show Playlist""",bb79fcf0-056e-498c-8688-b918d57d02a1
+User-Based Collaborative Filtering,dummy_user_35,3,mbid::edb6736a-50b3-4815-ba46-e453807f0835,1.9448131072094155,Odo,Ado,"Ado ""Ready For My Show Playlist""",edb6736a-50b3-4815-ba46-e453807f0835
+User-Based Collaborative Filtering,dummy_user_35,4,text::come a little closer||cage the elephant,1.9448131072094155,Come a Little Closer,Cage The Elephant,Melophobia,
+User-Based Collaborative Filtering,dummy_user_35,5,text::silent||neovaii,0.9724065536047077,Silent,Neovaii,In Time,
+User-Based Collaborative Filtering,dummy_user_35,6,text::fearless||lost sky,0.9724065536047077,Fearless,Lost Sky,Fearless,
+User-Based Collaborative Filtering,dummy_user_35,7,text::cloud nine||grant bowtie,0.9724065536047077,Cloud Nine,Grant Bowtie,Cloud Nine,
+User-Based Collaborative Filtering,dummy_user_35,8,text::the difference||flume toro y moi,0.9724065536047077,The Difference,Flume • Toro Y Moi,The Difference,
+User-Based Collaborative Filtering,dummy_user_35,9,text::he rules us||yuki kajiura,0.9724065536047077,He Rules Us,Yuki Kajiura,Sword Art Online - Original Soundtrack Volume 1,
+User-Based Collaborative Filtering,dummy_user_35,10,text::lights camera action||meganeko,0.9724065536047077,Lights Camera Action,meganeko,Sequence Break,
+User-Based Collaborative Filtering,dummy_user_36,1,text::horology||king gizzard and the lizard wizard,3.3428716089852277,Horology,King Gizzard And The Lizard Wizard,Polygondwanaland,
+User-Based Collaborative Filtering,dummy_user_36,2,text::time today||kero kero bonito,2.3095852121157825,Time Today,Kero Kero Bonito,Time 'n' Place,
+User-Based Collaborative Filtering,dummy_user_36,3,text::analog sentimentalism||parannoul,1.7688490369294343,Analog Sentimentalism,Parannoul,To See the Next Part of the Dream,
+User-Based Collaborative Filtering,dummy_user_36,4,text::gateway||kero kero bonito,1.7688490369294343,Gateway,Kero Kero Bonito,Civilisation,
+User-Based Collaborative Filtering,dummy_user_36,5,text::you can t turn back time||what is your name,1.7616280705539356,you can't turn back time,what is your name?,the now now and never,
+User-Based Collaborative Filtering,dummy_user_36,6,text::outside||kero kero bonito,1.5164405238672725,Outside,Kero Kero Bonito,Time 'n' Place,
+User-Based Collaborative Filtering,dummy_user_36,7,text::flight b741||king gizzard the lizard wizard,1.3041638832245235,Flight b741,King Gizzard & The Lizard Wizard,Flight b741,
+User-Based Collaborative Filtering,dummy_user_36,8,text::make believe||kero kero bonito,1.3041638832245235,Make Believe,Kero Kero Bonito,Time 'n' Place,
+User-Based Collaborative Filtering,dummy_user_36,9,text::her and i slow jam 2||king gizzard the lizard wizard,1.2897219504735262,Her and I (Slow Jam 2),King Gizzard & The Lizard Wizard,I'm in Your Mind Fuzz,
+User-Based Collaborative Filtering,dummy_user_36,10,text::nuclear fusion||king gizzard the lizard wizard,1.2712529771806096,Nuclear Fusion,King Gizzard & The Lizard Wizard,Flying Microtonal Banana,
+User-Based Collaborative Filtering,dummy_user_37,1,text::b y o b||system of a down,1.9896447494437675,B.Y.O.B.,System of a Down,Mezmerize,
+User-Based Collaborative Filtering,dummy_user_37,2,text::roulette||system of a down,1.808895277099705,Roulette,System of a Down,Steal This Album!,
+User-Based Collaborative Filtering,dummy_user_37,3,text::bibbidiba||hoshimachi suisei,1.5088200682146222,BIBBIDIBA,Hoshimachi Suisei,SHINSEI MOKUROKU,
+User-Based Collaborative Filtering,dummy_user_37,4,text::36||system of a down,1.500600842894466,36,System of a Down,Steal This Album!,
+User-Based Collaborative Filtering,dummy_user_37,5,text::breath||breaking benjamin,1.2689197506212098,Breath,Breaking Benjamin,Phobia (Explicit Version),
+User-Based Collaborative Filtering,dummy_user_37,6,text::caramel pain||hoshimachi suisei,1.2519692769597366,Caramel Pain,Hoshimachi Suisei,SHINSEI MOKUROKU,
+User-Based Collaborative Filtering,dummy_user_37,7,text::awake||hoshimachi suisei,1.0372386583479536,AWAKE,Hoshimachi Suisei,SHINSEI MOKUROKU,
+User-Based Collaborative Filtering,dummy_user_37,8,text::you got to let it go||kenichi chiba,0.9948223747218837,You Got To Let It Go,Kenichi Chiba,AD:HOUSE Winter 3,
+User-Based Collaborative Filtering,dummy_user_37,9,text::tartarus 0d02||shoji meguro,0.9948223747218837,Tartarus_0d02,Shoji Meguro,PERSONA3 Original Soundtrack,
+User-Based Collaborative Filtering,dummy_user_37,10,text::inevitable conflict||hoyo mix,0.9948223747218837,Inevitable Conflict,HOYO-MiX,Genshin Impact - Millelith's Watch (Original Game Soundtrack),
+User-Based Collaborative Filtering,dummy_user_38,1,mbid::22fbd9a8-1c93-410c-ae36-a5a670ede9c8,2.5323824154615076,Outside the Voodoo Lady's,Michael Land,The Curse of Monkey Island,22fbd9a8-1c93-410c-ae36-a5a670ede9c8
+User-Based Collaborative Filtering,dummy_user_38,2,mbid::254016d3-240b-43d9-9020-c63c6e77bc3a,2.1208597099964193,"Voodoo Swamp, Part 2",Michael Land,The Curse of Monkey Island,254016d3-240b-43d9-9020-c63c6e77bc3a
+User-Based Collaborative Filtering,dummy_user_38,3,mbid::5c206d29-8eac-41af-be21-5670071673b5,1.9626034139510635,Blondebeard's Chicken Shoppe,Michael Land,The Curse of Monkey Island,5c206d29-8eac-41af-be21-5670071673b5
+User-Based Collaborative Filtering,dummy_user_38,4,mbid::28398f8b-b36e-4c3a-a7cd-bad857595b1a,1.9626034139510635,The Fort,Michael Land,The Curse of Monkey Island,28398f8b-b36e-4c3a-a7cd-bad857595b1a
+User-Based Collaborative Filtering,dummy_user_38,5,mbid::8370c392-8aa1-45ff-affc-bb71824ecb25,1.9626034139510635,Cabaña,Michael Land,The Curse of Monkey Island,8370c392-8aa1-45ff-affc-bb71824ecb25
+User-Based Collaborative Filtering,dummy_user_38,6,mbid::94707044-112a-4291-86a9-0abf83f41b2a,1.9626034139510635,Cemetary,Michael Land,The Curse of Monkey Island,94707044-112a-4291-86a9-0abf83f41b2a
+User-Based Collaborative Filtering,dummy_user_38,7,mbid::e5a94a8b-aa8c-4e25-9c9b-2347668217ca,1.9626034139510635,Edward 'Snugglecakes' Van Helgen,Michael Land,The Curse of Monkey Island,e5a94a8b-aa8c-4e25-9c9b-2347668217ca
+User-Based Collaborative Filtering,dummy_user_38,8,mbid::73996075-7c2d-4d26-8c7c-ab27b532e90a,1.5510807084859757,Rehearsal and Preparation,Michael Land,The Curse of Monkey Island,73996075-7c2d-4d26-8c7c-ab27b532e90a
+User-Based Collaborative Filtering,dummy_user_38,9,mbid::3d45e21e-ea4d-4f74-8830-9381f8ea4893,1.5510807084859757,"The Barbery Coast ""... Where Every Haircut Is an Adventure!""",Michael Land,The Curse of Monkey Island,3d45e21e-ea4d-4f74-8830-9381f8ea4893
+User-Based Collaborative Filtering,dummy_user_38,10,mbid::27d9ab69-413e-4bd0-a1b5-464c04c143e1,1.5510807084859757,"Part IV – The Thief, the Barkeep, His Aunt and Her Lover",Michael Land,The Curse of Monkey Island,27d9ab69-413e-4bd0-a1b5-464c04c143e1
+User-Based Collaborative Filtering,dummy_user_39,1,text::the curse of the lovely fox||kanemiko,4.704823831613518,The Curse Of The Lovely Fox,kanemiko,The Curse Of The Lovely Fox,
+User-Based Collaborative Filtering,dummy_user_39,2,text::tempestissimo||t pazolite,2.822894298968111,Tempestissimo,t+pazolite,Tempestissimo,
+User-Based Collaborative Filtering,dummy_user_39,3,text::mountaintop||ptasinski,2.822894298968111,mountaintop,ptasinski,connection,
+User-Based Collaborative Filtering,dummy_user_39,4,text::no batid o guitar version||ptasinski,2.822894298968111,NO BATIDÃO (guitar version),ptasinski,connection,
+User-Based Collaborative Filtering,dummy_user_39,5,text::the risk||laufey,1.8819295326454073,The Risk,Laufey,A Big Bold Beautiful Journey (Original Motion Picture Soundtrack),
+User-Based Collaborative Filtering,dummy_user_39,6,text::rekka resonance||redalice,1.8819295326454073,REKKA RESONANCE,REDALiCE,CROWN,
+User-Based Collaborative Filtering,dummy_user_39,7,text::phantom crisis||t pazolite,1.8819295326454073,Phantom Crisis,t+pazolite,Phantom Crisis,
+User-Based Collaborative Filtering,dummy_user_39,8,text::montagem solar atmosfera||ariis,1.8819295326454073,Montagem Solar Atmosfera,ariis,Montagem Solar Atmosfera,
+User-Based Collaborative Filtering,dummy_user_39,9,text::hyper hexed hero swr version||kobaryo,1.8819295326454073,Hyper Hexed Hero - SWR Version,Kobaryo,SUPER WORLD REBOOT,
+User-Based Collaborative Filtering,dummy_user_39,10,text::i wanna be||lil darkie,1.8819295326454073,I WANNA BE,Lil Darkie,I WANNA BE,
+User-Based Collaborative Filtering,dummy_user_4,1,mbid::a17cd653-af0a-4399-9192-57cf780ba79a,2.0874826295516016,Seven Years,Norah Jones,Come Away With Me,a17cd653-af0a-4399-9192-57cf780ba79a
+User-Based Collaborative Filtering,dummy_user_4,2,mbid::0396953e-18c4-43c0-99cc-936b688e8521,1.9429754142234825,Won’t Be Possible,"Tiësto, Odd Mob & Goodboys",Won’t Be Possible,0396953e-18c4-43c0-99cc-936b688e8521
+User-Based Collaborative Filtering,dummy_user_4,3,mbid::bf643faa-2198-48c5-b86a-69aab768323c,1.9429754142234825,Something in the Water,Tom Grennan,Lighting Matches,bf643faa-2198-48c5-b86a-69aab768323c
+User-Based Collaborative Filtering,dummy_user_4,4,mbid::edf057de-014b-4350-9536-b168d0f63915,1.9429754142234825,Wild Horses,Natasha Bedingfield,Unwritten,edf057de-014b-4350-9536-b168d0f63915
+User-Based Collaborative Filtering,dummy_user_4,5,mbid::d7500dd6-b815-4299-88c6-3fbda358f1fc,1.9429754142234825,Shape of You,Ed Sheeran,+-=÷× (TOUR COLLECTION),d7500dd6-b815-4299-88c6-3fbda358f1fc
+User-Based Collaborative Filtering,dummy_user_4,6,mbid::47dc771a-6c54-4808-bb41-283092e5ac6a,1.9429754142234825,Double Rainbow,Katy Perry,PRISM,47dc771a-6c54-4808-bb41-283092e5ac6a
+User-Based Collaborative Filtering,dummy_user_4,7,mbid::89407667-6a10-44de-a762-a973c3733d27,1.5294851683316713,Good in Goodbye,Madison Beer,Life Support,89407667-6a10-44de-a762-a973c3733d27
+User-Based Collaborative Filtering,dummy_user_4,8,mbid::bc51f707-1ada-42b7-a673-db2e1369060e,1.5294851683316713,Spaceship,Kesha,Rainbow,bc51f707-1ada-42b7-a673-db2e1369060e
+User-Based Collaborative Filtering,dummy_user_4,9,mbid::289b6c21-9aea-4034-8c40-44153e264899,1.1159949224398602,Don’t Be Shy feat. KAROL G,Tiësto,Drive,289b6c21-9aea-4034-8c40-44153e264899
+User-Based Collaborative Filtering,dummy_user_4,10,mbid::cb3d9078-6d28-4537-90ca-321289891596,1.1159949224398602,Free Your Mind,Tiësto & Lucas & Steve,Free Your Mind,cb3d9078-6d28-4537-90ca-321289891596
+User-Based Collaborative Filtering,dummy_user_40,1,text::innisai aesthetic version a r rahman godfather||a static sounds,1.9693919344517221,Innisai ( Aesthetic Version ) | A.R Rahman | Godfather,A-Static Sounds,,
+User-Based Collaborative Filtering,dummy_user_40,2,text::nee singam dhan||a r rahman sid sriram vivek,1.9693919344517221,Nee Singam Dhan,"A.R. Rahman, Sid Sriram, & Vivek",Pathu Thala (Original Motion Picture Soundtrack),
+User-Based Collaborative Filtering,dummy_user_40,3,text::ik mulaqaat||meet bros palak muchhal altamash faridi,1.7327449012534397,Ik Mulaqaat,"Meet Bros, Palak Muchhal, Altamash Faridi","Ik Mulaqaat (From ""Dream Girl"")",
+User-Based Collaborative Filtering,dummy_user_40,4,text::kannukkul kannai||a r rahman,1.6941510618185143,Kannukkul Kannai,A.R. Rahman,Vinnaithaandi Varuvaayaa (Original Motion Picture Soundtrack),
+User-Based Collaborative Filtering,dummy_user_40,5,text::brahmakalasha from kantara a legend chapter 1 kannada||b ajaneesh loknath shasiraj kavoor abby v,1.6890301532790493,"Brahmakalasha (From ""Kantara A Legend Chapter 1 - Kannada"")","B. Ajaneesh Loknath, Shasiraj Kavoor, Abby V","Brahmakalasha (From ""Kantara A Legend Chapter 1 - Kannada"")",
+User-Based Collaborative Filtering,dummy_user_40,6,text::kaadhal konjam||harris jeyaraj naresh iyer thamarai,1.6890301532790493,Kaadhal Konjam,"Harris Jeyaraj, Naresh Iyer, & Thamarai",Patchai Kili Muthucharam (Original Motion Picture Soundtrack),
+User-Based Collaborative Filtering,dummy_user_40,7,text::marandhu poche from with love||sean roldan adithya rk madhan,1.0617093404447355,"Marandhu Poche (From ""With Love"")","Sean Roldan, Adithya RK, Madhan","Marandhu Poche (From ""With Love"")",
+User-Based Collaborative Filtering,dummy_user_40,8,text::the metro proposal||sai abhyankkar,0.9846959672258611,The metro proposal,Sai Abhyankkar,Dude - Side A (Original Score),
+User-Based Collaborative Filtering,dummy_user_40,9,text::enkeyoo partha||udit narayan yuvan shankar raja,0.9846959672258611,Enkeyoo Partha,"Udit Narayan, Yuvan Shankar Raja",Yaaradi Nee Mohini (Original Motion Picture Soundtrack),
+User-Based Collaborative Filtering,dummy_user_40,10,text::valayapatti||naresh iyer ujjiyanimadhumitha,0.9846959672258611,Valayapatti,Naresh Iyer & UjjiyaniMadhumitha,Azagiya Tamil Magan,
+User-Based Collaborative Filtering,dummy_user_41,1,text::radiator||acoustic guitar,1.6351706072807255,Radiator,Acoustic Guitar,"The Best Jazz Audiophile Recommended, Volume 5",
+User-Based Collaborative Filtering,dummy_user_41,2,text::arabian dream||yoko shimomura,1.2589748664475617,Arabian Dream,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+User-Based Collaborative Filtering,dummy_user_41,3,text::no hopes no dreams||va,1.2581518915214382,"No Hopes, No Dreams",VA,Final Fantasy X Original Soundtrack,
+User-Based Collaborative Filtering,dummy_user_41,4,text::7 pm rainy||,0.9999999999996754,7 PM: Rainy,"片岡真央, 朝日温子 & 戸高一生",Animal Crossing: New Leaf,
+User-Based Collaborative Filtering,dummy_user_41,5,text::song of prayer youjinbo||va,0.9999999999996754,Song of Prayer ~ Youjinbo,VA,Final Fantasy X Original Soundtrack,
+User-Based Collaborative Filtering,dummy_user_41,6,mbid::901ef5c8-53e3-469a-b280-a70d62ea8adc,0.9999999999996754,Yo pumpkin head,シートベルツ,Cowboy Bebop: Knockin’ on Heaven’s Door O.S.T. - Future Blues,901ef5c8-53e3-469a-b280-a70d62ea8adc
+User-Based Collaborative Filtering,dummy_user_41,7,text::hajimari no babel off vocal||elements garden,0.9999999999996754,Hajimari no Babel (off vocal),Elements Garden,Senki Zesshou Symphogear G Blu-ray BOX Bonus CD Character Songs,
+User-Based Collaborative Filtering,dummy_user_41,8,text::reconsider baby||lowell fulson,0.9999999999996754,Reconsider Baby,Lowell Fulson,Rockin' Blues Party,
+User-Based Collaborative Filtering,dummy_user_41,9,text::merlin s magical house||yoko shimomura,0.9999999999996754,Merlin's Magical House,Yoko Shimomura,KINGDOM HEARTS -HD 1.5 ReMIX- (Original Soundtrack),
+User-Based Collaborative Filtering,dummy_user_41,10,text::having a wild time previous version||yoko shimomura,0.9999999999996754,Having a Wild Time (-Previous Version-),Yoko Shimomura,KINGDOM HEARTS -HD 1.5 ReMIX- (Original Soundtrack),
+User-Based Collaborative Filtering,dummy_user_42,1,text::unconditional||the bravery,2.6889804663687884,Unconditional,The Bravery,The Bravery,
+User-Based Collaborative Filtering,dummy_user_42,2,text::elephant||tame impala,2.05287049417938,Elephant,Tame Impala,Lonerism,
+User-Based Collaborative Filtering,dummy_user_42,3,text::out of gas||modest mouse,2.023962378657149,Out Of Gas,Modest Mouse,The Lonesome Crowded West,
+User-Based Collaborative Filtering,dummy_user_42,4,text::bukowski||modest mouse,2.023962378657149,Bukowski,Modest Mouse,Good News For People Who Love Bad News,
+User-Based Collaborative Filtering,dummy_user_42,5,text::convenient parking||modest mouse,1.995054263134918,Convenient Parking,Modest Mouse,The Lonesome Crowded West,
+User-Based Collaborative Filtering,dummy_user_42,6,text::feat||32ki hatsune miku,1.6563407937744776,メズマライザー (feat. 初音ミク&重音テト),"32ki, Hatsune Miku, 重音テト",メズマライザー,
+User-Based Collaborative Filtering,dummy_user_42,7,text::||utatap,1.6563407937744776,こちら、幸福安心委員会です。,UtataP,こちら、幸福安心委員会です。,
+User-Based Collaborative Filtering,dummy_user_42,8,text::karma police||radiohead,1.6563407937744776,Karma Police,Radiohead,OK Computer,
+User-Based Collaborative Filtering,dummy_user_42,9,text::satin in a coffin||modest mouse,1.4291693729992134,Satin In A Coffin,Modest Mouse,Good News For People Who Love Bad News,
+User-Based Collaborative Filtering,dummy_user_42,10,text::above and below||the bravery,1.387852406467741,Above And Below,The Bravery,The Sun And The Moon,
+User-Based Collaborative Filtering,dummy_user_43,1,text::sex drugs etc sped up version||beach weather,1.4885005677775212,"Sex, Drugs, Etc. - Sped Up Version",Beach Weather,"Sex, Drugs, Etc. (Sped Up Version)",
+User-Based Collaborative Filtering,dummy_user_43,2,text::all i need is you||nomarkmore,1.4885005677775212,All I Need Is You,NOMARKMORE,Exhibition Number Zero,
+User-Based Collaborative Filtering,dummy_user_43,3,text::summertime sadness r i o remix||deeperlove halo r i o,1.4885005677775212,Summertime Sadness - R.I.O. Remix,"Deeperlove, HALO, R.I.O.",Summertime Sadness (R.I.O. Remix),
+User-Based Collaborative Filtering,dummy_user_43,4,text::mr officer||sentino beathoven,1.0301698559990013,MR. OFFICER,"Sentino, Beathoven",KING SENTO PROLOG,
+User-Based Collaborative Filtering,dummy_user_43,5,text::slow it down||amy macdonald,0.9734156397780207,Slow It Down,Amy Macdonald,Life In A Beautiful Light,
+User-Based Collaborative Filtering,dummy_user_43,6,text::dolce vita||kizo bletka szpaku le ny,0.9734156397780207,DOLCE VITA,"Kizo, Bletka, Szpaku, Leśny",DOLCE VITA,
+User-Based Collaborative Filtering,dummy_user_43,7,text::i like the way you kiss me||artemas,0.9734156397780207,i like the way you kiss me,Artemas,yustyna,
+User-Based Collaborative Filtering,dummy_user_43,8,text::nie mog ci zapomnie radio edit||agnieszka chyli ska,0.9734156397780207,Nie mogę cię zapomnieć - Radio Edit,Agnieszka Chylińska,Nie Moge Cie Zapomniec,
+User-Based Collaborative Filtering,dummy_user_43,9,text::seya||gims morad sativamusic,0.9734156397780207,Seya,"GIMS, Morad, SativaMusic",Seya (Sped Up),
+User-Based Collaborative Filtering,dummy_user_43,10,text::sex drugs etc||beach weather,0.9734156397780207,"Sex, Drugs, Etc.",Beach Weather,Pineapple Sunrise,
+User-Based Collaborative Filtering,dummy_user_44,1,mbid::28b3c503-a01c-40a9-acff-bfc12f07e194,2.4742658765346657,Please Please Please,Sabrina Carpenter,Short n’ Sweet,28b3c503-a01c-40a9-acff-bfc12f07e194
+User-Based Collaborative Filtering,dummy_user_44,2,mbid::29b7345f-d351-4cde-8d24-166d826b3605,2.354581274487786,We Almost Broke Up Again Last Night,Sabrina Carpenter,Man’s Best Friend,29b7345f-d351-4cde-8d24-166d826b3605
+User-Based Collaborative Filtering,dummy_user_44,3,mbid::4921c2fe-0f4a-404f-88f5-233bcc7c74c2,2.331521299624535,I Don’t Know Who I Am Without You,Tessa Violet,MY GOD!,4921c2fe-0f4a-404f-88f5-233bcc7c74c2
+User-Based Collaborative Filtering,dummy_user_44,4,mbid::f79cd800-a7da-4bde-a8e3-acfade572f44,2.0662116397434436,Forgive,Bywater Call,Bywater Call,f79cd800-a7da-4bde-a8e3-acfade572f44
+User-Based Collaborative Filtering,dummy_user_44,5,mbid::632d23f2-389a-4a5a-aa7a-991218c8acd5,1.658157402952221,Purple Sun,Cannons,Fever Dream,632d23f2-389a-4a5a-aa7a-991218c8acd5
+User-Based Collaborative Filtering,dummy_user_44,6,text::fat bottomed girls||queen,1.658157402952221,Fat Bottomed Girls,Queen,Greatest Hits,
+User-Based Collaborative Filtering,dummy_user_44,7,mbid::091e0b15-507c-4900-8d97-8efd7b74a0ab,1.3697877682078787,All the Things She Said,t.A.T.u.,200 km/h in the Wrong Lane,091e0b15-507c-4900-8d97-8efd7b74a0ab
+User-Based Collaborative Filtering,dummy_user_44,8,mbid::68b0df7c-c642-4889-83e6-9c9e462a46c6,1.3697877682078787,Kiss the Dirt (Falling Down the Mountain),INXS,"Grand Theft Auto: Vice City, Volume 4: Flash FM",68b0df7c-c642-4889-83e6-9c9e462a46c6
+User-Based Collaborative Filtering,dummy_user_44,9,mbid::34793f36-70ca-4ea2-abb0-ac70dc6031f3,1.0583581586002855,Nightmare,Bywater Call,Bywater Call,34793f36-70ca-4ea2-abb0-ac70dc6031f3
+User-Based Collaborative Filtering,dummy_user_44,10,mbid::d036082b-6196-4859-8b3a-888090277e05,0.984793506279907,Over The Top,Kamomille,Time for love,d036082b-6196-4859-8b3a-888090277e05
+User-Based Collaborative Filtering,dummy_user_45,1,text::slipper sleaze||,1.6173287913457755,Slipper Sleaze,シートベルツ,Cowboy Bebop: Cowgirl Ed,
+User-Based Collaborative Filtering,dummy_user_45,2,text::victory fanfare||va,1.2583515097671039,Victory Fanfare,VA,Final Fantasy X Original Soundtrack,
+User-Based Collaborative Filtering,dummy_user_45,3,text::no hopes no dreams||va,1.2531775947928299,"No Hopes, No Dreams",VA,Final Fantasy X Original Soundtrack,
+User-Based Collaborative Filtering,dummy_user_45,4,text::wolf||aliceband,1.2531775947928299,Wolf,AlicebanD,Aliceband,
+User-Based Collaborative Filtering,dummy_user_45,5,text::friends||band of skulls,1.2466313638017672,Friends,Band of Skulls,The Twilight Saga: New Moon: Original Motion Picture Soundtrack,
+User-Based Collaborative Filtering,dummy_user_45,6,text::bella s lullaby||carter burwell,1.0571965589537282,Bella’s Lullaby,Carter Burwell,Twilight: Original Motion Picture Soundtrack,
+User-Based Collaborative Filtering,dummy_user_45,7,mbid::3a90ffeb-cafe-4f67-b60d-91e927b45fb2,1.0520226439794542,Shampoodle,"片岡真央, 朝日温子 & 戸高一生",Animal Crossing: New Leaf,3a90ffeb-cafe-4f67-b60d-91e927b45fb2
+User-Based Collaborative Filtering,dummy_user_45,8,text::beginning 2||c418,0.9999999999996689,Beginning 2,C418,Minecraft – Volume Beta,
+User-Based Collaborative Filtering,dummy_user_45,9,text::the birth of god||nobuo uematsu,0.9999999999996689,The Birth of God,Nobuo Uematsu,Final Fantasy VII Soundtrack,
+User-Based Collaborative Filtering,dummy_user_45,10,text::wolf like me||tv on the radio,0.9999999999996689,Wolf Like Me,TV on the Radio,Return to Cookie Mountain,
+User-Based Collaborative Filtering,dummy_user_46,1,text::walk this way||aerosmith,1.6367571162009378,Walk This Way,Aerosmith,Toys in the Attic,
+User-Based Collaborative Filtering,dummy_user_46,2,text::ace of spades||mot rhead,1.6081689633755019,Ace of Spades,Motörhead,Ace of Spades,
+User-Based Collaborative Filtering,dummy_user_46,3,text::rock you like a hurricane||scorpions,1.4486510050308523,Rock You Like a Hurricane,Scorpions,"The Metal Museum, Volume 20: Glam Metal",
+User-Based Collaborative Filtering,dummy_user_46,4,text::ring of fire||johnny cash,1.0738636121222942,Ring of Fire,Johnny Cash,Classic Cash: Hall of Fame Series,
+User-Based Collaborative Filtering,dummy_user_46,5,text::in the garden||johnny cash,0.999999999999631,In The Garden,Johnny Cash,Unearthed,
+User-Based Collaborative Filtering,dummy_user_46,6,text::more than a feeling||boston,0.999999999999631,More Than a Feeling,Boston,The Best of the Best Air Guitar Albums in the World… Ever!,
+User-Based Collaborative Filtering,dummy_user_46,7,text::sad but true||metallica,0.999999999999631,Sad but True,Metallica,Live Shit: Binge & Purge,
+User-Based Collaborative Filtering,dummy_user_46,8,text::there were the days||,0.999999999999631,Були деньки (There Were The Days),Воплі Відоплясова,Або або,
+User-Based Collaborative Filtering,dummy_user_46,9,text::celebration day||led zeppelin,0.999999999999631,Celebration Day,Led Zeppelin,Led Zeppelin III,
+User-Based Collaborative Filtering,dummy_user_46,10,text::my manta ray is all right demo 2||pixies,0.999999999999631,My Manta Ray Is All Right (Demo 2),Pixies,Doolittle 25,
+User-Based Collaborative Filtering,dummy_user_47,1,mbid::454ee7fd-3621-4d2c-a900-dc43b23d2ef4,2.7273548959684737,Come With Me,Röyksopp & KAREN HARDING,Nebulous Nights - An Ambient Excursion Into Profound Mysteries,454ee7fd-3621-4d2c-a900-dc43b23d2ef4
+User-Based Collaborative Filtering,dummy_user_47,2,mbid::1aa80b5b-0ce3-4f5a-9a1c-67823f332a12,2.360003319244097,Sorry,Röyksopp feat. Jamie Irrepressible,Profound Mysteries II,1aa80b5b-0ce3-4f5a-9a1c-67823f332a12
+User-Based Collaborative Filtering,dummy_user_47,3,mbid::8060eb6b-ca9e-4e5c-9f28-b2297b23665a,2.350683150345942,Let’s Get It Right,Röyksopp feat. Astrid S,Profound Mysteries II,8060eb6b-ca9e-4e5c-9f28-b2297b23665a
+User-Based Collaborative Filtering,dummy_user_47,4,mbid::6e2bdba2-3884-48fd-b082-61c3fb332c73,1.9833315736215653,What We Used to Say,Christian Löffler feat. Adna,Until We Meet Again,6e2bdba2-3884-48fd-b082-61c3fb332c73
+User-Based Collaborative Filtering,dummy_user_47,5,mbid::9a970c7a-83c6-492f-84d2-cf0c81b88c06,1.9833315736215653,Euphotic,Carbon Based Lifeforms,Interloper,9a970c7a-83c6-492f-84d2-cf0c81b88c06
+User-Based Collaborative Filtering,dummy_user_47,6,mbid::68a6f4bb-9559-4027-9170-4e921a65a891,1.7356891091576911,Figment,Cell,Onwards System,68a6f4bb-9559-4027-9170-4e921a65a891
+User-Based Collaborative Filtering,dummy_user_47,7,mbid::535c2591-e6f1-43c9-8971-e70b65f967cd,1.6804946374765177,Moments We Lost,Röyksopp & Susanne Sundfør,Nebulous Nights - An Ambient Excursion Into Profound Mysteries,535c2591-e6f1-43c9-8971-e70b65f967cd
+User-Based Collaborative Filtering,dummy_user_47,8,mbid::9e259b74-b7ae-4d84-a7fc-d315a0176116,1.6711744685783623,Metrosat 4 (remastered),Carbon Based Lifeforms,ALT:02,9e259b74-b7ae-4d84-a7fc-d315a0176116
+User-Based Collaborative Filtering,dummy_user_47,9,mbid::4b57faab-90fc-47a9-a9b8-13e53c832620,1.6711744685783623,Our Rhythm,Christian Löffler,Until We Meet Again,4b57faab-90fc-47a9-a9b8-13e53c832620
+User-Based Collaborative Filtering,dummy_user_47,10,mbid::d0690ccb-75af-41a0-93a1-009f8c5bc25e,1.6711744685783623,Starfish,Carbon Based Lifeforms feat. Karin My,Seeker,d0690ccb-75af-41a0-93a1-009f8c5bc25e
+User-Based Collaborative Filtering,dummy_user_48,1,text::vaaya moodi summa iru da||k krishna kumar,2.338725836454364,Vaaya moodi summa iru da,K. Krishna Kumar,Vaaya moodi summa iru da,
+User-Based Collaborative Filtering,dummy_user_48,2,text::omana penne||a r rahman,1.974677369545441,Omana Penne,A.R. Rahman,Vinnaithaandi Varuvaayaa (Original Motion Picture Soundtrack),
+User-Based Collaborative Filtering,dummy_user_48,3,text::vilambara idaiveli from imaikkaa nodigal||srinisha jayaseelan hiphop tamizha sudarshan ashok christopher stanley,1.4535952051709555,"Vilambara Idaiveli (From ""Imaikkaa Nodigal"")","Srinisha Jayaseelan, Hiphop Tamizha, Sudarshan Ashok, Christopher Stanley","Vilambara Idaiveli (From ""Imaikkaa Nodigal"")",
+User-Based Collaborative Filtering,dummy_user_48,4,text::veera raja veera||composition based on a dagarvani tradition dhrupad shankar mahadevan k s chithra and harini,0.9873386847727205,Veera Raja Veera,"Composition Based on a Dagarvani Tradition Dhrupad, Shankar Mahadevan, K.S. Chithra, and Harini",,
+User-Based Collaborative Filtering,dummy_user_48,5,text::veera raja veera||a r rahman shankar mahadevan k s chithra and harini,0.9873386847727205,Veera Raja Veera,"A.R. Rahman, Shankar Mahadevan, K.S. Chithra, and Harini",Ponniyin Selvan Part-2 (Original Motion Picture Soundtrack),
+User-Based Collaborative Filtering,dummy_user_48,6,text::chinnanjiru nilave||a r rahman haricharan,0.9873386847727205,Chinnanjiru Nilave,A. R. Rahman & Haricharan,Ponniyin Selvan Part-2 (Original Motion Picture Soundtrack),
+User-Based Collaborative Filtering,dummy_user_48,7,text::yetho yetho from gandhi talks tamil||a r rahman amina rafiq shridhar ramesh pa vijay,0.9873386847727205,"Yetho Yetho (From ""Gandhi Talks"") (Tamil)","A.R. Rahman, Amina Rafiq, Shridhar Ramesh, Pa. Vijay","Yetho Yetho (From ""Gandhi Talks"") (Tamil)",
+User-Based Collaborative Filtering,dummy_user_48,8,text::anju vanna poove reprise||a r rahman karthik netha,0.9873386847727205,Anju Vanna Poove (Reprise),"A.R. Rahman, Karthik Netha",Thug Life (Tamil),
+User-Based Collaborative Filtering,dummy_user_48,9,text::kadhal kappal||santhosh narayanan muthamil,0.9873386847727205,Kadhal Kappal,"Santhosh Narayanan, Muthamil",Iraivi (Original Motion Picture Soundtrack),
+User-Based Collaborative Filtering,dummy_user_48,10,text::muddugare yashoda sooraj santhosh music lounge||wonderwall media network,0.9873386847727205,Muddugare Yashoda - Sooraj Santhosh - Music Lounge,Wonderwall Media Network,,
+User-Based Collaborative Filtering,dummy_user_49,1,text::pigeonometry||aesop rock,1.9845764185760146,Pigeonometry,Aesop Rock,Integrated Tech Solutions,
+User-Based Collaborative Filtering,dummy_user_49,2,text::iceheart||yung lean,1.9845764185760146,Iceheart,Yung Lean,Starz,
+User-Based Collaborative Filtering,dummy_user_49,3,text::dance in the dark||yung lean,1.7574959441004963,Dance in the Dark,Yung Lean,Starz,
+User-Based Collaborative Filtering,dummy_user_49,4,text::butterfly paralyzed||yung lean,1.6858344331276673,Butterfly Paralyzed,Yung Lean,Starz,
+User-Based Collaborative Filtering,dummy_user_49,5,text::cutie pie||jpegmafia,1.6858344331276673,CUTIE PIE!,JPEGMAFIA,LP!,
+User-Based Collaborative Filtering,dummy_user_49,6,text::lifted in the ocean||pretend,1.6858344331276673,Lifted in the Ocean,Pretend,Tapestry'd Life,
+User-Based Collaborative Filtering,dummy_user_49,7,text::bermuda||aesop rock lealani,1.6736340621425991,Bermuda,"Aesop Rock, Lealani",Integrated Tech Solutions,
+User-Based Collaborative Filtering,dummy_user_49,8,text::boy s theme||brave little abacus,1.3748920766942518,Boy's Theme,Brave Little Abacus,Just Got Back from the Discomfort We're Alright,
+User-Based Collaborative Filtering,dummy_user_49,9,text::the d elkan||hella,1.3748920766942518,The D.Elkan,Hella,Hold Your Horse Is,
+User-Based Collaborative Filtering,dummy_user_49,10,text::infinity fill goose down||aesop rock,1.3748920766942518,Infinity Fill Goose Down,Aesop Rock,Integrated Tech Solutions,
+User-Based Collaborative Filtering,dummy_user_5,1,text::into it||chase atlantic,2.924035062652211,Into It,Chase Atlantic,Chase Atlantic,
+User-Based Collaborative Filtering,dummy_user_5,2,text::higher ground||odesza naomi wild,1.5386401791927244,Higher Ground,"ODESZA, Naomi Wild",A Moment Apart,
+User-Based Collaborative Filtering,dummy_user_5,3,text::habits stay high||tove lo,1.5386401791927244,Habits (Stay High),Tove Lo,Queen Of The Clouds,
+User-Based Collaborative Filtering,dummy_user_5,4,text::lose my mind feat mr gabriel||jai wolf,1.5386401791927244,Lose My Mind (feat. Mr Gabriel),Jai Wolf,The Cure To Loneliness,
+User-Based Collaborative Filtering,dummy_user_5,5,text::dollhouse||melanie martinez,1.5386401791927244,Dollhouse,Melanie Martinez,Cry Baby (Deluxe Edition),
+User-Based Collaborative Filtering,dummy_user_5,6,text::gooey||glass animals,1.5386401791927244,Gooey,Glass Animals,ZABA,
+User-Based Collaborative Filtering,dummy_user_5,7,text::never come back||caribou,1.5386401791927244,Never Come Back,Caribou,Suddenly,
+User-Based Collaborative Filtering,dummy_user_5,8,text::supercut||lorde,1.5386401791927244,Supercut,Lorde,Melodrama,
+User-Based Collaborative Filtering,dummy_user_5,9,text::starlight||jai wolf mr gabriel,1.5386401791927244,Starlight,"Jai Wolf, Mr Gabriel",Starlight,
+User-Based Collaborative Filtering,dummy_user_5,10,text::soap||melanie martinez,1.5386401791927244,Soap,Melanie Martinez,Cry Baby (Deluxe Edition),
+User-Based Collaborative Filtering,dummy_user_50,1,text::immigrant song||led zeppelin,1.8748992772699375,Immigrant Song,Led Zeppelin,Led Zeppelin III,
+User-Based Collaborative Filtering,dummy_user_50,2,text::paranoid||black sabbath,1.4413927134914635,Paranoid,Black Sabbath,Paranoid,
+User-Based Collaborative Filtering,dummy_user_50,3,text::ring of fire||johnny cash,1.4199107213088016,Ring of Fire,Johnny Cash,Classic Cash: Hall of Fame Series,
+User-Based Collaborative Filtering,dummy_user_50,4,text::purple haze||jimi hendrix,1.2510509189211534,Purple Haze,Jimi Hendrix,The Ultimate Experience,
+User-Based Collaborative Filtering,dummy_user_50,5,text::she s on it||beastie boys,0.9999999999996352,She’s on It,Beastie Boys,She’s on It,
+User-Based Collaborative Filtering,dummy_user_50,6,text::sunny side up||faith no more,0.9999999999996352,Sunny Side Up,Faith No More,Sol Invictus,
+User-Based Collaborative Filtering,dummy_user_50,7,text::i can t get no satisfaction||the rolling stones,0.9999999999996352,(I Can't Get No) Satisfaction,The Rolling Stones,Big Hits (High Tide and Green Grass),
+User-Based Collaborative Filtering,dummy_user_50,8,text::another brick in the wall part 2||pink floyd,0.9999999999996352,"Another Brick in the Wall, Part 2",Pink Floyd,The Wall,
+User-Based Collaborative Filtering,dummy_user_50,9,text::snakes of goliath||candlemass,0.9999999999996352,Snakes Of Goliath,Candlemass,The Pendulum,
+User-Based Collaborative Filtering,dummy_user_50,10,text::guilty of love live in glasgow march 1st 1984||whitesnake,0.9999999999996352,"Guilty of Love (Live in Glasgow, March 1st, 1984)",Whitesnake,Slide It In,
+User-Based Collaborative Filtering,dummy_user_51,1,text::ethereal misery||incantation,1.68193235050537,Ethereal Misery,Incantation,Diabolical Conquest,
+User-Based Collaborative Filtering,dummy_user_51,2,text::defiled 1995 defiled demo||primitive brutality,1.368490965499722,Defiled - 1995 Defiled Demo,Primitive Brutality,Ten Years,
+User-Based Collaborative Filtering,dummy_user_51,3,text::sanctum of deceit||organectomy,1.368490965499722,Sanctum of Deceit,Organectomy,Domain of the Wretched,
+User-Based Collaborative Filtering,dummy_user_51,4,text::slithering maceration of ulcerous facial tissue||general surgery,1.368490965499722,Slithering Maceration of Ulcerous Facial Tissue,General Surgery,Necrology - Reissue,
+User-Based Collaborative Filtering,dummy_user_51,5,text::grotesque laceration of mortified flesh||general surgery,1.3471600927325496,Grotesque Laceration of Mortified Flesh,General Surgery,Necrology - Reissue,
+User-Based Collaborative Filtering,dummy_user_51,6,text::lord of the dead live in holland feb 3 2002||mortician,1.0763804532612464,"Lord Of The Dead - Live in Holland Feb 3, 2002",Mortician,Zombie Massacre Live,
+User-Based Collaborative Filtering,dummy_user_51,7,text::shadows of the ancient empire||incantation,1.0763804532612464,Shadows of the Ancient Empire,Incantation,Diabolical Conquest,
+User-Based Collaborative Filtering,dummy_user_51,8,text::mindlock 1999 xenomorph demo||primitive brutality,1.055049580494074,Mindlock - 1999 Xenomorph Demo,Primitive Brutality,Ten Years,
+User-Based Collaborative Filtering,dummy_user_51,9,text::the succulent aftermath of a subdural haemorrhage||general surgery,1.055049580494074,The Succulent Aftermath of a Subdural Haemorrhage,General Surgery,Necrology - Reissue,
+User-Based Collaborative Filtering,dummy_user_51,10,text::world of sorrow 1994 spoils demo||primitive brutality,1.055049580494074,World Of Sorrow - 1994 Spoils Demo,Primitive Brutality,Ten Years,
+User-Based Collaborative Filtering,dummy_user_52,1,text::walking the streets of a former hell||zun,1.2364425885320391,Walking the Streets of a Former Hell,ZUN,Touhou Chireiden ~ Subterranean Animism Original Soundtrack,
+User-Based Collaborative Filtering,dummy_user_52,2,text::isn t it lovely||yoko shimomura,0.9999999999996834,Isn't It Lovely?,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+User-Based Collaborative Filtering,dummy_user_52,3,text::song of the night sparrow night bird||zun,0.9999999999996834,Song of the Night Sparrow ~ Night Bird,ZUN,Touhou Eiyashou ~ Imperishable Night Original Soundtrack,
+User-Based Collaborative Filtering,dummy_user_52,4,text::a great success||dracula9antichapel,0.9999999999996834,A Great Success,Dracula9AntiChapel,Final Fantasy VII Arranged Soundtrack,
+User-Based Collaborative Filtering,dummy_user_52,5,text::love colored master spark||zun,0.9999999999996834,Love-Colored Master Spark,ZUN,Touhou Eiyashou ~ Imperishable Night Original Soundtrack,
+User-Based Collaborative Filtering,dummy_user_52,6,text::just for love l a 2||,0.9999999999996834,just for love ~ L.A. #2,梶浦由記,El Cazador de la Bruja Original Soundtrack 2,
+User-Based Collaborative Filtering,dummy_user_52,7,text::boss battle 1 second half||nintendo,0.8187321210751132,Boss Battle #1 (Second Half),Nintendo,The Legend of Zelda: Twilight Princess HD Original Soundtrack | ゼルダの伝説 トワイライトプリンセス HD オリジナルサウンドトラック,
+User-Based Collaborative Filtering,dummy_user_52,8,text::it began with a letter||yoko shimomura,0.8187321210751132,It Began with a Letter,Yoko Shimomura,KINGDOM HEARTS -HD 1.5 ReMIX- (Original Soundtrack),
+User-Based Collaborative Filtering,dummy_user_52,9,text::caravan||kasper villaume trio,0.8187321210751132,Caravan,Kasper Villaume Trio,"The Best Jazz Audiophile Recommended, Volume 3",
+User-Based Collaborative Filtering,dummy_user_52,10,text::the home of dragons||yoko shimomura,0.8187321210751132,The Home of Dragons,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+User-Based Collaborative Filtering,dummy_user_53,1,text::te vi venir||sin bandera leonel garcia,1.6843336014409993,Te Vi Venir,Sin Bandera • Leonel Garcia,Sin Bandera,
+User-Based Collaborative Filtering,dummy_user_53,2,text::qui n entiende a las mujeres||pepe aguilar,1.6843336014409993,¿Quién Entiende a Las Mujeres?,Pepe Aguilar,Mi Historia: Con Mariachi,
+User-Based Collaborative Filtering,dummy_user_53,3,text::quiero morir en tu piel||willie gonzalez,1.6602692057504393,Quiero Morir En Tu Piel,Willie Gonzalez,Grandes Exitos,
+User-Based Collaborative Filtering,dummy_user_53,4,text::aquel lugar||adolescent s orquesta,1.6602692057504393,Aquel Lugar,Adolescent's Orquesta,La Historia... Los Éxitos,
+User-Based Collaborative Filtering,dummy_user_53,5,text::entra en mi vida||sin bandera leonel garcia noel schajris,1.4559187807389347,Entra en Mi Vida,Sin Bandera • Leonel Garcia • Noel Schajris,Sin Bandera,
+User-Based Collaborative Filtering,dummy_user_53,6,text::ven dev rame otra vez||charlie cruz,1.3750153673644723,Ven Devórame Otra Vez,Charlie Cruz,Como Nunca,
+User-Based Collaborative Filtering,dummy_user_53,7,text::si t te vas||pepe aguilar,1.3750153673644723,Si tú Te Vas,Pepe Aguilar,Mi Historia: Con Mariachi,
+User-Based Collaborative Filtering,dummy_user_53,8,text::ni que valieras tanto||el poder del norte,1.0656971332879457,Ni Que Valieras Tanto,El Poder del Norte,Lo Más Escuchado De,
+User-Based Collaborative Filtering,dummy_user_53,9,text::fabricando fantas as||tito nieves,0.9847937199134833,Fabricando fantasías,Tito Nieves,Noches Latinas 3,
+User-Based Collaborative Filtering,dummy_user_53,10,text::luna||ana gabriel,0.9847937199134833,Luna,Ana Gabriel,Luna,
+User-Based Collaborative Filtering,dummy_user_54,1,text::dante s inferno||iced earth,1.1190892920935234,Dante's Inferno,Iced Earth,Burnt Offerings,
+User-Based Collaborative Filtering,dummy_user_54,2,text::woman of dark desires||bathory,0.9674899693820687,Woman of Dark Desires,Bathory,Under the Sign of the Black Mark,
+User-Based Collaborative Filtering,dummy_user_54,3,text::we live||electric wizard,0.9674899693820687,We Live,Electric Wizard,We Live,
+User-Based Collaborative Filtering,dummy_user_54,4,text::wake||ihsahn,0.9674899693820687,Wake,Ihsahn,Ámr,
+User-Based Collaborative Filtering,dummy_user_54,5,text::weedsconsin||bongzilla,0.9674899693820687,Weedsconsin,Bongzilla,Weedsconsin (Deluxe Edition),
+User-Based Collaborative Filtering,dummy_user_54,6,text::you borrowed||helmet,0.9674899693820687,You Borrowed,Helmet,Meantime,
+User-Based Collaborative Filtering,dummy_user_54,7,text::twin black angels||ihsahn,0.9674899693820687,Twin Black Angels,Ihsahn,Ámr,
+User-Based Collaborative Filtering,dummy_user_54,8,text::tricentennial||battles,0.9674899693820687,Tricentennial,Battles,La Di Da Di,
+User-Based Collaborative Filtering,dummy_user_54,9,text::ved steingard remaster 2021||borknagar,0.9674899693820687,Ved Steingard - Remaster 2021,Borknagar,Borknagar (Remaster 2021),
+User-Based Collaborative Filtering,dummy_user_54,10,text::to feel something||converge,0.9674899693820687,To Feel Something,Converge,Love Is Not Enough,
+User-Based Collaborative Filtering,dummy_user_55,1,mbid::d6684c4a-7dd5-48d7-ba42-e6d4fccdcdab,2.6603324109385107,Geiger,Cell,Onwards System,d6684c4a-7dd5-48d7-ba42-e6d4fccdcdab
+User-Based Collaborative Filtering,dummy_user_55,2,mbid::9b5400bc-f155-48ee-8811-f0369f197797,2.416089770170297,Misconceptions / The Crux of It All,Röyksopp & Astrid S,Nebulous Nights - An Ambient Excursion Into Profound Mysteries,9b5400bc-f155-48ee-8811-f0369f197797
+User-Based Collaborative Filtering,dummy_user_55,3,mbid::31b51b2b-de17-4ccd-8437-25f0abbae92a,2.0438985294510403,Reaching for Secrets,Röyksopp & Maurissa Rose,Nebulous Nights - An Ambient Excursion Into Profound Mysteries,31b51b2b-de17-4ccd-8437-25f0abbae92a
+User-Based Collaborative Filtering,dummy_user_55,4,mbid::a8eb2940-b706-4e35-afd2-f15feec4eb20,2.0438985294510403,Remembering the Departed,Röyksopp,Profound Mysteries II,a8eb2940-b706-4e35-afd2-f15feec4eb20
+User-Based Collaborative Filtering,dummy_user_55,5,mbid::ee406fd4-5c81-4e24-8932-efcb4c5928d0,1.7330076036452402,"Bloom, Pt. 1",Carbon Based Lifeforms feat. Karin My,Seeker,ee406fd4-5c81-4e24-8932-efcb4c5928d0
+User-Based Collaborative Filtering,dummy_user_55,6,mbid::68a6f4bb-9559-4027-9170-4e921a65a891,1.7276596335211114,Figment,Cell,Onwards System,68a6f4bb-9559-4027-9170-4e921a65a891
+User-Based Collaborative Filtering,dummy_user_55,7,mbid::c9d19991-8e7c-463b-99b1-5193bb7cbad8,1.6663593186076548,Drawing Out,Cell,Onwards System,c9d19991-8e7c-463b-99b1-5193bb7cbad8
+User-Based Collaborative Filtering,dummy_user_55,8,text::no distance can dim our light feat adna||christian l ffler adna,1.6663593186076548,No Distance Can Dim Our Light (feat. Adna),"Christian Löffler, Adna",Until We Meet Again,
+User-Based Collaborative Filtering,dummy_user_55,9,mbid::0a1edcdb-dc54-4a12-b71e-7d7746020483,1.3608163629259837,Home,Christian Löffler,Until We Meet Again,0a1edcdb-dc54-4a12-b71e-7d7746020483
+User-Based Collaborative Filtering,dummy_user_55,10,mbid::30d08f4c-d825-4ae1-b79c-44242cddd7c0,1.3608163629259837,Some Resolve,Röyksopp,Profound Mysteries II,30d08f4c-d825-4ae1-b79c-44242cddd7c0
+User-Based Collaborative Filtering,dummy_user_56,1,text::pachinko pt 1||moron police,1.2524280906187284,"Pachinko, Pt. 1",Moron Police,Pachinko,
+User-Based Collaborative Filtering,dummy_user_56,2,text::animaru||mei semones,0.999999999999638,Animaru,Mei Semones,Animaru,
+User-Based Collaborative Filtering,dummy_user_56,3,text::shrevident||john ferrara,0.999999999999638,Shrevident,John Ferrara,Skinned Knees and Make Believe,
+User-Based Collaborative Filtering,dummy_user_56,4,text::solarpunk||immortal onion,0.999999999999638,SOLARPUNK,Immortal Onion,Technaturalism,
+User-Based Collaborative Filtering,dummy_user_56,5,text::bangladesh||the sound of animals fighting,0.999999999999638,Bangladesh,The Sound Of Animals Fighting,The Maiden,
+User-Based Collaborative Filtering,dummy_user_56,6,mbid::f77eb95d-3b39-4746-9117-b75b30beb60c,0.999999999999638,What Adventures Await Us?,Secret Gardens,everbloom,f77eb95d-3b39-4746-9117-b75b30beb60c
+User-Based Collaborative Filtering,dummy_user_56,7,mbid::fe76f440-37d8-4b76-9012-906de20ccc0e,0.999999999999638,The Weight,Agriculture,The Spiritual Sound,fe76f440-37d8-4b76-9012-906de20ccc0e
+User-Based Collaborative Filtering,dummy_user_56,8,text::dissimulato||colin self,0.999999999999638,Dissimulato,Colin Self,respite ∞ levity for the nameless ghost in crisis,
+User-Based Collaborative Filtering,dummy_user_56,9,text::ok doomer||immortal onion,0.999999999999638,OK DOOMER,Immortal Onion,Technaturalism,
+User-Based Collaborative Filtering,dummy_user_56,10,text::forgetting||pile,0.999999999999638,Forgetting,Pile,All Fiction,
+User-Based Collaborative Filtering,dummy_user_57,1,text::battle lines||kero kero bonito,1.986402137631784,Battle Lines,Kero Kero Bonito,Civilisation,
+User-Based Collaborative Filtering,dummy_user_57,2,text::so what||jane remover,1.986402137631784,So What?,Jane Remover,♡,
+User-Based Collaborative Filtering,dummy_user_57,3,text::make believe||kero kero bonito,1.327041834675412,Make Believe,Kero Kero Bonito,Time 'n' Place,
+User-Based Collaborative Filtering,dummy_user_57,4,text::flight b741||king gizzard the lizard wizard,1.327041834675412,Flight b741,King Gizzard & The Lizard Wizard,Flight b741,
+User-Based Collaborative Filtering,dummy_user_57,5,text::feel good inc||gorillaz,1.300240356447037,Feel Good Inc.,Gorillaz,Demon Days,
+User-Based Collaborative Filtering,dummy_user_57,6,text::the break crimson glass decomposition||heaven pierce her,1.300240356447037,The Break (Crimson Glass deComposition),Heaven Pierce Her,Ultrakill: Fraud (Original Game Soundtrack),
+User-Based Collaborative Filtering,dummy_user_57,7,text::the title track||origami angel,1.300240356447037,The Title Track,Origami Angel,Somewhere City,
+User-Based Collaborative Filtering,dummy_user_57,8,text::flyway||kero kero bonito,1.0394049544308603,Flyway,Kero Kero Bonito,Time 'n' Place,
+User-Based Collaborative Filtering,dummy_user_57,9,text::no way back||the protomen,0.993201068815892,No Way Back,The Protomen,Act III: This City Made Us,
+User-Based Collaborative Filtering,dummy_user_57,10,text::starstud feat sarah bonito||matt watson,0.993201068815892,STARSTUD (feat. Sarah Bonito),Matt Watson,STARSTUD,
+User-Based Collaborative Filtering,dummy_user_58,1,text::walk this way||aerosmith,1.633636872642995,Walk This Way,Aerosmith,Toys in the Attic,
+User-Based Collaborative Filtering,dummy_user_58,2,text::crazy train||ozzy osbourne,1.2616123362376028,Crazy Train,Ozzy Osbourne,Blizzard of Ozz,
+User-Based Collaborative Filtering,dummy_user_58,3,text::enter sandman||metallica,1.2491582344512688,Enter Sandman,Metallica,"2004-06-08: Ludwigshafen, Germany",
+User-Based Collaborative Filtering,dummy_user_58,4,text::there were the days||,0.9999999999996302,Були деньки (There Were The Days),Воплі Відоплясова,Або або,
+User-Based Collaborative Filtering,dummy_user_58,5,text::they re coming to take me away||butcher babies,0.9999999999996302,They’re Coming to Take Me Away,Butcher Babies,Uncovered,
+User-Based Collaborative Filtering,dummy_user_58,6,text::more than a feeling||boston,0.9999999999996302,More Than a Feeling,Boston,The Best of the Best Air Guitar Albums in the World… Ever!,
+User-Based Collaborative Filtering,dummy_user_58,7,text::el motor del amor||schrotthagen,0.9999999999996302,El Motor Del Amor,Schrotthagen,Schubkraft,
+User-Based Collaborative Filtering,dummy_user_58,8,text::thawed synthapella||johnatron sferro,0.9999999999996302,Thawed (Synthapella),Johnatron & Sferro,Frozen,
+User-Based Collaborative Filtering,dummy_user_58,9,text::man in black||johnny cash,0.9999999999996302,Man in Black,Johnny Cash,Man In Black,
+User-Based Collaborative Filtering,dummy_user_58,10,text::sad but true||metallica,0.9999999999996302,Sad but True,Metallica,Live Shit: Binge & Purge,
+User-Based Collaborative Filtering,dummy_user_59,1,mbid::51e66c1c-1666-4962-8b21-5d3e705ee57a,4.986114009611477,YES MOM,Tessa Violet,MY GOD!,51e66c1c-1666-4962-8b21-5d3e705ee57a
+User-Based Collaborative Filtering,dummy_user_59,2,mbid::e33b0965-9031-496e-814e-fe498d061bca,2.7271501883733813,Bed Chem,Sabrina Carpenter,Short n’ Sweet,e33b0965-9031-496e-814e-fe498d061bca
+User-Based Collaborative Filtering,dummy_user_59,3,mbid::6af83cf4-2b5e-4bcf-aa04-5921ae79416c,2.4111607840325093,When Did You Get Hot?,Sabrina Carpenter,Man’s Best Friend,6af83cf4-2b5e-4bcf-aa04-5921ae79416c
+User-Based Collaborative Filtering,dummy_user_59,4,mbid::0cf59b15-ea57-4b7f-b843-95afd1046b43,2.405318618924597,Prove Your Love,Taylor Dayne,Greatest Hits,0cf59b15-ea57-4b7f-b843-95afd1046b43
+User-Based Collaborative Filtering,dummy_user_59,5,mbid::48f73745-0235-4244-9610-82f506fb40a7,2.343825550297171,Tears,Sabrina Carpenter,Man’s Best Friend,48f73745-0235-4244-9610-82f506fb40a7
+User-Based Collaborative Filtering,dummy_user_59,6,mbid::7360156c-aebf-4d1b-a5cc-75c967ed50e7,1.7293732369391641,Just do it,Kamomille,Easy,7360156c-aebf-4d1b-a5cc-75c967ed50e7
+User-Based Collaborative Filtering,dummy_user_59,7,mbid::9954bd71-6d31-4b0d-adc9-2165d77363ed,1.6620380032038258,Walk On By,Bywater Call,Bywater Call,9954bd71-6d31-4b0d-adc9-2165d77363ed
+User-Based Collaborative Filtering,dummy_user_59,8,mbid::8b9001a0-ca7d-4dff-a2a9-254fc0678a02,1.3577329290787783,Over and Over,Bywater Call,Bywater Call,8b9001a0-ca7d-4dff-a2a9-254fc0678a02
+User-Based Collaborative Filtering,dummy_user_59,9,text::in the dark||purple disco machine sophie and the giants,1.053427854953731,In The Dark,Purple Disco Machine / Sophie and the Giants,Exotica (Deluxe),
+User-Based Collaborative Filtering,dummy_user_59,10,text::hypnotized||purple disco machine sophie and the giants,1.053427854953731,Hypnotized,Purple Disco Machine / Sophie and the Giants,Exotica (Deluxe),
+User-Based Collaborative Filtering,dummy_user_6,1,text::happppy song||soooo,2.712793281260951,Happppy song,Soooo,二つ目小僧 2016-2018,
+User-Based Collaborative Filtering,dummy_user_6,2,text::chronostasis||release hallucination,1.8693284207228762,Chronostasis,Release Hallucination,Chronostasis,
+User-Based Collaborative Filtering,dummy_user_6,3,text::in the zone||ken ashcorp,1.8085288541739672,In The Zone,Ken Ashcorp,In The Zone,
+User-Based Collaborative Filtering,dummy_user_6,4,text::the divine comedy||frums,1.8085288541739672,The Divine Comedy,Frums,metacontinues,
+User-Based Collaborative Filtering,dummy_user_6,5,text::belle de nuit||,0.9042644270869836,belle de nuit,黒皇帝,,
+User-Based Collaborative Filtering,dummy_user_6,6,text::at ends||marzuku,0.9042644270869836,At Ends,Marzuku,Colliding Stars,
+User-Based Collaborative Filtering,dummy_user_6,7,text::tight||mindless self indulgence,0.9042644270869836,Tight,Mindless Self Indulgence,Tighter,
+User-Based Collaborative Filtering,dummy_user_6,8,text::zombie||the cranberries,0.9042644270869836,Zombie,The Cranberries,No Need to Argue,
+User-Based Collaborative Filtering,dummy_user_6,9,text::xnor xnor xnor||frums,0.9042644270869836,XNOR XNOR XNOR,Frums,metacontinues,
+User-Based Collaborative Filtering,dummy_user_6,10,text::deep blue||heaven pierce her,0.9042644270869836,Deep Blue,Heaven Pierce Her,Ultrakill: Imperfect Hatred (Original Game Soundtrack),
+User-Based Collaborative Filtering,dummy_user_60,1,text::malignant nexus||wormed,0.999999999999635,Malignant Nexus,Wormed,Omegon,
+User-Based Collaborative Filtering,dummy_user_60,2,text::neon gray||pile,0.999999999999635,Neon Gray,Pile,All Fiction,
+User-Based Collaborative Filtering,dummy_user_60,3,mbid::d275da4b-3b28-4e62-87fa-8b2ca1444cbf,0.999999999999635,Weaker Than Me,Lost Crowns,The Heart Is In the Body,d275da4b-3b28-4e62-87fa-8b2ca1444cbf
+User-Based Collaborative Filtering,dummy_user_60,4,text::j ai peur de partir||terralgia,0.999999999999635,J’ai peur de partir,Terralgia,The Living Weight Of The World,
+User-Based Collaborative Filtering,dummy_user_60,5,text::senkrechte welten||aara,0.999999999999635,Senkrechte Welten,AARA,Eiger,
+User-Based Collaborative Filtering,dummy_user_60,6,text::one of those people||snowpoet,0.999999999999635,one of those people,Snowpoet,Heartstrings,
+User-Based Collaborative Filtering,dummy_user_60,7,text::zarigani||mei semones,0.999999999999635,Zarigani,Mei Semones,Animaru,
+User-Based Collaborative Filtering,dummy_user_60,8,text::lemon||the callous daoboys,0.999999999999635,Lemon,The Callous Daoboys,I Don’t Want to See You in Heaven,
+User-Based Collaborative Filtering,dummy_user_60,9,text::losing faith||colin self,0.999999999999635,Losing Faith,Colin Self,respite ∞ levity for the nameless ghost in crisis,
+User-Based Collaborative Filtering,dummy_user_60,10,text::dr quinn medicine woman||milton man gogh,0.999999999999635,Dr. Quinn Medicine Woman,Milton Man Gogh,Fully Stretched,
+User-Based Collaborative Filtering,dummy_user_61,1,text::see||ihsahn,1.5403912384304255,See,Ihsahn,Das Seelenbrechen,
+User-Based Collaborative Filtering,dummy_user_61,2,text::luu le||battles,1.5403912384304255,Luu Le,Battles,La Di Da Di,
+User-Based Collaborative Filtering,dummy_user_61,3,text::the virgin||daughters,1.5403912384304255,The Virgin,Daughters,Daughters,
+User-Based Collaborative Filtering,dummy_user_61,4,text::dante s inferno||iced earth,1.1212461320663762,Dante's Inferno,Iced Earth,Burnt Offerings,
+User-Based Collaborative Filtering,dummy_user_61,5,text::state of non return||om,0.9797681723972372,State of Non-Return,Om,Advaitic Songs,
+User-Based Collaborative Filtering,dummy_user_61,6,text::in the meantime||helmet,0.9797681723972372,In the Meantime,Helmet,Meantime,
+User-Based Collaborative Filtering,dummy_user_61,7,text::some kind of antichrist||melvins,0.9797681723972372,Some Kind Of Antichrist,Melvins,Savage Imperial Death March,
+User-Based Collaborative Filtering,dummy_user_61,8,text::death hour||melvins,0.9797681723972372,Death Hour,Melvins,Savage Imperial Death March,
+User-Based Collaborative Filtering,dummy_user_61,9,text::sorrowfilled||dismember,0.9797681723972372,Sorrowfilled,Dismember,Indecent & Obscene,
+User-Based Collaborative Filtering,dummy_user_61,10,text::dot net||battles,0.9797681723972372,Dot Net,Battles,La Di Da Di,
+User-Based Collaborative Filtering,dummy_user_62,1,text::roulette||system of a down,1.8281342648936165,Roulette,System of a Down,Steal This Album!,
+User-Based Collaborative Filtering,dummy_user_62,2,text::deadpool||hoshimachi suisei kaf,1.746577253355291,DEADPOOL,Hoshimachi Suisei; KAF,SHINSEI MOKUROKU,
+User-Based Collaborative Filtering,dummy_user_62,3,text::caramel pain||hoshimachi suisei,1.2581346458099671,Caramel Pain,Hoshimachi Suisei,SHINSEI MOKUROKU,
+User-Based Collaborative Filtering,dummy_user_62,4,text::cigaro||system of a down,1.032091892036815,Cigaro,System of a Down,Mezmerize,
+User-Based Collaborative Filtering,dummy_user_62,5,text::don t stop the music feat kanae asaba||nhato,0.9962331756812147,Don't Stop The Music feat. Kanae Asaba,Nhato,beatmania IIDX 28 BISTROVER ORIGINAL SOUNDTRACK,
+User-Based Collaborative Filtering,dummy_user_62,6,text::new adventure||pascal michael stiefel,0.9962331756812147,New Adventure,Pascal Michael Stiefel,A Hat In Time OST,
+User-Based Collaborative Filtering,dummy_user_62,7,text::instrumental||level nine seibin,0.9962331756812147,ユニバーサル・スパイス！！！ (Instrumental),LEVEL NINE; Seibin,ユニバーサル・スパイス！！！ (GODDESS OF VICTORY：NIKKE Original Soundtrack),
+User-Based Collaborative Filtering,dummy_user_62,8,text::undefeatable feat kellin quinn||sega tomoya ohtani kellin quinn,0.9962331756812147,Undefeatable (feat. Kellin Quinn),SEGA / Tomoya Ohtani; Kellin Quinn,Sonic Frontiers Original Soundtrack Stillness & Motion,
+User-Based Collaborative Filtering,dummy_user_62,9,text::wonderland||band maid,0.9962331756812147,Wonderland,BAND-MAID,CONQUEROR,
+User-Based Collaborative Filtering,dummy_user_62,10,text::the only thing i know for real maniac agenda mix||jamie christopherson,0.9962331756812147,The Only Thing I Know For Real (Maniac Agenda Mix),Jamie Christopherson,Metal Gear Rising: Revengeance: Vocal Tracks,
+User-Based Collaborative Filtering,dummy_user_63,1,text::vietnam||myomouse,3.6646125824893994,VIETNAM,MyoMouse,,
+User-Based Collaborative Filtering,dummy_user_63,2,text::all we are||richello,3.3483076931073623,All We Are,Richello,All We Are,
+User-Based Collaborative Filtering,dummy_user_63,3,text::tourner dans le vide||indila,1.9877062819517948,Tourner dans le vide,Indila,Mini World,
+User-Based Collaborative Filtering,dummy_user_63,4,text::on on cartoon x havsun x wayout remix||j ja cartoon,1.6741538465536812,On & On (Cartoon x HAVSUN x WAYOUT Remix),Jéja & Cartoon,,
+User-Based Collaborative Filtering,dummy_user_63,5,text::selena gomez marshmello wolves kristian kostov cover||kristian kostov,1.6741538465536812,"Selena Gomez, Marshmello - Wolves (Kristian Kostov Cover)",Kristian Kostov,,
+User-Based Collaborative Filtering,dummy_user_63,6,text::river flows in you yiruma||nightcore,1.6573393862878036,River Flows In You (Yiruma),Nightcore,,
+User-Based Collaborative Filtering,dummy_user_63,7,text::garnidelia mirai sls piano cover||slsmusic,1.3606014111555675,GARNiDELiA - Mirai - SLS Piano Cover,SLSMusic,,
+User-Based Collaborative Filtering,dummy_user_63,8,text::i really want to stay at your house 80s synthwave remix||starlingedm,0.9938531409758974,I Really Want To Stay At Your House (80s Synthwave Remix) ♪,StarlingEDM,,
+User-Based Collaborative Filtering,dummy_user_63,9,text::ecuador smile remix||vdj smile music,0.9938531409758974,Ecuador (Smile Remix),VDJ Smile Music,,
+User-Based Collaborative Filtering,dummy_user_63,10,text::kasho krusen remix||,0.9938531409758974,看着我的眼睛说 (Kasho & Krusen Remix),张远,,
+User-Based Collaborative Filtering,dummy_user_64,1,text::pavazha malli from think indie||sai abhyankkar shruti haasan vivek,3.0006594115623173,"Pavazha Malli (From ""Think Indie"")","Sai Abhyankkar, Shruti Haasan, & Vivek",,
+User-Based Collaborative Filtering,dummy_user_64,2,text::ik mulaqaat||meet bros palak muchhal altamash faridi,1.7176340936114949,Ik Mulaqaat,"Meet Bros, Palak Muchhal, Altamash Faridi","Ik Mulaqaat (From ""Dream Girl"")",
+User-Based Collaborative Filtering,dummy_user_64,3,text::railin oligal from blue star||govind vasantha pradeep kumar shakthishree gopalan uma devi,1.657560906727117,"Railin Oligal (From ""Blue Star"")","Govind Vasantha, Pradeep Kumar, Shakthishree Gopalan, Uma Devi","Railin Oligal (From ""Blue Star"")",
+User-Based Collaborative Filtering,dummy_user_64,4,text::daaru desi||pritam benny dayal shalmali kholgade,1.657560906727117,Daaru Desi,"Pritam, Benny Dayal, Shalmali Kholgade",Cocktail (Original Motion Picture Soundtrack),
+User-Based Collaborative Filtering,dummy_user_64,5,text::pathikichu from vidaamuyarchi||yogi sekar amogh balaji,1.648836537601811,"Pathikichu (From ""Vidaamuyarchi"")","Yogi Sekar, Amogh Balaji","Pathikichu (From ""Vidaamuyarchi"")",
+User-Based Collaborative Filtering,dummy_user_64,6,text::vilambara idaiveli from imaikkaa nodigal||srinisha jayaseelan hiphop tamizha sudarshan ashok christopher stanley,1.4293447990954964,"Vilambara Idaiveli (From ""Imaikkaa Nodigal"")","Srinisha Jayaseelan, Hiphop Tamizha, Sudarshan Ashok, Christopher Stanley","Vilambara Idaiveli (From ""Imaikkaa Nodigal"")",
+User-Based Collaborative Filtering,dummy_user_64,7,text::vaenguzhalil ezhaindayadi||b ajaneesh loknath madhan karky k s harisankar and chinmayi,1.3518228739605063,Vaenguzhalil Ezhaindayadi,"B. Ajaneesh Loknath, Madhan Karky, K. S. Harisankar, and Chinmayi",,
+User-Based Collaborative Filtering,dummy_user_64,8,text::bombay ponnu||vijay antony mamtha sharma m l r karthikeyan and senthil dass,1.3518228739605063,Bombay Ponnu,"Vijay Antony, Mamtha Sharma, M. L. R. Karthikeyan, and Senthil Dass",Vedi (Original Motion Picture Soundtrack),
+User-Based Collaborative Filtering,dummy_user_64,9,text::shivoham||a r rahman sathyaprakash dr narayanan sreekanth hariharan nivas aravind srinivas shenbagaraj g and ts ayyappan,1.3518228739605063,Shivoham,"A. R. Rahman, Sathyaprakash, Dr. Narayanan, Sreekanth Hariharan, Nivas, Aravind Srinivas, Shenbagaraj G, and TS Ayyappan",Ponniyin Selvan Part-2 (Original Motion Picture Soundtrack),
+User-Based Collaborative Filtering,dummy_user_64,10,text::marandhu poche from with love||sean roldan adithya rk madhan,1.046084841193895,"Marandhu Poche (From ""With Love"")","Sean Roldan, Adithya RK, Madhan","Marandhu Poche (From ""With Love"")",
+User-Based Collaborative Filtering,dummy_user_65,1,mbid::b66b519f-c8a0-459e-a7e9-a33fa2a1eed1,2.352331390915223,2002,Anne‐Marie,Speak Your Mind (deluxe),b66b519f-c8a0-459e-a7e9-a33fa2a1eed1
+User-Based Collaborative Filtering,dummy_user_65,2,mbid::a40b893c-553a-4198-8ca2-d27fc23692c6,1.4141939380463138,A Bar Song (Tipsy),Shaboozey,"Where I’ve Been, isn’t Where I’m Going",a40b893c-553a-4198-8ca2-d27fc23692c6
+User-Based Collaborative Filtering,dummy_user_65,3,mbid::9f1edb6a-15cf-45a9-b87e-f88748628e9f,1.3704622217507583,Bad Habits (acoustic version),Ed Sheeran,Bad Habits (acoustic version),9f1edb6a-15cf-45a9-b87e-f88748628e9f
+User-Based Collaborative Filtering,dummy_user_65,4,mbid::5d132952-d348-48dd-94ce-b42644ceeb2f,1.3608175661504276,Until I Found You,Stephen Sanchez,Angel Face,5d132952-d348-48dd-94ce-b42644ceeb2f
+User-Based Collaborative Filtering,dummy_user_65,5,mbid::f942f4fd-e5ad-43b3-ba4b-e6c0384222ba,1.3511729105500974,Boat,Ed Sheeran,-,f942f4fd-e5ad-43b3-ba4b-e6c0384222ba
+User-Based Collaborative Filtering,dummy_user_65,6,mbid::bba87b11-c389-4129-a3c2-8689e26bda62,1.0448901966606812,Intro - Father Figure,Taylor Swift,The Life of a Showgirl: Track by Track,bba87b11-c389-4129-a3c2-8689e26bda62
+User-Based Collaborative Filtering,dummy_user_65,7,text::since u been gone||kelly clarkson,0.9915138247647951,Since U Been Gone,Kelly Clarkson,Breakaway,
+User-Based Collaborative Filtering,dummy_user_65,8,mbid::65c4288d-e4ee-4006-bb6d-22b17c712657,0.9915138247647951,神樹,华晨宇,新世界,65c4288d-e4ee-4006-bb6d-22b17c712657
+User-Based Collaborative Filtering,dummy_user_65,9,text::love someone||lukas graham,0.9915138247647951,Love Someone,Lukas Graham,3 (The Purple Album),
+User-Based Collaborative Filtering,dummy_user_65,10,mbid::fbac4a0d-0f05-4055-a302-efacc4302443,0.9915138247647951,Rainbow,gnash,The Art of Letting Go,fbac4a0d-0f05-4055-a302-efacc4302443
+User-Based Collaborative Filtering,dummy_user_66,1,text::neo||vald,1.0741204824794517,Neo,Vald,Vald - Agartha - Screwed and Chopped,
+User-Based Collaborative Filtering,dummy_user_66,2,text::resistir||suicidas,0.9918374343010119,Resistir,Suicidas,Canciones Malditas,
+User-Based Collaborative Filtering,dummy_user_66,3,text::animal perdu||la chatte,0.9885106891235269,Animal perdu,La Chatte,Amour futur,
+User-Based Collaborative Filtering,dummy_user_66,4,text::venenos||suicidas,0.9885106891235269,Venenos,Suicidas,Canciones Malditas,
+User-Based Collaborative Filtering,dummy_user_66,5,text::comme un boomerang||justine forever,0.9885106891235269,Comme un boomerang,Justine Forever,Comme un boomerang,
+User-Based Collaborative Filtering,dummy_user_66,6,text::cantemos||suicidas,0.9885106891235269,Cantemos,Suicidas,Canciones Malditas,
+User-Based Collaborative Filtering,dummy_user_66,7,text::sans contrefa on||grand gar on,0.9885106891235269,Sans Contrefaçon,GRAND GARÇON,Sans Contrefaçon,
+User-Based Collaborative Filtering,dummy_user_66,8,text::tech no||patrick cowley,0.9885106891235269,Tech-No,Patrick Cowley,Hard Ware,
+User-Based Collaborative Filtering,dummy_user_66,9,text::suckas be ready feat mcd ta||k a posse,0.9885106891235269,Suckas Be Ready feat. MCD-TA,K.A. Posse,Strkes Again,
+User-Based Collaborative Filtering,dummy_user_66,10,text::fly to colombia||red axes,0.9885106891235269,Fly To Colombia,Red Axes,Covered In Gloria,
+User-Based Collaborative Filtering,dummy_user_67,1,text::good to sea||pinback,3.3194703129554997,Good To Sea,Pinback,Autumn of the Seraphs,
+User-Based Collaborative Filtering,dummy_user_67,2,text::beach side property||modest mouse,2.706755597086294,Beach Side Property,Modest Mouse,This Is a Long Drive for Someone with Nothing to Think About,
+User-Based Collaborative Filtering,dummy_user_67,3,text::the world at large||modest mouse,2.3729994224788826,The World At Large,Modest Mouse,Good News For People Who Love Bad News,
+User-Based Collaborative Filtering,dummy_user_67,4,text::satellite skin||modest mouse,1.976542619192227,Satellite Skin,Modest Mouse,"No One's First, And You're Next",
+User-Based Collaborative Filtering,dummy_user_67,5,text::paper thin walls||modest mouse,1.976542619192227,Paper Thin Walls,Modest Mouse,The Moon & Antarctica,
+User-Based Collaborative Filtering,dummy_user_67,6,text::ansel||modest mouse,1.680635366037498,Ansel,Modest Mouse,Strangers to Ourselves,
+User-Based Collaborative Filtering,dummy_user_67,7,text::satin in a coffin||modest mouse,1.443477243895199,Satin In A Coffin,Modest Mouse,Good News For People Who Love Bad News,
+User-Based Collaborative Filtering,dummy_user_67,8,text::above and below||the bravery,1.3847281128827689,Above And Below,The Bravery,The Sun And The Moon,
+User-Based Collaborative Filtering,dummy_user_67,9,text::never ending math equation||modest mouse,1.363827903323021,Never Ending Math Equation,Modest Mouse,Building Nothing Out of Something,
+User-Based Collaborative Filtering,dummy_user_67,10,text::down the line||beach fossils,1.363827903323021,Down the Line,Beach Fossils,Somersault,
+User-Based Collaborative Filtering,dummy_user_68,1,text::ring of fire||johnny cash,1.4638110255821435,Ring of Fire,Johnny Cash,Classic Cash: Hall of Fame Series,
+User-Based Collaborative Filtering,dummy_user_68,2,text::i walk the line||johnny cash,1.245700256327722,I Walk the Line,Johnny Cash,At San Quentin,
+User-Based Collaborative Filtering,dummy_user_68,3,text::snakes of goliath||candlemass,0.999999999999632,Snakes Of Goliath,Candlemass,The Pendulum,
+User-Based Collaborative Filtering,dummy_user_68,4,text::guilty of love live in glasgow march 1st 1984||whitesnake,0.999999999999632,"Guilty of Love (Live in Glasgow, March 1st, 1984)",Whitesnake,Slide It In,
+User-Based Collaborative Filtering,dummy_user_68,5,text::house of asmodeus||richard horvitz james monroe iglehart alex brightman cristina vee brandon rogers jinkx monsoon,0.999999999999632,House of Asmodeus,"Richard Horvitz, James Monroe Iglehart, Alex Brightman, Cristina Vee, Brandon Rogers & Jinkx Monsoon",Helluva Boss: Season One (Original Soundtrack),
+User-Based Collaborative Filtering,dummy_user_68,6,text::i ve been everywhere||johnny cash,0.999999999999632,I’ve Been Everywhere,Johnny Cash,American II: Unchained,
+User-Based Collaborative Filtering,dummy_user_68,7,text::reason to believe||johnny cash,0.999999999999632,Reason to Believe,Johnny Cash,John R. Cash,
+User-Based Collaborative Filtering,dummy_user_68,8,text::heartbreaker||led zeppelin,0.999999999999632,Heartbreaker,Led Zeppelin,Led Zeppelin II,
+User-Based Collaborative Filtering,dummy_user_68,9,text::iron man||black sabbath,0.8900617623255603,Iron Man,Black Sabbath,Paranoid,
+User-Based Collaborative Filtering,dummy_user_68,10,text::breaking the law||judas priest,0.8273289743398813,Breaking the Law,Judas Priest,British Steel,
+User-Based Collaborative Filtering,dummy_user_69,1,mbid::873c5719-bc94-4e5d-8e50-fbd77969965c,3.346191115316367,I'm There With You,Röyksopp,Nebulous Nights - An Ambient Excursion Into Profound Mysteries,873c5719-bc94-4e5d-8e50-fbd77969965c
+User-Based Collaborative Filtering,dummy_user_69,2,mbid::c6aaaa71-6be0-45c6-aca3-3b2823db8bf3,2.352342249953494,Interloper,Carbon Based Lifeforms,Interloper,c6aaaa71-6be0-45c6-aca3-3b2823db8bf3
+User-Based Collaborative Filtering,dummy_user_69,3,mbid::5b20eeb5-dcab-4542-b33c-cf92090ea2aa,2.352342249953494,Dandelion Pleasantries,Röyksopp,Nebulous Nights - An Ambient Excursion Into Profound Mysteries,5b20eeb5-dcab-4542-b33c-cf92090ea2aa
+User-Based Collaborative Filtering,dummy_user_69,4,mbid::8cf4f29d-ffc1-457b-b35f-cbfc4365a5ad,2.0457391690826587,Auxin,Cell,Onwards System,8cf4f29d-ffc1-457b-b35f-cbfc4365a5ad
+User-Based Collaborative Filtering,dummy_user_69,5,mbid::6c1fcb05-015c-422d-8d13-88e5da4a7d62,2.041739622984296,Frog,Carbon Based Lifeforms,Interloper,6c1fcb05-015c-422d-8d13-88e5da4a7d62
+User-Based Collaborative Filtering,dummy_user_69,6,mbid::40c1fc41-25f7-46b2-95c3-81b532a5a1b9,1.7351365421134606,Eight Miles High Alone,Marconi Union,The Fear Of Never Landing,40c1fc41-25f7-46b2-95c3-81b532a5a1b9
+User-Based Collaborative Filtering,dummy_user_69,7,mbid::4dddb8ec-e8ec-4f64-939c-f92af8bd1537,1.6730955576581834,Nukleator,Carbon Based Lifeforms feat. Karin My,Seeker,4dddb8ec-e8ec-4f64-939c-f92af8bd1537
+User-Based Collaborative Filtering,dummy_user_69,8,mbid::40869e31-0265-4b17-bd36-f4dc6c5b5f86,1.3624929306889848,Strawberry Fields,Christian Löffler,Until We Meet Again,40869e31-0265-4b17-bd36-f4dc6c5b5f86
+User-Based Collaborative Filtering,dummy_user_69,9,mbid::8c53e45f-c0e9-4e66-887a-aa9f798a6018,1.3624929306889848,Islands,Christian Löffler,Until We Meet Again,8c53e45f-c0e9-4e66-887a-aa9f798a6018
+User-Based Collaborative Filtering,dummy_user_69,10,mbid::2f7b73a4-be4a-4ce3-b69f-c3159f8c522a,1.3624929306889848,It's Okay,Christian Löffler feat. Adna,Until We Meet Again,2f7b73a4-be4a-4ce3-b69f-c3159f8c522a
+User-Based Collaborative Filtering,dummy_user_7,1,text::generacja cuzi||kronkel dom deemz,2.4665379654722055,GENERACJA CUZI,"Kronkel Dom, Deemz",GENERACJA CUZI,
+User-Based Collaborative Filtering,dummy_user_7,2,text::kyoto||kuban favst zalia,1.4910757034741362,kyoto,"Kuban, Favst, Zalia",FUGAZI,
+User-Based Collaborative Filtering,dummy_user_7,3,text::taxi||kizo bletka bemelo eddie block adash,1.4910757034741362,Taxi,"Kizo, Bletka, BeMelo, Eddie Block, Adash",Patocelebryta,
+User-Based Collaborative Filtering,dummy_user_7,4,text::mr officer||sentino beathoven,1.0312268829521347,MR. OFFICER,"Sentino, Beathoven",KING SENTO PROLOG,
+User-Based Collaborative Filtering,dummy_user_7,5,text::dom nad wod||pezet auer,0.975462261998069,Dom Nad Wodą,"Pezet, Auer",Muzyka Komercyjna (Deluxe),
+User-Based Collaborative Filtering,dummy_user_7,6,text::soft prn||panicbaby,0.975462261998069,soft prn,panicbaby,f u jonathan,
+User-Based Collaborative Filtering,dummy_user_7,7,text::cha cha||sobel shd w francis,0.975462261998069,CHA CHA,"Sobel, SHDØW, francis",NAPISZ JAK BĘDZIESZ,
+User-Based Collaborative Filtering,dummy_user_7,8,text::losing my religion||r e m,0.975462261998069,Losing My Religion,R.E.M.,Out Of Time (25th Anniversary Edition),
+User-Based Collaborative Filtering,dummy_user_7,9,text::california love||white 2115 vvsimon palar pmbtz,0.975462261998069,CALIFORNIA LOVE,"White 2115, VVSimon, Palar, PMBTZ",CALIFORNIA LOVE,
+User-Based Collaborative Filtering,dummy_user_7,10,text::67||climo super mario trener,0.975462261998069,67,"CLIMO, SUPER MARIO TRENER",67,
+User-Based Collaborative Filtering,dummy_user_70,1,text::tender spring x middle school diet cola||lofi girl,2.6836796165114167,tender spring x Middle School - Diet Cola,Lofi Girl,Lazy Sunday 💤 - [lofi hip hop/chill beats],
+User-Based Collaborative Filtering,dummy_user_70,2,text::little red riding hood||amanda seyfried,2.2436576347035158,Little Red Riding Hood,Amanda Seyfried,Relax music,
+User-Based Collaborative Filtering,dummy_user_70,3,text::perdition crisis||zun,1.6769228584368745,霊戦 〜 Perdition crisis,ZUN,東方幻想郷 〜 Lotus Land Story,
+User-Based Collaborative Filtering,dummy_user_70,4,text::piano bar i||,1.6173301729245848,Piano Bar I,シートベルツ,Cowboy Bebop: Vitaminless,
+User-Based Collaborative Filtering,dummy_user_70,5,text::chiccote s beats before||lofi girl,1.4367198727497625,Chiccote's Beats - Before,Lofi Girl,Lazy Sunday 💤 - [lofi hip hop/chill beats],
+User-Based Collaborative Filtering,dummy_user_70,6,text::arabian dream||yoko shimomura,1.249352814500061,Arabian Dream,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+User-Based Collaborative Filtering,dummy_user_70,7,text::bella s lullaby||carter burwell,1.2447192129825249,Bella’s Lullaby,Carter Burwell,Twilight: Original Motion Picture Soundtrack,
+User-Based Collaborative Filtering,dummy_user_70,8,text::harvest festival thanksgiving||,1.243657634703853,Harvest Festival (Thanksgiving),"片岡真央, 朝日温子 & 戸高一生",Animal Crossing: New Leaf,
+User-Based Collaborative Filtering,dummy_user_70,9,text::victory fanfare||va,1.057352154732823,Victory Fanfare,VA,Final Fantasy X Original Soundtrack,
+User-Based Collaborative Filtering,dummy_user_70,10,text::border of life||zun,0.9999999999996628,Border of Life,ZUN,Touhou Youyoumu ~ Perfect Cherry Blossom Original Soundtrack,
+User-Based Collaborative Filtering,dummy_user_8,1,text::nothing breaks a port of call||moron police,1.2387582823252292,Nothing Breaks (A Port of Call),Moron Police,Pachinko,
+User-Based Collaborative Filtering,dummy_user_8,2,text::potion seller||deathdotgov,0.9999999999996405,Potion Seller,deathdotgov,deathdotcom,
+User-Based Collaborative Filtering,dummy_user_8,3,mbid::a77f7693-3267-492f-9d1f-7f73532eeb06,0.9999999999996405,Wildflower & I,Secret Gardens,everbloom,a77f7693-3267-492f-9d1f-7f73532eeb06
+User-Based Collaborative Filtering,dummy_user_8,4,text::great blues||fievel is glauque,0.9999999999996405,Great Blues,Fievel Is Glauque,Rong Weicknes,
+User-Based Collaborative Filtering,dummy_user_8,5,text::felsensang||aara,0.9999999999996405,Felsensang,AARA,Eiger,
+User-Based Collaborative Filtering,dummy_user_8,6,mbid::77134fb8-af65-4ce2-95ab-91dd97057e39,0.9999999999996405,Hard Truth,SUMAC & Moor Mother feat. Candice Hoyes,The Film,77134fb8-af65-4ce2-95ab-91dd97057e39
+User-Based Collaborative Filtering,dummy_user_8,7,text::with a grain||yves jarvis,0.9999999999996405,With A Grain,Yves Jarvis,All Cylinders,
+User-Based Collaborative Filtering,dummy_user_8,8,text::my doctor thinks i m scum||courtesy,0.9999999999996405,My Doctor Thinks I'm Scum,Courtesy,Lichen,
+User-Based Collaborative Filtering,dummy_user_8,9,text::laces||deathdotgov,0.9999999999996405,Laces,deathdotgov,deathdotcom,
+User-Based Collaborative Filtering,dummy_user_8,10,text::waltzing grey||john ferrara,0.9999999999996405,Waltzing Grey,John Ferrara,Skinned Knees and Make Believe,
+User-Based Collaborative Filtering,dummy_user_9,1,text::enter sandman||metallica,1.2623303058269528,Enter Sandman,Metallica,"2004-06-08: Ludwigshafen, Germany",
+User-Based Collaborative Filtering,dummy_user_9,2,text::i walk the line||johnny cash,1.2577217112375592,I Walk the Line,Johnny Cash,At San Quentin,
+User-Based Collaborative Filtering,dummy_user_9,3,text::sweet child o mine||guns n roses,0.9999999999996356,Sweet Child o’ Mine,Guns N’ Roses,Appetite for Destruction,
+User-Based Collaborative Filtering,dummy_user_9,4,text::call of the wild||johnny cash,0.9999999999996356,Call of the Wild,Johnny Cash,The Johnny Cash Children’s Album,
+User-Based Collaborative Filtering,dummy_user_9,5,text::97 bonnie clyde||eminem,0.9999999999996356,97’ Bonnie & Clyde,Eminem,The Slim Shady LP,
+User-Based Collaborative Filtering,dummy_user_9,6,text::when he reached down||johnny cash,0.9999999999996356,When He Reached Down,Johnny Cash,Unearthed,
+User-Based Collaborative Filtering,dummy_user_9,7,text::welcome to the jungle||guns n roses,0.8189238750488324,Welcome to the Jungle,Guns N’ Roses,Appetite for Destruction,
+User-Based Collaborative Filtering,dummy_user_9,8,text::up the hill backwards||david bowie,0.8189238750488324,Up the Hill Backwards,David Bowie,A New Career in a New Town (1977–1982),
+User-Based Collaborative Filtering,dummy_user_9,9,text::holy diver||dio,0.8189238750488324,Holy Diver,Dio,Diamonds: The Best of Dio,
+User-Based Collaborative Filtering,dummy_user_9,10,text::the christmas guest||johnny cash,0.8189238750488324,The Christmas Guest,Johnny Cash,The Classic Christmas Album,
+User-Based Collaborative Filtering,ercd,1,text::smog||damso,2.0241598868389272,Smog,Damso,Lithopédion,
+User-Based Collaborative Filtering,ercd,2,text::||wang zhi lei,1.7349941887190803,光陰隨風飄過,Wang Zhi Lei,"王芷蕾, 第20集",
+User-Based Collaborative Filtering,ercd,3,text::horology||king gizzard and the lizard wizard,0.8072985514011431,Horology,King Gizzard And The Lizard Wizard,Polygondwanaland,
+User-Based Collaborative Filtering,ercd,4,text::dear future self||kero kero bonito,0.8072985514011431,Dear Future Self,Kero Kero Bonito,Time 'n' Place,
+User-Based Collaborative Filtering,ercd,5,text::acacia||vald,0.5783313962396934,Acacia,Vald,Vald - Agartha - Screwed and Chopped,
+User-Based Collaborative Filtering,ercd,6,text::outside||kero kero bonito,0.5381990342674288,Outside,Kero Kero Bonito,Time 'n' Place,
+User-Based Collaborative Filtering,ercd,7,text::beautiful world live||parannoul,0.5381990342674288,Beautiful World (Live),Parannoul,After the Night (Live),
+User-Based Collaborative Filtering,ercd,8,text::the mountain feat dennis hopper ajay prasanna anoushka shankar amaan ali bangash||gorillaz,0.5381990342674288,"The Mountain (feat. Dennis Hopper, Ajay Prasanna, Anoushka Shankar & Amaan Ali Bangash)",Gorillaz,The Mountain,
+User-Based Collaborative Filtering,ercd,9,text::time today||kero kero bonito,0.5381990342674288,Time Today,Kero Kero Bonito,Time 'n' Place,
+User-Based Collaborative Filtering,ercd,10,text::painless||parannoul,0.5381990342674288,Painless,Parannoul,Sky Hundred,
+User-Based Collaborative Filtering,foz,1,text::dear future self||kero kero bonito,0.49692436273687113,Dear Future Self,Kero Kero Bonito,Time 'n' Place,
+User-Based Collaborative Filtering,foz,2,text::unconditional||magdalena bay,0.49692436273687113,Unconditional,Magdalena Bay,Mercurial World (Deluxe),
+User-Based Collaborative Filtering,foz,3,mbid::702185e8-2045-42f6-811b-d348ee11a187,0.49692436273687113,Central Plain,Carbon Based Lifeforms,Interloper,702185e8-2045-42f6-811b-d348ee11a187
+User-Based Collaborative Filtering,foz,4,text::immigrant song||led zeppelin,0.49692436273687113,Immigrant Song,Led Zeppelin,Led Zeppelin III,
+User-Based Collaborative Filtering,foz,5,text::vamos a la playa||dang dang,0.49692436273687113,Vamos a la Playa,Dang Dang,Liar,
+User-Based Collaborative Filtering,foz,6,text::the hull||weft,0.47835676774240626,The Hull,WEFT,The Splintered Oar,
+User-Based Collaborative Filtering,foz,7,text::raajali from 2 0||a r rahman blaaze arjun chandy and sid sriram,0.47835676774240626,"Raajali (From ""2. 0"")","A.R. Rahman, Blaaze, Arjun Chandy, and Sid Sriram",2.0 (Tamil) [Original Motion Picture Soundtrack],
+User-Based Collaborative Filtering,foz,8,text::perkrova||shaknis,0.47835676774240626,Perkrova,ShAknis,Perkrova,
+User-Based Collaborative Filtering,foz,9,text::nhelv||silentroom,0.47835676774240626,Nhelv,Silentroom,Rainbow Frontier,
+User-Based Collaborative Filtering,foz,10,text::yayo||yung lean,0.47835676774240626,Yayo,Yung Lean,Starz,
+User-Based Collaborative Filtering,fwv,1,text::thy daily head||deathdotgov,0.33434277857831785,Thy Daily Head,deathdotgov,deathdotcom,
+User-Based Collaborative Filtering,fwv,2,text::la rosa y el pu al||suicidas,0.33434277857831785,La Rosa y el Puñal,Suicidas,Canciones Malditas,
+User-Based Collaborative Filtering,fwv,3,text::xion||hoshimachi suisei,0.33434277857831785,XION,Hoshimachi Suisei,SHINSEI MOKUROKU,
+User-Based Collaborative Filtering,fwv,4,mbid::174d35ce-b733-4810-bae0-be8ba65cde55,0.33434277857831785,On Hearing the First Cuckoo in Spring,Britten Sinfonia,Classic FM: Relax,174d35ce-b733-4810-bae0-be8ba65cde55
+User-Based Collaborative Filtering,fwv,5,text::dancing shadow||amorphis,0.32961126319098394,Dancing Shadow,Amorphis,Dancing Shadow,
+User-Based Collaborative Filtering,fwv,6,mbid::dbc2d8c2-2028-4401-b7da-5b55f2bb696b,0.32961126319098394,Eyes Closed,Ed Sheeran,+-=÷× (TOUR COLLECTION),dbc2d8c2-2028-4401-b7da-5b55f2bb696b
+User-Based Collaborative Filtering,fwv,7,text::a moment apart||odesza,0.32961126319098394,A Moment Apart,ODESZA,A Moment Apart,
+User-Based Collaborative Filtering,fwv,8,text::hajimari no babel off vocal||elements garden,0.32961126319098394,Hajimari no Babel (off vocal),Elements Garden,Senki Zesshou Symphogear G Blu-ray BOX Bonus CD Character Songs,
+User-Based Collaborative Filtering,fwv,9,text::the risk||laufey,0.32961126319098394,The Risk,Laufey,A Big Bold Beautiful Journey (Original Motion Picture Soundtrack),
+User-Based Collaborative Filtering,fwv,10,text::s||bongripper,0.3292572233929846,S,Bongripper,Terminal,
+User-Based Collaborative Filtering,fzacca,1,mbid::b7ff3ec8-0efa-4ff6-a3a1-74f905903f97,0.4954114962095336,I Want You Back,Taylor Swift,Speak Now: World Tour Live,b7ff3ec8-0efa-4ff6-a3a1-74f905903f97
+User-Based Collaborative Filtering,fzacca,2,text::father and son||johnny cash feat fiona apple,0.49374162894948875,Father And Son,Johnny Cash feat. Fiona Apple,Unearthed,
+User-Based Collaborative Filtering,fzacca,3,text::counting down||smle ella poletti,0.49374162894948875,Counting Down,smle • Ella Poletti,Chasing Channels,
+User-Based Collaborative Filtering,fzacca,4,text::failures for gods||immolation,0.49374162894948875,Failures For Gods,Immolation,Failures for Gods,
+User-Based Collaborative Filtering,fzacca,5,mbid::42ff83d8-6fbb-4651-b87a-16d8b6b4593d,0.49374162894948875,One More Chance,Michael Jackson,Number Ones,42ff83d8-6fbb-4651-b87a-16d8b6b4593d
+User-Based Collaborative Filtering,fzacca,6,text::staff credits theme 2||nintendo,0.49374162894948875,Staff Credits Theme #2,Nintendo,The Legend of Zelda: Twilight Princess HD Original Soundtrack | ゼルダの伝説 トワイライトプリンセス HD オリジナルサウンドトラック,
+User-Based Collaborative Filtering,fzacca,7,text::dance macabre||ghost,0.49012016716126444,Dance Macabre,Ghost,Prequelle,
+User-Based Collaborative Filtering,fzacca,8,mbid::605b3002-94db-454e-96d9-c78e3f35b393,0.49012016716126444,International Smile,Katy Perry,PRISM,605b3002-94db-454e-96d9-c78e3f35b393
+User-Based Collaborative Filtering,fzacca,9,text::i can t shake this feeling||emilie charlotte,0.49012016716126444,I can't shake this feeling,Emilie Charlotte,I can't shake this feeling,
+User-Based Collaborative Filtering,fzacca,10,text::sure thing||miguel,0.49012016716126444,Sure Thing,Miguel,All I Want Is You,
+User-Based Collaborative Filtering,ha.mog,1,text::atwa||system of a down,0.33627300521456055,ATWA,System of a Down,Toxicity,
+User-Based Collaborative Filtering,ha.mog,2,text::homemade dynamite feat khalid post malone sza remix||lorde khalid post malone sza,0.33627300521456055,"Homemade Dynamite (Feat. Khalid, Post Malone & SZA) - REMIX","Lorde, Khalid, Post Malone, SZA","Homemade Dynamite (Feat. Khalid, Post Malone & SZA) [REMIX]",
+User-Based Collaborative Filtering,ha.mog,3,mbid::fbf15400-cff1-48ef-a2c7-581323af7646,0.33627300521456055,Alfa Beach,Com Truise,In Decay,fbf15400-cff1-48ef-a2c7-581323af7646
+User-Based Collaborative Filtering,ha.mog,4,text::love rain head nod mix||jill scott mos def vidal davis,0.33627300521456055,Love Rain - Head Nod Mix,"Jill Scott, Mos Def, Vidal Davis","Who Is Jill Scott? - Words and Sounds, Vol. 1",
+User-Based Collaborative Filtering,ha.mog,5,text::kyoto||kuban favst zalia,0.33392546749511837,kyoto,"Kuban, Favst, Zalia",FUGAZI,
+User-Based Collaborative Filtering,ha.mog,6,text::regen||ihsahn,0.33392546749511837,Regen,Ihsahn,Das Seelenbrechen,
+User-Based Collaborative Filtering,ha.mog,7,text::a cautionary tale||laufey,0.33392546749511837,A Cautionary Tale,Laufey,A Matter of Time,
+User-Based Collaborative Filtering,ha.mog,8,text::more than a friend||girli,0.33392546749511837,More Than a Friend,girli,More Than a Friend,
+User-Based Collaborative Filtering,ha.mog,9,text::wonderland||band maid,0.33392546749511837,Wonderland,BAND-MAID,CONQUEROR,
+User-Based Collaborative Filtering,ha.mog,10,text::orasaadha madras gig||vivek,0.321845725540142,Orasaadha (Madras Gig),Vivek,Orasaadha (Madras Gig),
+User-Based Collaborative Filtering,haxe,1,text::fendi remix||hellfield niko pandetta macias crackhouse,9.981929453862321,Fendi - Remix,"Hellfield, Niko Pandetta, Macias, CrackHouse",Fendi (Remix),
+User-Based Collaborative Filtering,haxe,2,text::wszyscy w gucci||hellfield skolim crackhouse,5.489697592488193,Wszyscy w Gucci,"Hellfield, Skolim, CrackHouse",NARCOPOLO,
+User-Based Collaborative Filtering,haxe,3,text::podr||daniel moro major spz limak,5.15818727411424,Podróż,"Daniel Moro, Major SPZ, Ślimak",Podróż,
+User-Based Collaborative Filtering,haxe,4,text::adrenalina||ninooficjalnie,5.097388187011508,Adrenalina,NinoOficjalnie,Adrenalina,
+User-Based Collaborative Filtering,haxe,5,text::mi o za pieni dze||majszi crackhouse dycha,5.003204665064073,MIŁOŚĆ ZA PIENIĄDZE,"Majszi, CrackHouse, Dycha",MIŁOŚĆ ZA PIENIĄDZE,
+User-Based Collaborative Filtering,haxe,6,text::autobana ale to mocna vixa||pinkinthecup roaxxxx,4.248935282360935,AUTOBANA ale to MOCNA VIXA,"pinkinthecup, roaxxxx",VIXA PIXA!,
+User-Based Collaborative Filtering,haxe,7,text::champions league||kronkel dom,4.191070971250408,CHAMPIONS LEAGUE,Kronkel Dom,KUZYNI,
+User-Based Collaborative Filtering,haxe,8,text::r e||qinga crackhouse,4.069472797044943,Róże,"QINGA, CrackHouse",Róże,
+User-Based Collaborative Filtering,haxe,9,text::jedno ycie||blacha 2115 chivas,3.978224051089713,Jedno Życie,"Blacha 2115, Chivas",Jedno Życie,
+User-Based Collaborative Filtering,haxe,10,text::self aware||temper city,3.5035704582366747,Self Aware,Temper City,Self Aware,
+User-Based Collaborative Filtering,htsnk,1,mbid::0d2d01a3-aa94-43df-9076-dcc5e803540c,0.33898938912592136,Bugaboo (live),Immortal Onion,Ocelot of Salvation | Live in Sopot,0d2d01a3-aa94-43df-9076-dcc5e803540c
+User-Based Collaborative Filtering,htsnk,2,mbid::e5a94a8b-aa8c-4e25-9c9b-2347668217ca,0.33841850756656816,Edward 'Snugglecakes' Van Helgen,Michael Land,The Curse of Monkey Island,e5a94a8b-aa8c-4e25-9c9b-2347668217ca
+User-Based Collaborative Filtering,htsnk,3,text::harna ice tea||gawryle,0.33841850756656816,Harnaś ice tea,Gawryle,Harnaś ice tea,
+User-Based Collaborative Filtering,htsnk,4,text::sandstorm radio edit||darude,0.33841850756656816,Sandstorm (Radio Edit),Darude,Sandstorm,
+User-Based Collaborative Filtering,htsnk,5,mbid::535c2591-e6f1-43c9-8971-e70b65f967cd,0.3302902976515732,Moments We Lost,Röyksopp & Susanne Sundfør,Nebulous Nights - An Ambient Excursion Into Profound Mysteries,535c2591-e6f1-43c9-8971-e70b65f967cd
+User-Based Collaborative Filtering,htsnk,6,text::cosmic distillate nectar collector||bongzilla,0.3302902976515732,"Cosmic Distillate, Nectar Collector",Bongzilla,Weedsconsin (Deluxe Edition),
+User-Based Collaborative Filtering,htsnk,7,text::poem for a nuclear romance||anne clark official,0.3302902976515732,Poem for a Nuclear Romance,Anne Clark Official,Our Darkness,
+User-Based Collaborative Filtering,htsnk,8,text::somewhere only we know||keane,0.3302902976515732,Somewhere Only We Know,Keane,Hopes and Fears,
+User-Based Collaborative Filtering,htsnk,9,text::umbra||gogo penguin,0.3302902976515732,Umbra,GoGo Penguin,Necessary Fictions,
+User-Based Collaborative Filtering,htsnk,10,mbid::34eda508-4e03-400c-baba-650ed2068bd0,0.3273332964567215,Gymnopedie no. 1,John Lenehan,Classic FM: Relax,34eda508-4e03-400c-baba-650ed2068bd0
+User-Based Collaborative Filtering,hught,1,text::dreams come true||excape,0.5143256747277463,DREAMS COME TRUE,excape.,excapecore.,
+User-Based Collaborative Filtering,hught,2,text::nightendday remastered||pelican,0.49298992777063866,Nightendday (Remastered),Pelican,Australasia (Deluxe Edition),
+User-Based Collaborative Filtering,hught,3,mbid::71795dfd-3420-4fec-a684-ba6e8d32451c,0.49298992777063866,Dreams,The Cranberries,"Everybody Else Is Doing It, So Why Can’t We?",71795dfd-3420-4fec-a684-ba6e8d32451c
+User-Based Collaborative Filtering,hught,4,text::halls of warship||deicide,0.49298992777063866,Halls of Warship,Deicide,Insineratehymn,
+User-Based Collaborative Filtering,hught,5,mbid::d6807fa0-f328-46fd-9547-d6212949faf2,0.49298992777063866,Touch,St. Lucia,Utopia,d6807fa0-f328-46fd-9547-d6212949faf2
+User-Based Collaborative Filtering,hught,6,text::azhagiye from kaatru veliyidai||jonita gandhi arjun chandy haricharan a r rahman,0.4720194937213119,"Azhagiye (From ""Kaatru Veliyidai"")","Jonita Gandhi, Arjun Chandy, Haricharan, A. R. Rahman",Mazhaiyum Naanum: Saaral,
+User-Based Collaborative Filtering,hught,7,text::||9lana,0.4720194937213119,プロポーズ,9Lana,プロポーズ,
+User-Based Collaborative Filtering,hught,8,text::break||kero kero bonito,0.4720194937213119,Break,Kero Kero Bonito,Break,
+User-Based Collaborative Filtering,hught,9,text::zombie||the cranberries,0.4720194937213119,Zombie,The Cranberries,No Need to Argue,
+User-Based Collaborative Filtering,hught,10,text::dad s gone||mikey j,0.4720194937213119,Dad's Gone,Mikey J,KNEECAP (ORIGINAL SOUNDTRACK),
+User-Based Collaborative Filtering,mhor,1,mbid::0d2d01a3-aa94-43df-9076-dcc5e803540c,0.5005547693455897,Bugaboo (live),Immortal Onion,Ocelot of Salvation | Live in Sopot,0d2d01a3-aa94-43df-9076-dcc5e803540c
+User-Based Collaborative Filtering,mhor,2,text::just like a baby||sly the family stone,0.5004992544817917,Just Like a Baby,Sly & The Family Stone,There's a Riot Goin' On,
+User-Based Collaborative Filtering,mhor,3,mbid::00b4c965-b989-4989-8199-1892ac9e4393,0.49866212563860374,Forever,Lewis Capaldi,Divinely Uninspired to a Hellish Extent,00b4c965-b989-4989-8199-1892ac9e4393
+User-Based Collaborative Filtering,mhor,4,text::tossing coins into the fountain of fuck||melvins,0.49866212563860374,Tossing Coins Into The Fountain Of Fuck,Melvins,Savage Imperial Death March,
+User-Based Collaborative Filtering,mhor,5,text::i f||release hallucination,0.49866212563860374,I.F.,Release Hallucination,Imperfection of Imaginary Number,
+User-Based Collaborative Filtering,mhor,6,text::less than||nine inch nails,0.4957154581036554,Less Than,Nine Inch Nails,Add Violence,
+User-Based Collaborative Filtering,mhor,7,text::remind me remastered||patrice rushen,0.4957154581036554,Remind Me - Remastered,Patrice Rushen,Straight From The Heart,
+User-Based Collaborative Filtering,mhor,8,text::kayfabe||fievel is glauque,0.4957154581036554,Kayfabe,Fievel Is Glauque,Rong Weicknes,
+User-Based Collaborative Filtering,mhor,9,text::california love original version||2pac roger dr dre,0.4957154581036554,California Love - Original Version,"2Pac, Roger, Dr. Dre",Greatest Hits,
+User-Based Collaborative Filtering,mhor,10,mbid::4a5b2e66-c0ff-426a-8165-450e53fc4dde,0.4957154581036554,Don’t We,Morgan Wallen,I’m the Problem,4a5b2e66-c0ff-426a-8165-450e53fc4dde
+User-Based Collaborative Filtering,mhzen,1,mbid::02727dab-4efa-4da1-94db-e31faeff6a39,0.25251058305489715,Boys (Summertime Love),Sabrina Salerno,Sabrina,02727dab-4efa-4da1-94db-e31faeff6a39
+User-Based Collaborative Filtering,mhzen,2,mbid::ec32db46-51fe-4c66-8d77-d1a7f291a77b,0.25251058305489715,Heartbreak Hotel,Whitney Houston,The Greatest Hits,ec32db46-51fe-4c66-8d77-d1a7f291a77b
+User-Based Collaborative Filtering,mhzen,3,text::i was tired of being alone remastered||patrice rushen,0.25251058305489715,I Was Tired of Being Alone - Remastered,Patrice Rushen,Straight From The Heart,
+User-Based Collaborative Filtering,mhzen,4,text::it s called freefall||rainbow kitten surprise,0.25251058305489715,It's Called: Freefall,Rainbow Kitten Surprise,"How to: Friend, Love, Freefall",
+User-Based Collaborative Filtering,mhzen,5,mbid::b3eed4e5-c191-437c-9690-597bbf13c665,0.25172583219464856,Hallelujah,Agriculture,The Spiritual Sound,b3eed4e5-c191-437c-9690-597bbf13c665
+User-Based Collaborative Filtering,mhzen,6,text::you ve got mail||phantoskii,0.25172583219464856,You've Got Mail!,Phantoskii,You've Got Mail!,
+User-Based Collaborative Filtering,mhzen,7,text::tirupatchi aruvallu||sree ram kalpana,0.25172583219464856,Tirupatchi Aruvallu,Sree Ram & Kalpana,Taj Mahal,
+User-Based Collaborative Filtering,mhzen,8,text::staff credits theme 2||nintendo,0.25172583219464856,Staff Credits Theme #2,Nintendo,The Legend of Zelda: Twilight Princess HD Original Soundtrack | ゼルダの伝説 トワイライトプリンセス HD オリジナルサウンドトラック,
+User-Based Collaborative Filtering,mhzen,9,text::super imposter avec hitnex x||kobaryo,0.25172583219464856,SUPER IMPOSTER (avec HiTNEX-X),Kobaryo,SUPER WORLD REBOOT,
+User-Based Collaborative Filtering,mhzen,10,mbid::5ad88f79-ecf0-4886-b83d-f94520a72232,0.25012835448628307,Endless Drift,Younger Brother,Mutually Assured Distraction,5ad88f79-ecf0-4886-b83d-f94520a72232
+User-Based Collaborative Filtering,ohhh,1,text::violent entry 1992 burned away demo||primitive brutality,0.9218089788152469,Violent Entry - 1992 Burned Away Demo,Primitive Brutality,Ten Years,
+User-Based Collaborative Filtering,ohhh,2,text::the national anthem||deathdotgov,0.9218089788152469,The National Anthem,deathdotgov,deathdotcom,
+User-Based Collaborative Filtering,ohhh,3,text::some kind of antichrist||melvins,0.9218089788152469,Some Kind Of Antichrist,Melvins,Savage Imperial Death March,
+User-Based Collaborative Filtering,ohhh,4,mbid::f61908b2-ffcb-4a63-a519-541ca4008fa9,0.9218089788152469,Shadow,Sidewalks and Skeletons with Goo Munday,Exorcism,f61908b2-ffcb-4a63-a519-541ca4008fa9
+User-Based Collaborative Filtering,ohhh,5,text::hard on you||flotsam and jetsam,0.9218089788152469,Hard On You,Flotsam and Jetsam,No Place for Disgrace,
+User-Based Collaborative Filtering,ohhh,6,text::ni4ni||vylet pony,0.8069117289200594,NI4NI,Vylet Pony,,
+User-Based Collaborative Filtering,ohhh,7,text::touch fluffy tail||ken ashcorp,0.526387432887082,Touch Fluffy Tail,Ken Ashcorp,Touch Fluffy Tail,
+User-Based Collaborative Filtering,ohhh,8,text::||25,0.5260279859313045,そこに在る、光。,25時、ナイトコードで。,そこに在る、光。,
+User-Based Collaborative Filtering,ohhh,9,text::20 percent cooler||ken ashcorp,0.4558070501841158,20 Percent Cooler,Ken Ashcorp,20 Percent Cooler,
+User-Based Collaborative Filtering,ohhh,10,text::absolute territory||ken ashcorp,0.3857658379148159,Absolute Territory,Ken Ashcorp,Absolute Territory,
+User-Based Collaborative Filtering,ohmz,1,text::||nayutalien,0.4997504723632354,彗星ハネムーン,Nayutalien,ナユタン星からの物体Z,
+User-Based Collaborative Filtering,ohmz,2,text::west coast||lana del rey,0.4997504723632354,West Coast,Lana Del Rey,Ultraviolence (Deluxe),
+User-Based Collaborative Filtering,ohmz,3,text::rosary||anne nikitin,0.4997504723632354,Rosary,Anne Nikitin,Mrs Wilson (Original Television Soundtrack),
+User-Based Collaborative Filtering,ohmz,4,mbid::46d4d79d-4e3e-4673-a7a3-2a26b224ffcb,0.4997504723632354,...And Once Again...,Michael Land,The Curse of Monkey Island,46d4d79d-4e3e-4673-a7a3-2a26b224ffcb
+User-Based Collaborative Filtering,ohmz,5,text::blessed be||spiritbox,0.4918314326412824,Blessed Be,Spiritbox,Blessed Be,
+User-Based Collaborative Filtering,ohmz,6,text::waltzing grey||john ferrara,0.4904383517601938,Waltzing Grey,John Ferrara,Skinned Knees and Make Believe,
+User-Based Collaborative Filtering,ohmz,7,text::freak feat rei ami||sub urban rei ami,0.4873343115591799,Freak (feat. REI AMI),"Sub Urban, REI AMI",Thrill Seeker,
+User-Based Collaborative Filtering,ohmz,8,text::break stuff||limp bizkit,0.4873343115591799,Break Stuff,Limp Bizkit,Greatest Hitz,
+User-Based Collaborative Filtering,ohmz,9,text::pandora paradoxxx||sakuzyo,0.4873343115591799,PANDORA PARADOXXX,Sakuzyo,maimai ALL PERFECT COLLECTiON 5,
+User-Based Collaborative Filtering,ohmz,10,text::brave shine||aimer,0.03597696865682018,Brave Shine,Aimer,DAWN,
+User-Based Collaborative Filtering,ohso4,1,text::wessebronner gebet||in extremo,0.986753569670298,Wessebronner Gebet,In Extremo,Raue Spree 2005,
+User-Based Collaborative Filtering,ohso4,2,text::right now feat pi erre bourne||playboi carti pi erre bourne,0.986753569670298,Right Now (feat. Pi'erre Bourne),"Playboi Carti, Pi’erre Bourne",Die Lit,
+User-Based Collaborative Filtering,ohso4,3,text::my apocalypse||escape the fate,0.986753569670298,My Apocalypse,Escape the Fate,Dying Is Your Latest Fashion,
+User-Based Collaborative Filtering,ohso4,4,mbid::639b8233-dd34-4713-803c-0adbfd235cf7,0.986753569670298,Snow Ape,Michael Land,The Curse of Monkey Island,639b8233-dd34-4713-803c-0adbfd235cf7
+User-Based Collaborative Filtering,ohso4,5,text::enter sandman||metallica,0.018818532713337166,Enter Sandman,Metallica,"2004-06-08: Ludwigshafen, Germany",
+User-Based Collaborative Filtering,ohso4,6,text::sultans of swing||dire straits,0.016144719581149103,Sultans of Swing,Dire Straits,The Best Air Guitar Album In The World… Ever!,
+User-Based Collaborative Filtering,ohso4,7,text::ace of spades||mot rhead,0.013470283559663593,Ace of Spades,Motörhead,Ace of Spades,
+User-Based Collaborative Filtering,ohso4,8,text::crazy train||ozzy osbourne,0.013437167149386616,Crazy Train,Ozzy Osbourne,Blizzard of Ozz,
+User-Based Collaborative Filtering,ohso4,9,text::immigrant song||led zeppelin,0.01343685570473789,Immigrant Song,Led Zeppelin,Led Zeppelin III,
+User-Based Collaborative Filtering,ohso4,10,text::walk this way||aerosmith,0.01079647042747553,Walk This Way,Aerosmith,Toys in the Attic,
+User-Based Collaborative Filtering,onoh,1,text::tbc hacker feat||neko hacker,0.3359555058432371,TBC Hacker feat. ななひら & をとは,Neko Hacker,Neko Hacker Ⅳ: Mirai Post,
+User-Based Collaborative Filtering,onoh,2,text::sevastopol||mandy indiana,0.3359555058432371,Sevastopol,"Mandy, Indiana",URGH,
+User-Based Collaborative Filtering,onoh,3,text::no me hablen de amor||pepe aguilar intocable gussy lau leonardo aguilar,0.3359555058432371,No Me Hablen de Amor,Pepe Aguilar • Intocable • Gussy Lau • Leonardo Aguilar,No Me Hablen de Amor,
+User-Based Collaborative Filtering,onoh,4,text::father and son||johnny cash feat fiona apple,0.3359555058432371,Father And Son,Johnny Cash feat. Fiona Apple,Unearthed,
+User-Based Collaborative Filtering,onoh,5,text::hijau||efek rumah kaca,0.3359555058432371,Hijau,Efek Rumah Kaca,Sinestesia,
+User-Based Collaborative Filtering,onoh,6,text::gulabi aankhen||sanam,0.3295195377857283,Gulabi Aankhen,Sanam,Universally SANAM,
+User-Based Collaborative Filtering,onoh,7,text::unholy sister||bits of gore,0.3295195377857283,Unholy Sister,Bits of Gore,Backyard Tomb (Unholy Mix) + Demo,
+User-Based Collaborative Filtering,onoh,8,text::life s too short||wild party,0.3295195377857283,Life's Too Short,Wild Party,Phantom Pop,
+User-Based Collaborative Filtering,onoh,9,mbid::2d14d72e-01ef-47e7-a025-508f7c9cbcfc,0.3295195377857283,the ballad of a bounty hunter,梶浦由記,El Cazador de la Bruja Original Soundtrack 1,2d14d72e-01ef-47e7-a025-508f7c9cbcfc
+User-Based Collaborative Filtering,onoh,10,mbid::f60b2fce-3515-4659-a28e-02814b5dfb32,0.32823239076638105,Inside the Voodoo Lady's,Michael Land,The Curse of Monkey Island,f60b2fce-3515-4659-a28e-02814b5dfb32
+User-Based Collaborative Filtering,rob,1,text::supermassive black hole||muse,0.33443958800302087,Supermassive Black Hole,Muse,Twilight: Original Motion Picture Soundtrack,
+User-Based Collaborative Filtering,rob,2,mbid::0396953e-18c4-43c0-99cc-936b688e8521,0.33443958800302087,Won’t Be Possible,"Tiësto, Odd Mob & Goodboys",Won’t Be Possible,0396953e-18c4-43c0-99cc-936b688e8521
+User-Based Collaborative Filtering,rob,3,text::more than a friend||girli,0.33443958800302087,More Than a Friend,girli,More Than a Friend,
+User-Based Collaborative Filtering,rob,4,text::eden||gram,0.33443958800302087,eden,Gram,eden,
+User-Based Collaborative Filtering,rob,5,text::s08 layer 7||the thumpmonks,0.33443958800302087,S08 Layer 7,The ThumpMonks,Submachine Complete,
+User-Based Collaborative Filtering,rob,6,text::ansel||modest mouse,0.3318073189092961,Ansel,Modest Mouse,Strangers to Ourselves,
+User-Based Collaborative Filtering,rob,7,mbid::d3b22f15-102c-4f73-968d-eb70df8a4e7c,0.3318073189092961,Cum On Feel the Noize,Quiet Riot,"Grand Theft Auto: Vice City, Volume 1: V‐Rock",d3b22f15-102c-4f73-968d-eb70df8a4e7c
+User-Based Collaborative Filtering,rob,8,mbid::c26df55a-f46f-4121-9206-841eea9797a7,0.3318073189092961,Cumin’ Atcha Live,Tesla,"Grand Theft Auto: Vice City, Volume 1: V‐Rock",c26df55a-f46f-4121-9206-841eea9797a7
+User-Based Collaborative Filtering,rob,9,text::aquamarie luvs ecstasy||amaarae,0.3318073189092961,Aquamarie Luvs Ecstasy,Amaarae,Fountain Baby,
+User-Based Collaborative Filtering,rob,10,text::gl hwein||nga,0.3318073189092961,Glühwein,Nga,AD:HOUSE Winter 4,
+User-Based Collaborative Filtering,sk_mb,1,text::brown paper bag||diiv,0.3311192874834308,Brown Paper Bag,DIIV,Frog in Boiling Water,
+User-Based Collaborative Filtering,sk_mb,2,text::people as places as people||modest mouse,0.3311192874834308,People As Places As People,Modest Mouse,We Were Dead Before The Ship Even Sank,
+User-Based Collaborative Filtering,sk_mb,3,text::empty vessel||neras,0.3311192874834308,empty vessel,Neras,"All Nighter, Vol. 2",
+User-Based Collaborative Filtering,sk_mb,4,text::freaks||surf curse,0.3311192874834308,Freaks,Surf Curse,Freaks,
+User-Based Collaborative Filtering,sk_mb,5,text::baby||four tet,0.3256668397351849,Baby,Four Tet,Sixteen Oceans,
+User-Based Collaborative Filtering,sk_mb,6,text::kasho krusen remix||,0.3256668397351849,看着我的眼睛说 (Kasho & Krusen Remix),张远,,
+User-Based Collaborative Filtering,sk_mb,7,text::send it on||d angelo,0.3256668397351849,Send It On,D'Angelo,Voodoo,
+User-Based Collaborative Filtering,sk_mb,8,text::este terco coraz n||pepe aguilar,0.3256668397351849,Este Terco Corazón,Pepe Aguilar,Por el Amor de Siempre,
+User-Based Collaborative Filtering,sk_mb,9,mbid::0e8e182d-8d7d-4510-8e5a-365b673f400b,0.3256668397351849,Shadow,Kesha,High Road,0e8e182d-8d7d-4510-8e5a-365b673f400b
+User-Based Collaborative Filtering,sk_mb,10,mbid::8bfb29b6-2b61-443d-a7b1-c3c69d19dca5,0.32232296367730784,Friend,Benson Boone,Fireworks & Rollerblades,8bfb29b6-2b61-443d-a7b1-c3c69d19dca5
+User-Based Collaborative Filtering,uku,1,text::seemingly||kaytranada,0.903394630700071,Seemingly,KAYTRANADA,TIMELESS,
+User-Based Collaborative Filtering,uku,2,mbid::e3a37173-4d1a-46ef-b833-a929f666f7bc,0.903394630700071,Touch Me (I Want Your Body),Samantha Fox,Greatest Hits,e3a37173-4d1a-46ef-b833-a929f666f7bc
+User-Based Collaborative Filtering,uku,3,text::owa owa||lil tecca,0.903394630700071,OWA OWA,Lil Tecca,DOPAMINE,
+User-Based Collaborative Filtering,uku,4,text::evil death roll||king gizzard the lizard wizard,0.903394630700071,Evil Death Roll,King Gizzard & The Lizard Wizard,Nonagon Infinity,
+User-Based Collaborative Filtering,uku,5,text::imported taste||k a posse,0.903394630700071,Imported Taste,K.A. Posse,Strkes Again,
+User-Based Collaborative Filtering,uku,6,text::brave shine||aimer,0.7731732655575941,Brave Shine,Aimer,DAWN,
+User-Based Collaborative Filtering,uku,7,text::reflect||gawr gura,0.3571823942076362,REFLECT,Gawr Gura,REFLECT,
+User-Based Collaborative Filtering,uku,8,text::being low as dirt taking what s important from me||tuyu,0.34874845172641955,"Being low as dirt, taking what's important from me",TUYU,"Being low as dirt, taking what's important from me",
+User-Based Collaborative Filtering,uku,9,text::gravesinger||shadow of intent,0.26053573601293695,Gravesinger,Shadow of Intent,Melancholy,
+User-Based Collaborative Filtering,uku,10,text::bow down||i prevail,0.2563187647723286,Bow Down,I Prevail,TRAUMA,
+User-Based Collaborative Filtering,uwu,1,text::exclusively||jill scott,0.2016793772821651,Exclusively,Jill Scott,"Who Is Jill Scott? - Words and Sounds, Vol. 1",
+User-Based Collaborative Filtering,uwu,2,text::charger||elio,0.2016793772821651,CHARGER,ELIO,Can You Hear Me Now?,
+User-Based Collaborative Filtering,uwu,3,text::reach for the dead||boards of canada,0.2016793772821651,Reach For The Dead,Boards of Canada,Tomorrow's Harvest,
+User-Based Collaborative Filtering,uwu,4,text::resistir||suicidas,0.2016793772821651,Resistir,Suicidas,Canciones Malditas,
+User-Based Collaborative Filtering,uwu,5,text::sad machine||porter robinson,0.2016793772821651,Sad Machine,Porter Robinson,Worlds,
+User-Based Collaborative Filtering,uwu,6,text::a maiden s illusionary funeral necro fantasy||zun,0.20045335146914786,A Maiden's Illusionary Funeral ~ Necro-Fantasy,ZUN,Touhou Youyoumu ~ Perfect Cherry Blossom Original Soundtrack,
+User-Based Collaborative Filtering,uwu,7,text::alone||alan walker,0.20045335146914786,Alone,Alan Walker,Alone,
+User-Based Collaborative Filtering,uwu,8,text::awake||hoshimachi suisei,0.20045335146914786,AWAKE,Hoshimachi Suisei,SHINSEI MOKUROKU,
+User-Based Collaborative Filtering,uwu,9,text::in absentia logos||heaven pierce her,0.20045335146914786,in absentia logos,Heaven Pierce Her,Ultrakill: Fraud (Original Game Soundtrack),
+User-Based Collaborative Filtering,uwu,10,text::ven dev rame otra vez||charlie cruz,0.20045335146914786,Ven Devórame Otra Vez,Charlie Cruz,Como Nunca,
+User-Based Collaborative Filtering,vhnzero,1,mbid::f57ac272-c194-40dd-89bc-e8affb655770,0.25240792010693386,Good News,Shaboozey,Good News,f57ac272-c194-40dd-89bc-e8affb655770
+User-Based Collaborative Filtering,vhnzero,2,text::tides||bonobo jamila woods,0.25240792010693386,Tides,"Bonobo, Jamila Woods",Fragments,
+User-Based Collaborative Filtering,vhnzero,3,text::cantemos||suicidas,0.25240792010693386,Cantemos,Suicidas,Canciones Malditas,
+User-Based Collaborative Filtering,vhnzero,4,text::giang jolee x ken remix||m l ng v ai remix,0.25240792010693386,Giang Jolee x Ken Remix,Mở Lòng Vì Ai Remix,,
+User-Based Collaborative Filtering,vhnzero,5,text::host||snowpoet,0.25240792010693386,Host,Snowpoet,Heartstrings,
+User-Based Collaborative Filtering,vhnzero,6,mbid::f60b2fce-3515-4659-a28e-02814b5dfb32,0.2502060698519938,Inside the Voodoo Lady's,Michael Land,The Curse of Monkey Island,f60b2fce-3515-4659-a28e-02814b5dfb32
+User-Based Collaborative Filtering,vhnzero,7,mbid::a38c28ee-4430-4429-b3e7-e7920895b2d2,0.2502060698519938,Come Away With Me,Norah Jones,Come Away With Me,a38c28ee-4430-4429-b3e7-e7920895b2d2
+User-Based Collaborative Filtering,vhnzero,8,mbid::b109de46-91b2-4d36-917f-779b42bc1a7a,0.2502060698519938,Red,"Taylor Swift feat. Alison Krauss, Edgar Meyer, Eric Darken, Sam Bush & Vince Gill",Red (2013 CMA Awards performance),b109de46-91b2-4d36-917f-779b42bc1a7a
+User-Based Collaborative Filtering,vhnzero,9,text::reason to believe||johnny cash,0.2502060698519938,Reason to Believe,Johnny Cash,John R. Cash,
+User-Based Collaborative Filtering,vhnzero,10,mbid::52336820-a7b6-4489-842a-325c9a14717e,0.2502060698519938,All Lessons Learned,Michael Land,The Curse of Monkey Island,52336820-a7b6-4489-842a-325c9a14717e
+User-Based Collaborative Filtering,vhsdream,1,mbid::96372ee8-c2f8-4f8e-bed5-9353c9b6f68b,1.0530602527718471,Hot Honey,Tiësto & Alana Springsteen,Hot Honey,96372ee8-c2f8-4f8e-bed5-9353c9b6f68b
+User-Based Collaborative Filtering,vhsdream,2,mbid::cadc2036-f075-4e07-8903-66e67e92c27c,0.7534959766221846,Aboard,Tom Grennan,Lighting Matches,cadc2036-f075-4e07-8903-66e67e92c27c
+User-Based Collaborative Filtering,vhsdream,3,mbid::5fa3988a-5f31-4ebb-b4cb-940308a940b1,0.7534959766221846,Praying,Tom Grennan,Lighting Matches,5fa3988a-5f31-4ebb-b4cb-940308a940b1
+User-Based Collaborative Filtering,vhsdream,4,mbid::bada6235-1534-4126-831d-3e67770ccc05,0.6280982031424381,Rainbow,Kesha,Rainbow,bada6235-1534-4126-831d-3e67770ccc05
+User-Based Collaborative Filtering,vhsdream,5,mbid::66f232b0-b437-480a-8b7a-2e379550aa2f,0.6037138385473533,Found What I’ve Been Looking For,Tom Grennan,Lighting Matches,66f232b0-b437-480a-8b7a-2e379550aa2f
+User-Based Collaborative Filtering,vhsdream,6,mbid::0fa5b8c2-11bf-4694-87e6-f93a215fa61b,0.6037138385473533,Seoul City,JENNIE,Ruby,0fa5b8c2-11bf-4694-87e6-f93a215fa61b
+User-Based Collaborative Filtering,vhsdream,7,mbid::4cf270de-3fd6-4ea2-8af1-36777f46523d,0.6037138385473533,One Flight Down,Norah Jones,Come Away With Me,4cf270de-3fd6-4ea2-8af1-36777f46523d
+User-Based Collaborative Filtering,vhsdream,8,mbid::7299586b-a5b2-42b9-9630-7c48bdf925c0,0.6037138385473533,The Business,Tiësto,Drive,7299586b-a5b2-42b9-9630-7c48bdf925c0
+User-Based Collaborative Filtering,vhsdream,9,mbid::f50fff25-0e6a-44a2-b8e9-6365d471346a,0.6037138385473533,Run in the Rain,Tom Grennan,Lighting Matches,f50fff25-0e6a-44a2-b8e9-6365d471346a
+User-Based Collaborative Filtering,vhsdream,10,mbid::2cc41e2a-6ce2-464d-a0e9-68efe26832f2,0.6037138385473533,Royal Highness,Tom Grennan,Lighting Matches,2cc41e2a-6ce2-464d-a0e9-68efe26832f2
+User-Based Collaborative Filtering,xad,1,mbid::8f9329ce-fddd-43a3-ba3a-a97b84b83529,0.5054643674065159,Cold Cold Heart,Norah Jones,Come Away With Me,8f9329ce-fddd-43a3-ba3a-a97b84b83529
+User-Based Collaborative Filtering,xad,2,text::until i found you with em beihold em beihold version||stephen sanchez em beihold,0.49913130637633646,Until I Found You (with Em Beihold) - Em Beihold Version,"Stephen Sanchez, Em Beihold",Angel Face (Club Deluxe),
+User-Based Collaborative Filtering,xad,3,mbid::6677d431-6062-40c1-9f26-42c11e9e5299,0.49784194792641984,BFF feat. Wrabel,Kesha,High Road,6677d431-6062-40c1-9f26-42c11e9e5299
+User-Based Collaborative Filtering,xad,4,text::the living weight of the world||terralgia,0.49212489953895105,The Living Weight Of The World,Terralgia,The Living Weight Of The World,
+User-Based Collaborative Filtering,xad,5,text::untitled||melvins,0.49212489953895105,(Untitled),Melvins,Hostile Ambient Takeover,
+User-Based Collaborative Filtering,xad,6,text::neruppe||harris jayaraj pranko solar sai and sowmya,0.49212489953895105,Neruppe,"Harris Jayaraj, Pranko, Solar Sai, and Sowmya",Vettaiyaadu Vilaiyaadu (Original Motion Picture Soundtrack),
+User-Based Collaborative Filtering,xad,7,text::i never dream||against all logic,0.49212489953895105,I Never Dream,Against All Logic,2012 - 2017,
+User-Based Collaborative Filtering,xad,8,text::meet me on the equinox||death cab for cutie,0.4910035249348796,Meet Me on the Equinox,Death Cab for Cutie,The Twilight Saga: New Moon: Original Motion Picture Soundtrack,
+User-Based Collaborative Filtering,xad,9,text::algo de mi||pepe aguilar,0.4910035249348796,Algo De Mi,Pepe Aguilar,Mi Historia: Con Mariachi,
+User-Based Collaborative Filtering,xad,10,text::s03 intro||the thumpmonks,0.4910035249348796,S03 Intro,The ThumpMonks,Submachine Complete,
+User-Based Collaborative Filtering,xamm,1,mbid::db5048af-ddbf-40e4-be46-9246c5d20d5b,0.20074719817717898,The Art of Letting Go,gnash,The Art of Letting Go,db5048af-ddbf-40e4-be46-9246c5d20d5b
+User-Based Collaborative Filtering,xamm,2,text::jigolo har megiddo||ghost,0.20074719817717898,Jigolo Har Megiddo,Ghost,Infestissumam (Deluxe Version),
+User-Based Collaborative Filtering,xamm,3,text::meyyana inbam||sukhwinder singh benny dayal sunandan,0.20074719817717898,Meyyana Inbam,"Sukhwinder Singh, Benny Dayal, Sunandan",Easan (Original Motion Picture Soundtrack),
+User-Based Collaborative Filtering,xamm,4,text::smile for me||yuki kajiura,0.20074719817717898,Smile for Me,Yuki Kajiura,Sword Art Online - Original Soundtrack Volume 1,
+User-Based Collaborative Filtering,xamm,5,text::transformation||auvic,0.20074719817717898,Transformation,Auvic,Instruments of Destruction Pt. 2 (Original Game Soundtrack),
+User-Based Collaborative Filtering,xamm,6,text::fragments of time feat todd edwards||daft punk,0.2007283545538182,Fragments of Time (feat. Todd Edwards),Daft Punk,Random Access Memories,
+User-Based Collaborative Filtering,xamm,7,mbid::e08127b6-adfa-4fc0-8db9-fb4c4ef5cb26,0.2007283545538182,Everything Happens for a Reason,Madison Beer,Life Support,e08127b6-adfa-4fc0-8db9-fb4c4ef5cb26
+User-Based Collaborative Filtering,xamm,8,text::apricot||iyowa,0.2007283545538182,Apricot,Iyowa,WATASHI NO HERITAGE,
+User-Based Collaborative Filtering,xamm,9,text::yaar azhaippadhu from maara||m ghibran sid sriram,0.2007283545538182,"Yaar Azhaippadhu (From ""Maara"")","M. Ghibran, Sid Sriram","Yaar Azhaippadhu (From ""Maara"")",
+User-Based Collaborative Filtering,xamm,10,mbid::a40b893c-553a-4198-8ca2-d27fc23692c6,0.2007283545538182,A Bar Song (Tipsy),Shaboozey,"Where I’ve Been, isn’t Where I’m Going",a40b893c-553a-4198-8ca2-d27fc23692c6
+User-Based Collaborative Filtering,xan,1,mbid::6333bcb0-375a-4d6a-b657-3616015453ba,0.20638104346046932,Smalltown Boy,Bronski Beat,The Age of Consent,6333bcb0-375a-4d6a-b657-3616015453ba
+User-Based Collaborative Filtering,xan,2,mbid::99b2141c-179b-4557-9ee3-68588cb458c2,0.20638104346046932,Love Me,Katy Perry,PRISM,99b2141c-179b-4557-9ee3-68588cb458c2
+User-Based Collaborative Filtering,xan,3,text::only||sampha,0.20638104346046932,Only,Sampha,Lahai,
+User-Based Collaborative Filtering,xan,4,text::rinsed||hot garbage,0.20638104346046932,Rinsed,Hot Garbage,RIDE,
+User-Based Collaborative Filtering,xan,5,text::highway song||system of a down,0.2015129132103912,Highway Song,System of a Down,Steal This Album!,
+User-Based Collaborative Filtering,xan,6,text::inevitable conflict||hoyo mix,0.2015129132103912,Inevitable Conflict,HOYO-MiX,Genshin Impact - Millelith's Watch (Original Game Soundtrack),
+User-Based Collaborative Filtering,xan,7,text::internal decadence||immolation,0.2015129132103912,Internal Decadence,Immolation,Dawn Of Possession,
+User-Based Collaborative Filtering,xan,8,text::s05 corridor||the thumpmonks,0.2015129132103912,S05 Corridor,The ThumpMonks,Submachine Complete,
+User-Based Collaborative Filtering,xan,9,text::glue||thee oh sees,0.1990633037217753,GLUE,Thee Oh Sees,ABOMINATION REVEALED AT LAST,
+User-Based Collaborative Filtering,xan,10,text::si supiera||willie gonzalez,0.1990633037217753,Si Supiera,Willie Gonzalez,Grandes Exitos,

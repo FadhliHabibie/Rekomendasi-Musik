@@ -1,0 +1,991 @@
+﻿algorithm,username,rank,track_key,score,track_name,artist_name,release_name,recording_mbid
+Content-Based Filtering,Fet_,1,text::you really got me||the kinks,0.15286620373387633,You Really Got Me,The Kinks,The Best of the Best Air Guitar Albums in the World… Ever!,
+Content-Based Filtering,Fet_,2,text::sunshine of your love||cream,0.126873628835362,Sunshine of Your Love,Cream,The Best of the Best Air Guitar Albums in the World… Ever!,
+Content-Based Filtering,Fet_,3,text::i love you nor do i||anita lane,0.1182842326575817,I Love You...Nor Do I,Anita Lane,The World's a Girl,
+Content-Based Filtering,Fet_,4,text::the demon of unreality limping like a dog||the callous daoboys,0.11559086926739434,The Demon of Unreality Limping Like a Dog,The Callous Daoboys,I Don’t Want to See You in Heaven,
+Content-Based Filtering,Fet_,5,text::the curse||terralgia,0.11553216305713115,The Curse,Terralgia,The Living Weight Of The World,
+Content-Based Filtering,Fet_,6,text::deaf hook up connection||don blackman,0.11548830645767472,Deaf Hook-Up Connection,Don Blackman,Don Blackman,
+Content-Based Filtering,Fet_,7,mbid::332b5229-9635-4dbe-98dc-23b1b07b197c,0.10995214768800037,Show Me Love,t.A.T.u.,200 km/h in the Wrong Lane,332b5229-9635-4dbe-98dc-23b1b07b197c
+Content-Based Filtering,Fet_,8,text::more than a feeling||boston,0.1094872351285761,More Than a Feeling,Boston,The Best of the Best Air Guitar Albums in the World… Ever!,
+Content-Based Filtering,Fet_,9,text::mystery of love from the original motion picture call me by your name||sufjan stevens,0.10685960638886512,Mystery of Love (From the Original Motion Picture “Call Me by Your Name”),Sufjan Stevens,Mystery of Love (From the Original Motion Picture “Call Me by Your Name”),
+Content-Based Filtering,Fet_,10,text::love me please love me||poison girl friend,0.10670959841081606,"Love Me, Please Love Me",POiSON GiRL FRiEND,Love Me,
+Content-Based Filtering,HtOW,1,mbid::47eaab1a-667b-490d-8094-168e7d0d9ad1,0.5045514387742638,Bad,Michael Jackson,Number Ones,47eaab1a-667b-490d-8094-168e7d0d9ad1
+Content-Based Filtering,HtOW,2,mbid::d4249a2f-467a-42c2-acb9-2ba911b12214,0.3198647049412909,Man in the Mirror,Michael Jackson,Number Ones,d4249a2f-467a-42c2-acb9-2ba911b12214
+Content-Based Filtering,HtOW,3,text::chicago||michael jackson,0.3057152904951464,Chicago,Michael Jackson,XSCAPE,
+Content-Based Filtering,HtOW,4,mbid::687971bf-d15c-4e63-8067-e9518fbe21bc,0.3000218957836669,Rock With You,Michael Jackson,Number Ones,687971bf-d15c-4e63-8067-e9518fbe21bc
+Content-Based Filtering,HtOW,5,text::i want you back||the jackson 5,0.2957872164537973,I Want You Back,The Jackson 5,Diana Ross Presents The Jackson 5,
+Content-Based Filtering,HtOW,6,mbid::68aefeaa-7db4-477d-9070-8528e298c2e3,0.2860248687702161,You Rock My World,Michael Jackson,Number Ones,68aefeaa-7db4-477d-9070-8528e298c2e3
+Content-Based Filtering,HtOW,7,mbid::f529a131-ac1d-48e7-9e9c-c85b52dd2152,0.2794044615655034,You Are Not Alone,Michael Jackson,Number Ones,f529a131-ac1d-48e7-9e9c-c85b52dd2152
+Content-Based Filtering,HtOW,8,text::rock with you single version||michael jackson,0.27479288197491064,Rock with You - Single Version,Michael Jackson,Off the Wall,
+Content-Based Filtering,HtOW,9,mbid::8bfb621c-6f06-44d3-b735-5cb06ff15c56,0.2728041653868766,Black or White,Michael Jackson,Number Ones,8bfb621c-6f06-44d3-b735-5cb06ff15c56
+Content-Based Filtering,HtOW,10,text::bad girls||donna summer,0.2726374024106548,Bad Girls,Donna Summer,Bad Girls,
+Content-Based Filtering,Sky',1,text::tears||sabrina carpenter,0.42843672255787485,Tears,Sabrina Carpenter,Man’s Best Friend,
+Content-Based Filtering,Sky',2,mbid::6aa82417-e992-4af5-a3ca-70a704d02a3d,0.2754657421338706,Busy Woman,Sabrina Carpenter,Short n’ Sweet,6aa82417-e992-4af5-a3ca-70a704d02a3d
+Content-Based Filtering,Sky',3,text::turn up the radio||autograph,0.23579374704314948,Turn Up the Radio,Autograph,"Grand Theft Auto: Vice City, Volume 1: V-Rock",
+Content-Based Filtering,Sky',4,text::the voice in my heart||evan call,0.2334109984830766,The Voice in My Heart,Evan Call,VIOLET EVERGARDEN: Automemories,
+Content-Based Filtering,Sky',5,text::violet s letter||evan call,0.22895257044308448,Violet's Letter,Evan Call,VIOLET EVERGARDEN: Automemories,
+Content-Based Filtering,Sky',6,text::espresso||sabrina carpenter,0.20800876261858278,Espresso,Sabrina Carpenter,Espresso,
+Content-Based Filtering,Sky',7,text::across the violet sky||evan call,0.20640966990504916,Across the Violet Sky,Evan Call,VIOLET EVERGARDEN: Automemories,
+Content-Based Filtering,Sky',8,text::theme of violet evergarden||evan call,0.18143194163190993,Theme of Violet Evergarden,Evan Call,VIOLET EVERGARDEN: Automemories,
+Content-Based Filtering,Sky',9,mbid::545ab5b5-7963-4393-b4e9-cfff6dfda5ca,0.17977172395507868,The Life of a Showgirl,Taylor Swift feat. Sabrina Carpenter,The Life of a Showgirl: Track by Track,545ab5b5-7963-4393-b4e9-cfff6dfda5ca
+Content-Based Filtering,Sky',10,mbid::583bdc51-88f8-4e2f-941a-0291f1dfddc6,0.1792566358163256,It’s a Hard Life,Queen,Greatest Hits I & II,583bdc51-88f8-4e2f-941a-0291f1dfddc6
+Content-Based Filtering,UbdU,1,text::the dawn of man continuous mix||mattia cupelli,0.18329115755580522,The Dawn of Man (Continuous Mix),Mattia Cupelli,THE DAWN OF MAN,
+Content-Based Filtering,UbdU,2,text::the living weight of the world||terralgia,0.179917006706631,The Living Weight Of The World,Terralgia,The Living Weight Of The World,
+Content-Based Filtering,UbdU,3,mbid::e5563499-13b9-4601-b803-c2959ce0eee1,0.17862443307012346,"In the Shadow, in the Light",Enigma,Alchemist,e5563499-13b9-4601-b803-c2959ce0eee1
+Content-Based Filtering,UbdU,4,mbid::015709cc-ef10-4414-88fc-d3eaf0e57baa,0.17552167569226665,Part I – The Demise of the Zombie Pirate LeChuck,Michael Land,The Curse of Monkey Island,015709cc-ef10-4414-88fc-d3eaf0e57baa
+Content-Based Filtering,UbdU,5,text::the curse||terralgia,0.17537878893622488,The Curse,Terralgia,The Living Weight Of The World,
+Content-Based Filtering,UbdU,6,text::sunshine of your love||cream,0.1735945842719713,Sunshine of Your Love,Cream,The Best of the Best Air Guitar Albums in the World… Ever!,
+Content-Based Filtering,UbdU,7,text::by the light of the moon||seven lions kerli,0.1721183216490572,By the Light of the Moon,"Seven Lions, Kerli",By the Light of the Moon,
+Content-Based Filtering,UbdU,8,mbid::b437ae47-3ef7-4a24-b867-6a18ff455c50,0.17160321947938323,The Prophecy,Howard Shore,The Lord of the Rings: The Fellowship of the Ring,b437ae47-3ef7-4a24-b867-6a18ff455c50
+Content-Based Filtering,UbdU,9,mbid::f2c30a34-9fee-4ee0-ada8-b5d6d41a5b14,0.17114155475331527,In the Belly of the Massive Man-Eating Snake,Michael Land,The Curse of Monkey Island,f2c30a34-9fee-4ee0-ada8-b5d6d41a5b14
+Content-Based Filtering,UbdU,10,text::the red in the sky is ours the season to come||at the gates,0.1673565212900164,The Red in the Sky Is Ours / The Season to Come,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,Uxorious,1,text::the scar||at the gates,0.18273975298448342,The Scar,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,Uxorious,2,text::the red in the sky is ours the season to come||at the gates,0.18103960189181248,The Red in the Sky Is Ours / The Season to Come,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,Uxorious,3,text::i love you nor do i||anita lane,0.1779543598936553,I Love You...Nor Do I,Anita Lane,The World's a Girl,
+Content-Based Filtering,Uxorious,4,text::love me harder||ariana grande the weeknd,0.17195476627108716,Love Me Harder,"Ariana Grande, The Weeknd",My Everything (Deluxe),
+Content-Based Filtering,Uxorious,5,text::kingdom gone||at the gates,0.1711642700140698,Kingdom Gone,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,Uxorious,6,text::from the pinnacle to the pit||ghost,0.17055136071705507,From The Pinnacle To The Pit,Ghost,Meliora (Deluxe Edition),
+Content-Based Filtering,Uxorious,7,text::within||at the gates,0.16615590261176877,Within,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,Uxorious,8,text::windows||at the gates,0.16361990670222973,Windows,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,Uxorious,9,text::neverwhere||at the gates,0.16361990670222973,Neverwhere,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,Uxorious,10,text::night comes blood black||at the gates,0.16343290319458437,"Night Comes, Blood Black",At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,Xaw,1,text::to the moon||meghan trainor,0.17716462878860784,To The Moon,Meghan Trainor,To The Moon,
+Content-Based Filtering,Xaw,2,mbid::f57ac272-c194-40dd-89bc-e8affb655770,0.17502454145509522,Good News,Shaboozey,Good News,f57ac272-c194-40dd-89bc-e8affb655770
+Content-Based Filtering,Xaw,3,text::the red in the sky is ours the season to come||at the gates,0.17429224124604503,The Red in the Sky Is Ours / The Season to Come,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,Xaw,4,text::not to call the police||karate,0.16253497212746332,Not To Call The Police,Karate,The Bed Is In The Ocean,
+Content-Based Filtering,Xaw,5,text::mouse policy||cloud nothings,0.16141628392957869,Mouse Policy,Cloud Nothings,Final Summer,
+Content-Based Filtering,Xaw,6,text::the scar||at the gates,0.15802098517362848,The Scar,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,Xaw,7,text::by the light of the moon||seven lions kerli,0.15711267403988113,By the Light of the Moon,"Seven Lions, Kerli",By the Light of the Moon,
+Content-Based Filtering,Xaw,8,mbid::8187a771-0e0e-4146-99a2-0e911e668e2e,0.15701729852785218,On the Deck of the Sea Cucumber,Michael Land,The Curse of Monkey Island,8187a771-0e0e-4146-99a2-0e911e668e2e
+Content-Based Filtering,Xaw,9,text::the disruption||the spirit of the beehive,0.15510453804305221,THE DISRUPTION,the spirit of the beehive,YOU'LL HAVE TO LOSE SOMETHING,
+Content-Based Filtering,Xaw,10,mbid::b437ae47-3ef7-4a24-b867-6a18ff455c50,0.1531183246596413,The Prophecy,Howard Shore,The Lord of the Rings: The Fellowship of the Ring,b437ae47-3ef7-4a24-b867-6a18ff455c50
+Content-Based Filtering,dummy_user_1,1,mbid::7e85e17a-7084-43e2-bada-6e9dd3210ecf,0.3001036037108281,Swing Low,Bywater Call,Bywater Call,7e85e17a-7084-43e2-bada-6e9dd3210ecf
+Content-Based Filtering,dummy_user_1,2,text::violet s letter||evan call,0.28354737964868576,Violet's Letter,Evan Call,VIOLET EVERGARDEN: Automemories,
+Content-Based Filtering,dummy_user_1,3,text::the voice in my heart||evan call,0.27964389579676047,The Voice in My Heart,Evan Call,VIOLET EVERGARDEN: Automemories,
+Content-Based Filtering,dummy_user_1,4,text::tears||sabrina carpenter,0.2752225322839577,Tears,Sabrina Carpenter,Man’s Best Friend,
+Content-Based Filtering,dummy_user_1,5,text::across the violet sky||evan call,0.26506915665516667,Across the Violet Sky,Evan Call,VIOLET EVERGARDEN: Automemories,
+Content-Based Filtering,dummy_user_1,6,text::you re my best friend||queen,0.2556381122761462,You’re My Best Friend,Queen,Greatest Hits,
+Content-Based Filtering,dummy_user_1,7,mbid::b40bca50-273f-488f-811c-a37857916c3f,0.25255037690459614,Manchild,Sabrina Carpenter,Man’s Best Friend,b40bca50-273f-488f-811c-a37857916c3f
+Content-Based Filtering,dummy_user_1,8,mbid::fcdd1870-b917-4293-b66b-60acffd7f56a,0.2521172061332059,Don't Break My Heart,Kamomille,Time for love,fcdd1870-b917-4293-b66b-60acffd7f56a
+Content-Based Filtering,dummy_user_1,9,mbid::6095702d-b48f-46a9-80a3-4f5723fe3b28,0.2514208119402168,House Tour,Sabrina Carpenter,Man’s Best Friend,6095702d-b48f-46a9-80a3-4f5723fe3b28
+Content-Based Filtering,dummy_user_1,10,text::theme of violet evergarden||evan call,0.23636828149860756,Theme of Violet Evergarden,Evan Call,VIOLET EVERGARDEN: Automemories,
+Content-Based Filtering,dummy_user_10,1,text::fairy tail remix instrumental||quang nh t topic,0.2443716059028193,Fairy Tail (Remix) (Instrumental),Quang Nhật - Topic,,
+Content-Based Filtering,dummy_user_10,2,text::quang nhat remix nh c chi n t n t remix tiktok||h i ph p s vn remix,0.14660704226969767,QUANG NHAT REMIX - NHẠC CHIẾN ĐÉT ĐÈN ĐẸT REMIX TIKTOK,HỘI PHÁP SƯ VN REMIX,,
+Content-Based Filtering,dummy_user_10,3,text::la diferencia||enjambre,0.13165434575680723,La diferencia,Enjambre,Daños Luz,
+Content-Based Filtering,dummy_user_10,4,text::stamp on the ground||nightcore,0.12884614878617415,Stamp On The Ground,Nightcore,,
+Content-Based Filtering,dummy_user_10,5,text::so cold remix||breaking benjamin,0.1286784990715627,So Cold - Remix,Breaking Benjamin,We Are Not Alone,
+Content-Based Filtering,dummy_user_10,6,text::i thi n b ng chidori remix||chidori remix,0.12549248800947024,ĐẠI THIÊN BỒNG - CHIDORI REMIX,CHIDORI REMIX,,
+Content-Based Filtering,dummy_user_10,7,text::dota all i ever wanted bal zs p k hardstyle remix||basshunter,0.123641522343748,Dota / All I Ever Wanted (Balázs Pék Hardstyle Remix),Basshunter,,
+Content-Based Filtering,dummy_user_10,8,text::alone 9o9 remix||marshmello,0.1164163709853385,Alone (9O9 Remix),Marshmello,,
+Content-Based Filtering,dummy_user_10,9,text::c est une belle journ e the hacker remix||myl ne farmer,0.1138144154334803,C'est une belle journée - The Hacker Remix,Mylène Farmer,Remix XL,
+Content-Based Filtering,dummy_user_10,10,text::i wanna be your slave||nightcore,0.11275864828954307,I Wanna Be Your Slave,Nightcore,,
+Content-Based Filtering,dummy_user_11,1,text::fuck the system||system of a down,0.7091902386129153,Fuck the System,System of a Down,Steal This Album!,
+Content-Based Filtering,dummy_user_11,2,text::dreaming||system of a down,0.5485461251397664,Dreaming,System of a Down,Hypnotize,
+Content-Based Filtering,dummy_user_11,3,text::attack||system of a down,0.5437197734041648,Attack,System of a Down,Hypnotize,
+Content-Based Filtering,dummy_user_11,4,text::revenga||system of a down,0.5423247594815416,Revenga,System of a Down,Mezmerize,
+Content-Based Filtering,dummy_user_11,5,text::cigaro||system of a down,0.5423247594815416,Cigaro,System of a Down,Mezmerize,
+Content-Based Filtering,dummy_user_11,6,text::kill rock n roll||system of a down,0.44033887635565033,Kill Rock 'n Roll,System of a Down,Hypnotize,
+Content-Based Filtering,dummy_user_11,7,text::this cocaine makes me feel like i m on this song||system of a down,0.4019507420133498,This Cocaine Makes Me Feel Like I'm On This Song,System of a Down,Mezmerize,
+Content-Based Filtering,dummy_user_11,8,mbid::4380d82c-ac54-41d9-b75a-096c59615438,0.28225033955643813,Onwards System,Cell,Onwards System,4380d82c-ac54-41d9-b75a-096c59615438
+Content-Based Filtering,dummy_user_11,9,mbid::05ae7476-fbfd-4d3e-8200-acdfd1f092ba,0.2603795628858452,Lysergik Funeral Procession,Down,Down II: A Bustle in Your Hedgerow…,05ae7476-fbfd-4d3e-8200-acdfd1f092ba
+Content-Based Filtering,dummy_user_11,10,mbid::486d12ad-553b-4e8b-bc5b-7447e63a1bbc,0.2160139419134013,Adventure of a Lifetime,Coldplay,A Head Full of Dreams,486d12ad-553b-4e8b-bc5b-7447e63a1bbc
+Content-Based Filtering,dummy_user_12,1,text::violence||yung lean,0.4146252412711495,Violence,Yung Lean,Starz,
+Content-Based Filtering,dummy_user_12,2,text::vititus||aesop rock,0.4027071768469777,Vititus,Aesop Rock,Integrated Tech Solutions,
+Content-Based Filtering,dummy_user_12,3,text::solid gold||aesop rock,0.37584027448995405,Solid Gold,Aesop Rock,Integrated Tech Solutions,
+Content-Based Filtering,dummy_user_12,4,text::starz||yung lean ariel pink,0.37482964192268675,Starz,"Yung Lean, Ariel Pink",Starz,
+Content-Based Filtering,dummy_user_12,5,text::all city nerve map||aesop rock,0.33803173304141,All City Nerve Map,Aesop Rock,Integrated Tech Solutions,
+Content-Based Filtering,dummy_user_12,6,text::foreign||playboi carti,0.24406366675455574,Foreign,Playboi Carti,Die Lit,
+Content-Based Filtering,dummy_user_12,7,text::hoover||yung lean,0.22960375269168032,Hoover,Yung Lean,Warlord,
+Content-Based Filtering,dummy_user_12,8,text::blessings||pretend,0.21584748113673563,Blessings,Pretend,Tapestry'd Life,
+Content-Based Filtering,dummy_user_12,9,text::flatbed freestyle||playboi carti,0.21224949146736422,FlatBed Freestyle,Playboi Carti,Die Lit,
+Content-Based Filtering,dummy_user_12,10,text::scars||baby keem,0.18804680698198384,scars,Baby Keem,The Melodic Blue (Deluxe),
+Content-Based Filtering,dummy_user_13,1,text::fairy tail remix instrumental||quang nh t topic,0.24245464313589207,Fairy Tail (Remix) (Instrumental),Quang Nhật - Topic,,
+Content-Based Filtering,dummy_user_13,2,text::c est une belle journ e the hacker remix||myl ne farmer,0.14672746751622956,C'est une belle journée - The Hacker Remix,Mylène Farmer,Remix XL,
+Content-Based Filtering,dummy_user_13,3,text::hazel eyes remix||bonjr yui,0.13974742352865913,hazel eyes (Remix),Bonjr • YUI,hazel eyes (Remix),
+Content-Based Filtering,dummy_user_13,4,text::saola odesza remix||beat connection odesza,0.13742393113925175,Saola (ODESZA Remix),"Beat Connection, ODESZA",Saola (ODESZA Remix),
+Content-Based Filtering,dummy_user_13,5,text::dokuzu steaka remix||nakiso,0.13632252683250437,DOKUZU - STEAKA Remix,Nakiso,DOKUZU (STEAKA Remix),
+Content-Based Filtering,dummy_user_13,6,text::fendi remix||hellfield niko pandetta macias crackhouse,0.13486073073800237,Fendi - Remix,"Hellfield, Niko Pandetta, Macias, CrackHouse",Fendi (Remix),
+Content-Based Filtering,dummy_user_13,7,text::best friend remix||deco 27,0.1343648088842947,モニタリング (Best Friend Remix),DECO*27,モニタリング (Best Friend Remix),
+Content-Based Filtering,dummy_user_13,8,text::delete bossfight remix||meganeko,0.13430683238955146,Delete - Bossfight Remix,meganeko,Delete - Bossfight Remix,
+Content-Based Filtering,dummy_user_13,9,text::alone 9o9 remix||marshmello,0.13406024763152416,Alone (9O9 Remix),Marshmello,,
+Content-Based Filtering,dummy_user_13,10,text::bonetrousle undertale remix||gamechops the living tombstone,0.13000244355401372,Bonetrousle (Undertale Remix),GameChops • The Living Tombstone,Bonetrousle (Undertale Remix),
+Content-Based Filtering,dummy_user_14,1,text::withered||grayera,0.3058224885869052,WITHERED,grayera,WITHERED,
+Content-Based Filtering,dummy_user_14,2,text::propellers||bones grayera,0.2775468897493849,Propellers,"BONES, grayera",WITHERED,
+Content-Based Filtering,dummy_user_14,3,text::nobodyhome||bones grayera,0.2775468897493849,NobodyHome,"BONES, grayera",WITHERED,
+Content-Based Filtering,dummy_user_14,4,text::perpetualmotion||bones grayera,0.2775468897493849,PerpetualMotion,"BONES, grayera",WITHERED,
+Content-Based Filtering,dummy_user_14,5,text::barrenschat||bones grayera,0.2775468897493849,BarrensChat,"BONES, grayera",WITHERED,
+Content-Based Filtering,dummy_user_14,6,text::cabininthewoods||bones grayera,0.2775468897493849,CabinInTheWoods,"BONES, grayera",WITHERED,
+Content-Based Filtering,dummy_user_14,7,text::the voice in my heart||evan call,0.20001126692510576,The Voice in My Heart,Evan Call,VIOLET EVERGARDEN: Automemories,
+Content-Based Filtering,dummy_user_14,8,text::theme of violet evergarden||evan call,0.196853726812,Theme of Violet Evergarden,Evan Call,VIOLET EVERGARDEN: Automemories,
+Content-Based Filtering,dummy_user_14,9,text::across the violet sky||evan call,0.1960350648179801,Across the Violet Sky,Evan Call,VIOLET EVERGARDEN: Automemories,
+Content-Based Filtering,dummy_user_14,10,text::what it means to love||evan call,0.18680131647636772,What It Means To Love,Evan Call,VIOLET EVERGARDEN: Automemories,
+Content-Based Filtering,dummy_user_15,1,text::end of the world||yoko shimomura,0.4944914338452447,End of the World,Yoko Shimomura,KINGDOM HEARTS -HD 1.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_15,2,mbid::4673c288-d037-4f65-805f-adfe24848b34,0.4924645450929539,A Fight to the Death,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),4673c288-d037-4f65-805f-adfe24848b34
+Content-Based Filtering,dummy_user_15,3,text::dance of the daring||yoko shimomura,0.48423244736926585,Dance of the Daring,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_15,4,text::blast off||yoko shimomura,0.4522315053547993,Blast Off!,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_15,5,text::sinister shadows||yoko shimomura,0.45166518264563704,Sinister Shadows,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_15,6,text::arabian daydream||yoko shimomura,0.44662539106854043,Arabian Daydream,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_15,7,text::a walk in andante||yoko shimomura,0.44519279080371105,A Walk in Andante,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_15,8,text::floating in bliss||yoko shimomura,0.4386477773214899,Floating in Bliss,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_15,9,text::final battle 4||nintendo,0.42906909842080293,Final Battle #4,Nintendo,The Legend of Zelda: Twilight Princess HD Original Soundtrack | ゼルダの伝説 トワイライトプリンセス HD オリジナルサウンドトラック,
+Content-Based Filtering,dummy_user_15,10,text::desire for all that is lost||yoko shimomura,0.4192617535308355,Desire for All That Is Lost,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_16,1,text::n guns||system of a down,0.6420358473667287,Nüguns,System of a Down,Steal This Album!,
+Content-Based Filtering,dummy_user_16,2,text::attack||system of a down,0.54227846066983,Attack,System of a Down,Hypnotize,
+Content-Based Filtering,dummy_user_16,3,text::question||system of a down,0.5392080686147104,Question!,System of a Down,Mezmerize,
+Content-Based Filtering,dummy_user_16,4,text::revenga||system of a down,0.5392080686147104,Revenga,System of a Down,Mezmerize,
+Content-Based Filtering,dummy_user_16,5,text::chic n stu||system of a down,0.5369529355163277,Chic 'N' Stu,System of a Down,Steal This Album!,
+Content-Based Filtering,dummy_user_16,6,text::radio video||system of a down,0.5305897024228452,Radio/Video,System of a Down,Mezmerize,
+Content-Based Filtering,dummy_user_16,7,text::a d d american dream denial||system of a down,0.5208271392668482,A.D.D. (American Dream Denial),System of a Down,Steal This Album!,
+Content-Based Filtering,dummy_user_16,8,text::lost in hollywood||system of a down,0.5144256296972171,Lost in Hollywood,System of a Down,Mezmerize,
+Content-Based Filtering,dummy_user_16,9,text::lonely day||system of a down,0.5007385503260525,Lonely Day,System of a Down,Hypnotize,
+Content-Based Filtering,dummy_user_16,10,text::kill rock n roll||system of a down,0.43572362816086685,Kill Rock 'n Roll,System of a Down,Hypnotize,
+Content-Based Filtering,dummy_user_17,1,text::dance of the daring||yoko shimomura,0.46191829124569905,Dance of the Daring,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_17,2,text::arabian dream||yoko shimomura,0.4371201623519733,Arabian Dream,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_17,3,mbid::34527457-c29f-42ca-a15a-b471902ca61f,0.4371201623519733,Arabian Dream,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),34527457-c29f-42ca-a15a-b471902ca61f
+Content-Based Filtering,dummy_user_17,4,text::lazy afternoons||yoko shimomura,0.4349353256312311,Lazy Afternoons,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_17,5,mbid::9edb2546-7e9a-458b-a02f-46ea43df3e37,0.431758413598773,Gearing Up,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),9edb2546-7e9a-458b-a02f-46ea43df3e37
+Content-Based Filtering,dummy_user_17,6,text::final battle 4||nintendo,0.4277191959708985,Final Battle #4,Nintendo,The Legend of Zelda: Twilight Princess HD Original Soundtrack | ゼルダの伝説 トワイライトプリンセス HD オリジナルサウンドトラック,
+Content-Based Filtering,dummy_user_17,7,text::blast off||yoko shimomura,0.4271132473487785,Blast Off!,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_17,8,text::sinister shadows||yoko shimomura,0.4262460024491583,Sinister Shadows,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_17,9,text::to our surprise||yoko shimomura,0.4236718366146683,To Our Surprise,Yoko Shimomura,KINGDOM HEARTS -HD 1.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_17,10,text::to the end of the abyss||va,0.41617091162689934,To the End of the Abyss,VA,Final Fantasy X Original Soundtrack,
+Content-Based Filtering,dummy_user_18,1,text::breathing the dark||immolation,0.361383525730363,Breathing the Dark,Immolation,Shadows in the Light,
+Content-Based Filtering,dummy_user_18,2,text::encapsulation||grind bot,0.3035934901894963,Encapsulation,GRIND.bot,object.Oriented,
+Content-Based Filtering,dummy_user_18,3,text::framework||grind bot,0.3035934901894963,Framework,GRIND.bot,object.Oriented,
+Content-Based Filtering,dummy_user_18,4,text::grindbot||grind bot,0.3035934901894963,Grindbot,GRIND.bot,object.Oriented,
+Content-Based Filtering,dummy_user_18,5,text::binary||grind bot,0.3035934901894963,Binary,GRIND.bot,object.Oriented,
+Content-Based Filtering,dummy_user_18,6,text::dawn of possession||immolation,0.2841667657875934,Dawn of Possession,Immolation,Dawn Of Possession,
+Content-Based Filtering,dummy_user_18,7,text::under the supreme||immolation,0.2724054975606336,Under The Supreme,Immolation,Here In After,
+Content-Based Filtering,dummy_user_18,8,text::biomech slave||grind bot,0.26919381163470274,Biomech.Slave,GRIND.bot,object.Oriented,
+Content-Based Filtering,dummy_user_18,9,text::neural network||grind bot,0.26717784402497896,Neural.Network,GRIND.bot,object.Oriented,
+Content-Based Filtering,dummy_user_18,10,text::away from god||immolation,0.26532602447369047,Away From God,Immolation,Here In After,
+Content-Based Filtering,dummy_user_19,1,text::i got a boy and his name is john||johnny cash with june carter cash,0.49458051350988397,I Got a Boy and His Name Is John,Johnny Cash with June Carter Cash,The Johnny Cash Children’s Album,
+Content-Based Filtering,dummy_user_19,2,text::solitary man||johnny cash,0.4722474377988402,Solitary Man,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_19,3,text::heart of gold||johnny cash,0.45495548000703356,Heart Of Gold,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_19,4,text::banks of the ohio||johnny cash,0.4543722445005421,Banks Of The Ohio,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_19,5,text::highway patrolman||johnny cash,0.43271719442739864,Highway Patrolman,Johnny Cash,Johnny 99,
+Content-Based Filtering,dummy_user_19,6,text::brand new dance||johnny cash,0.4316436800479785,Brand New Dance,Johnny Cash,Johnny 99,
+Content-Based Filtering,dummy_user_19,7,text::heavy metal don t mean rock roll to me||johnny cash,0.4154169327930836,Heavy Metal (Don’t Mean Rock & Roll to Me),Johnny Cash,Johnny Cash Is Coming to Town,
+Content-Based Filtering,dummy_user_19,8,text::understand your man||johnny cash,0.4121729808683751,Understand Your Man,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_19,9,text::ghost riders in the sky||johnny cash,0.39370366308090826,(Ghost) Riders in the Sky,Johnny Cash,The Great Lost Performance,
+Content-Based Filtering,dummy_user_19,10,text::christmas time s a comin||johnny cash with the cash family,0.3875018141571475,Christmas Time’s a Comin’,Johnny Cash with The Cash Family,The Classic Christmas Album,
+Content-Based Filtering,dummy_user_2,1,text::sometimes||kero kero bonito,0.5257779892419411,Sometimes,Kero Kero Bonito,Time 'n' Place,
+Content-Based Filtering,dummy_user_2,2,text::flyway||kero kero bonito,0.5175937269324905,Flyway,Kero Kero Bonito,Time 'n' Place,
+Content-Based Filtering,dummy_user_2,3,text::when the fires come||kero kero bonito,0.4789272523095229,When the Fires Come,Kero Kero Bonito,Civilisation,
+Content-Based Filtering,dummy_user_2,4,text::i d rather sleep||kero kero bonito,0.42027496394558206,I'd Rather Sleep,Kero Kero Bonito,Intro Bonito,
+Content-Based Filtering,dummy_user_2,5,text::empty||king gizzard the lizard wizard,0.3770862513908934,Empty,King Gizzard & The Lizard Wizard,I'm in Your Mind Fuzz,
+Content-Based Filtering,dummy_user_2,6,text::cellophane||king gizzard the lizard wizard,0.37469443963168725,Cellophane,King Gizzard & The Lizard Wizard,I'm in Your Mind Fuzz,
+Content-Based Filtering,dummy_user_2,7,text::am i in heaven||king gizzard the lizard wizard,0.3687591722346613,Am I in Heaven?,King Gizzard & The Lizard Wizard,I'm in Your Mind Fuzz,
+Content-Based Filtering,dummy_user_2,8,text::horology||king gizzard the lizard wizard,0.36342788870423476,Horology,King Gizzard & The Lizard Wizard,Polygondwanaland,
+Content-Based Filtering,dummy_user_2,9,text::trampoline||kero kero bonito,0.35345025389958573,Trampoline,Kero Kero Bonito,Trampoline,
+Content-Based Filtering,dummy_user_2,10,text::satan speeds up||king gizzard the lizard wizard,0.3487959919665178,Satan Speeds Up,King Gizzard & The Lizard Wizard,I'm in Your Mind Fuzz,
+Content-Based Filtering,dummy_user_20,1,mbid::277b0d5c-990c-4e6c-b37c-d9f354502095,0.6364009160400189,The Life of a Showgirl Intro,Taylor Swift,The Life of a Showgirl: Track by Track,277b0d5c-990c-4e6c-b37c-d9f354502095
+Content-Based Filtering,dummy_user_20,2,mbid::bcee9426-bd2e-4969-981a-9dc3bdf9b0fa,0.5956833315688678,Wood,Taylor Swift,The Life of a Showgirl: Track by Track,bcee9426-bd2e-4969-981a-9dc3bdf9b0fa
+Content-Based Filtering,dummy_user_20,3,mbid::bba87b11-c389-4129-a3c2-8689e26bda62,0.5680857971602072,Intro - Father Figure,Taylor Swift,The Life of a Showgirl: Track by Track,bba87b11-c389-4129-a3c2-8689e26bda62
+Content-Based Filtering,dummy_user_20,4,mbid::982a47e1-1b5b-4165-a208-2e7e809084be,0.5658140380177303,Intro - Eldest Daughter,Taylor Swift,The Life of a Showgirl: Track by Track,982a47e1-1b5b-4165-a208-2e7e809084be
+Content-Based Filtering,dummy_user_20,5,mbid::d8e378e4-4076-46eb-8013-bfdab0440c3f,0.32810120846985674,Be Someone,Benson Boone,Fireworks & Rollerblades,d8e378e4-4076-46eb-8013-bfdab0440c3f
+Content-Based Filtering,dummy_user_20,6,mbid::8bfb29b6-2b61-443d-a7b1-c3c69d19dca5,0.3222032898113654,Friend,Benson Boone,Fireworks & Rollerblades,8bfb29b6-2b61-443d-a7b1-c3c69d19dca5
+Content-Based Filtering,dummy_user_20,7,mbid::94460b0f-3895-405a-b0fb-b9a0dd90bc90,0.3082045748284111,What Do You Want,Benson Boone,Fireworks & Rollerblades,94460b0f-3895-405a-b0fb-b9a0dd90bc90
+Content-Based Filtering,dummy_user_20,8,mbid::6f5178dd-aca7-4409-af71-8f4e6eadaf0d,0.3034589195387767,Hey Stephen (Taylor’s version),Taylor Swift,Fearless (Taylor’s version),6f5178dd-aca7-4409-af71-8f4e6eadaf0d
+Content-Based Filtering,dummy_user_20,9,mbid::e6ea4d7d-4bda-41af-aa30-153ad8db270e,0.263590425593374,There She Goes,Benson Boone,Fireworks & Rollerblades,e6ea4d7d-4bda-41af-aa30-153ad8db270e
+Content-Based Filtering,dummy_user_20,10,mbid::cded34f6-25db-453c-88fd-688795dd7efc,0.229202347329293,cowboy like me,Taylor Swift,evermore,cded34f6-25db-453c-88fd-688795dd7efc
+Content-Based Filtering,dummy_user_21,1,text::algo de mi||pepe aguilar,0.560386746172933,Algo De Mi,Pepe Aguilar,Mi Historia: Con Mariachi,
+Content-Based Filtering,dummy_user_21,2,text::se mi aire||cristian castro,0.4484028453050503,Se Mi Aire,Cristian Castro,Lo Mejor De Mi,
+Content-Based Filtering,dummy_user_21,3,text::si t me amaras||cristian castro,0.429335106928746,Si Tú Me Amaras,Cristian Castro,Lo Mejor De Mi,
+Content-Based Filtering,dummy_user_21,4,text::nadie album version||cristian castro,0.4258710647997745,Nadie (Album Version),Cristian Castro,Lo mejor de mi,
+Content-Based Filtering,dummy_user_21,5,text::con tu amor||cristian castro,0.42316705464616056,Con Tu Amor,Cristian Castro,Mi Tributo a Juan Gabriel,
+Content-Based Filtering,dummy_user_21,6,text::llorare||cristian castro,0.4196918300083673,Llorare,Cristian Castro,Lo mejor de mi,
+Content-Based Filtering,dummy_user_21,7,text::ser para ti||cristian castro,0.41313847296458456,Seré Para Ti,Cristian Castro,Lo mejor de mi,
+Content-Based Filtering,dummy_user_21,8,text::por mujeres como t||pepe aguilar,0.40496458397720647,Por Mujeres Como Tú,Pepe Aguilar,Mi Historia: Con Mariachi,
+Content-Based Filtering,dummy_user_21,9,text::perd name||pepe aguilar,0.40079095777124013,Perdóname,Pepe Aguilar,Mi Historia: Con Mariachi,
+Content-Based Filtering,dummy_user_21,10,text::mi vida sin tu amor||cristian castro kike santander,0.39306250869969256,Mi Vida Sin Tu Amor,Cristian Castro • Kike Santander,Mi Vida Sin Tu Amor,
+Content-Based Filtering,dummy_user_22,1,mbid::f529a131-ac1d-48e7-9e9c-c85b52dd2152,0.35519622231657566,You Are Not Alone,Michael Jackson,Number Ones,f529a131-ac1d-48e7-9e9c-c85b52dd2152
+Content-Based Filtering,dummy_user_22,2,mbid::d4249a2f-467a-42c2-acb9-2ba911b12214,0.3499070929878013,Man in the Mirror,Michael Jackson,Number Ones,d4249a2f-467a-42c2-acb9-2ba911b12214
+Content-Based Filtering,dummy_user_22,3,mbid::b7053526-7b52-4b18-a7c5-085dcad03c78,0.2913739801084799,Queen of the Night (CJ Mackintosh mix),Whitney Houston,The Greatest Hits,b7053526-7b52-4b18-a7c5-085dcad03c78
+Content-Based Filtering,dummy_user_22,4,mbid::8bfb621c-6f06-44d3-b735-5cb06ff15c56,0.29092429658176,Black or White,Michael Jackson,Number Ones,8bfb621c-6f06-44d3-b735-5cb06ff15c56
+Content-Based Filtering,dummy_user_22,5,mbid::f8581c2b-61ac-465d-82ae-0fa2916a4799,0.2838955377297532,We Will Rock You,Queen,Greatest Hits,f8581c2b-61ac-465d-82ae-0fa2916a4799
+Content-Based Filtering,dummy_user_22,6,text::somebody to love||queen,0.28217051494674794,Somebody to Love,Queen,Greatest Hits,
+Content-Based Filtering,dummy_user_22,7,text::we will rock you||queen,0.2706645830556755,We Will Rock You,Queen,"Greatest Hits I, II & III: The Platinum Collection",
+Content-Based Filtering,dummy_user_22,8,text::you re my best friend||queen,0.2534710165566671,You’re My Best Friend,Queen,Greatest Hits,
+Content-Based Filtering,dummy_user_22,9,mbid::e492bc5b-469e-497b-903d-64a9713deee0,0.2519302242806958,Goodbye Yellow Brick Road,Elton John,Greatest Hits,e492bc5b-469e-497b-903d-64a9713deee0
+Content-Based Filtering,dummy_user_22,10,mbid::9cec664e-bfad-49b6-9945-2a9e6ccb51c0,0.25182731296245253,The Way You Make Me Feel,Michael Jackson,Bad,9cec664e-bfad-49b6-9945-2a9e6ccb51c0
+Content-Based Filtering,dummy_user_23,1,text::immolation||immolation,0.42718271565913246,Immolation,Immolation,Dawn Of Possession,
+Content-Based Filtering,dummy_user_23,2,text::dawn of possession||immolation,0.3374451006675316,Dawn of Possession,Immolation,Dawn Of Possession,
+Content-Based Filtering,dummy_user_23,3,text::breathing the dark||immolation,0.31196718921574845,Breathing the Dark,Immolation,Shadows in the Light,
+Content-Based Filtering,dummy_user_23,4,text::after my prayers||immolation,0.30392344749461475,After My Prayers,Immolation,Dawn Of Possession,
+Content-Based Filtering,dummy_user_23,5,text::passion kill||immolation,0.28634134324853805,Passion Kill,Immolation,Shadows in the Light,
+Content-Based Filtering,dummy_user_23,6,text::shadows of the ancient empire||incantation,0.2710141102112034,Shadows of the Ancient Empire,Incantation,Diabolical Conquest,
+Content-Based Filtering,dummy_user_23,7,text::away from god||immolation,0.26235845457852547,Away From God,Immolation,Here In After,
+Content-Based Filtering,dummy_user_23,8,text::ai||grind bot,0.261916983607031,ai,GRIND.bot,object.Oriented,
+Content-Based Filtering,dummy_user_23,9,text::lying with demons||immolation,0.26060321127101577,Lying With Demons,Immolation,Shadows in the Light,
+Content-Based Filtering,dummy_user_23,10,text::under the supreme||immolation,0.25792981528897674,Under The Supreme,Immolation,Here In After,
+Content-Based Filtering,dummy_user_24,1,mbid::cab40a92-b601-4a8c-9578-26c70073248e,0.4337746237323412,Sweet Hallelujah,Tom Grennan,Lighting Matches,cab40a92-b601-4a8c-9578-26c70073248e
+Content-Based Filtering,dummy_user_24,2,mbid::c32426bf-570f-431a-aa78-ac6405a1f0d1,0.4120971080448018,Barbed Wire,Tom Grennan,Lighting Matches,c32426bf-570f-431a-aa78-ac6405a1f0d1
+Content-Based Filtering,dummy_user_24,3,mbid::9037fd5b-e74f-49c9-90aa-9c8d08ee160a,0.2714633693961847,Don’t,Ed Sheeran,+-=÷× (TOUR COLLECTION),9037fd5b-e74f-49c9-90aa-9c8d08ee160a
+Content-Based Filtering,dummy_user_24,4,mbid::99b2141c-179b-4557-9ee3-68588cb458c2,0.24976618114715338,Love Me,Katy Perry,PRISM,99b2141c-179b-4557-9ee3-68588cb458c2
+Content-Based Filtering,dummy_user_24,5,mbid::b84dd2d1-2bf1-4fcc-aadc-6cc39c36ba35,0.23819848698774507,Perfect,Ed Sheeran,+-=÷× (TOUR COLLECTION),b84dd2d1-2bf1-4fcc-aadc-6cc39c36ba35
+Content-Based Filtering,dummy_user_24,6,mbid::bfa6e513-cc7e-40d6-ad9a-042f3484117c,0.223563159507477,Blue,Madison Beer,Life Support,bfa6e513-cc7e-40d6-ad9a-042f3484117c
+Content-Based Filtering,dummy_user_24,7,mbid::611ffa00-29c1-46bc-843e-2f2168101ec8,0.21937912672289053,Beautiful People feat. Khalid,Ed Sheeran,+-=÷× (TOUR COLLECTION),611ffa00-29c1-46bc-843e-2f2168101ec8
+Content-Based Filtering,dummy_user_24,8,mbid::7f76b5ed-232f-4f30-b0c3-2f33112e206c,0.21244854760445772,Praying,Kesha,Rainbow,7f76b5ed-232f-4f30-b0c3-2f33112e206c
+Content-Based Filtering,dummy_user_24,9,mbid::8a8123a3-983a-4ea0-a3de-3582193934e8,0.20694850862745667,Interlude,Madison Beer,Life Support,8a8123a3-983a-4ea0-a3de-3582193934e8
+Content-Based Filtering,dummy_user_24,10,mbid::7c8b64ce-eb50-4c56-b2ca-4db21f7e18f6,0.20080571719661108,Drop Me In The Middle,Natasha Bedingfield,Unwritten,7c8b64ce-eb50-4c56-b2ca-4db21f7e18f6
+Content-Based Filtering,dummy_user_25,1,text::boy||odesza,0.2347198442557119,Boy,ODESZA,A Moment Apart,
+Content-Based Filtering,dummy_user_25,2,text::all my life||odesza,0.21870615242108243,All My Life,ODESZA,The Last Goodbye,
+Content-Based Filtering,dummy_user_25,3,text::team||lorde,0.21854241563583873,Team,Lorde,Pure Heroine,
+Content-Based Filtering,dummy_user_25,4,text::you get me so high||the neighbourhood,0.2180466484825682,You Get Me So High,The Neighbourhood,Hard To Imagine The Neighbourhood Ever Changing,
+Content-Based Filtering,dummy_user_25,5,text::late night||odesza,0.21292464686660623,Late Night,ODESZA,A Moment Apart,
+Content-Based Filtering,dummy_user_25,6,text::ghost||halsey,0.1884823637562821,Ghost,Halsey,BADLANDS (Deluxe),
+Content-Based Filtering,dummy_user_25,7,text::sweater weather||the neighbourhood,0.18560361964268923,Sweater Weather,The Neighbourhood,I Love You.,
+Content-Based Filtering,dummy_user_25,8,text::hold me down||halsey,0.18290250477651404,Hold Me Down,Halsey,BADLANDS (Deluxe),
+Content-Based Filtering,dummy_user_25,9,text::the scar||at the gates,0.1828730836421854,The Scar,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,dummy_user_25,10,text::pressure feat tove lo||martin garrix tove lo,0.18139555526416637,Pressure (feat. Tove Lo),"Martin Garrix, Tove Lo",Pressure (feat. Tove Lo),
+Content-Based Filtering,dummy_user_26,1,text::perfect disguise||modest mouse,0.4748374819055592,Perfect Disguise,Modest Mouse,The Moon & Antarctica,
+Content-Based Filtering,dummy_user_26,2,text::custom concern||modest mouse,0.4243893425469235,Custom Concern,Modest Mouse,This Is a Long Drive for Someone with Nothing to Think About,
+Content-Based Filtering,dummy_user_26,3,text::float on||modest mouse,0.42377084715716606,Float On,Modest Mouse,Good News For People Who Love Bad News,
+Content-Based Filtering,dummy_user_26,4,text::sleep walkin||modest mouse,0.4062493155992025,Sleep Walkin',Modest Mouse,Building Nothing Out of Something,
+Content-Based Filtering,dummy_user_26,5,text::convenient parking||modest mouse,0.3752909091981329,Convenient Parking,Modest Mouse,The Lonesome Crowded West,
+Content-Based Filtering,dummy_user_26,6,text::japanese trees||modest mouse,0.3657948227263883,Japanese Trees,Modest Mouse,The Golden Casket,
+Content-Based Filtering,dummy_user_26,7,text::to the moon||meghan trainor,0.19730588679796693,To The Moon,Meghan Trainor,To The Moon,
+Content-Based Filtering,dummy_user_26,8,text::the red in the sky is ours the season to come||at the gates,0.16699192461936455,The Red in the Sky Is Ours / The Season to Come,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,dummy_user_26,9,text::by the light of the moon||seven lions kerli,0.16553158331331783,By the Light of the Moon,"Seven Lions, Kerli",By the Light of the Moon,
+Content-Based Filtering,dummy_user_26,10,text::mouse policy||cloud nothings,0.16144958354744798,Mouse Policy,Cloud Nothings,Final Summer,
+Content-Based Filtering,dummy_user_27,1,text::the demon of unreality limping like a dog||the callous daoboys,0.2877529320195969,The Demon of Unreality Limping Like a Dog,The Callous Daoboys,I Don’t Want to See You in Heaven,
+Content-Based Filtering,dummy_user_27,2,text::the horror||the sound of animals fighting,0.28556373279559605,The Horror,The Sound Of Animals Fighting,The Maiden,
+Content-Based Filtering,dummy_user_27,3,text::lady of the cosmos||the sound of animals fighting,0.2735367760740434,Lady Of The Cosmos,The Sound Of Animals Fighting,The Maiden,
+Content-Based Filtering,dummy_user_27,4,text::distracted by the mona lisa||the callous daoboys,0.27308172126880037,Distracted by The Mona Lisa,The Callous Daoboys,I Don’t Want to See You in Heaven,
+Content-Based Filtering,dummy_user_27,5,text::douchebag safari||the callous daoboys,0.2708018633414169,Douchebag Safari,The Callous Daoboys,I Don’t Want to See You in Heaven,
+Content-Based Filtering,dummy_user_27,6,text::hover||fievel is glauque,0.270421872449806,Hover,Fievel Is Glauque,Rong Weicknes,
+Content-Based Filtering,dummy_user_27,7,text::would you rather||fievel is glauque,0.26019680931614086,Would You Rather?,Fievel Is Glauque,Rong Weicknes,
+Content-Based Filtering,dummy_user_27,8,text::it s so easy||fievel is glauque,0.2558749854641258,It's So Easy,Fievel Is Glauque,Rong Weicknes,
+Content-Based Filtering,dummy_user_27,9,text::toute suite||fievel is glauque,0.24895793104664776,Toute Suite,Fievel Is Glauque,Rong Weicknes,
+Content-Based Filtering,dummy_user_27,10,text::giving up the ghost||moron police,0.24820489547289587,Giving Up the Ghost,Moron Police,Pachinko,
+Content-Based Filtering,dummy_user_28,1,text::by the river||aesop rock,0.38517740589565236,By The River,Aesop Rock,Integrated Tech Solutions,
+Content-Based Filtering,dummy_user_28,2,text::on failure||aesop rock,0.37247201894880744,On Failure,Aesop Rock,Integrated Tech Solutions,
+Content-Based Filtering,dummy_user_28,3,text::the its way||aesop rock,0.37065841158376167,The ITS Way,Aesop Rock,Integrated Tech Solutions,
+Content-Based Filtering,dummy_user_28,4,text::solid gold||aesop rock,0.3504760901125491,Solid Gold,Aesop Rock,Integrated Tech Solutions,
+Content-Based Filtering,dummy_user_28,5,text::black snow||aesop rock nikki jean,0.3079531446722087,Black Snow,"Aesop Rock, Nikki Jean",Integrated Tech Solutions,
+Content-Based Filtering,dummy_user_28,6,text::violence||yung lean,0.27930809816014135,Violence,Yung Lean,Starz,
+Content-Based Filtering,dummy_user_28,7,text::kyanite toothpick||aesop rock hanni el khatib,0.26859911568565437,Kyanite Toothpick,"Aesop Rock, Hanni El Khatib",Integrated Tech Solutions,
+Content-Based Filtering,dummy_user_28,8,text::flatbed freestyle||playboi carti,0.26824456601109053,FlatBed Freestyle,Playboi Carti,Die Lit,
+Content-Based Filtering,dummy_user_28,9,text::hellraiser||yung lean,0.26384254647583794,Hellraiser,Yung Lean,Starz,
+Content-Based Filtering,dummy_user_28,10,text::dogboy||yung lean,0.26384254647583794,Dogboy,Yung Lean,Starz,
+Content-Based Filtering,dummy_user_29,1,mbid::687971bf-d15c-4e63-8067-e9518fbe21bc,0.4724167360628239,Rock With You,Michael Jackson,Number Ones,687971bf-d15c-4e63-8067-e9518fbe21bc
+Content-Based Filtering,dummy_user_29,2,mbid::f529a131-ac1d-48e7-9e9c-c85b52dd2152,0.4171734465344234,You Are Not Alone,Michael Jackson,Number Ones,f529a131-ac1d-48e7-9e9c-c85b52dd2152
+Content-Based Filtering,dummy_user_29,3,mbid::a52309e7-7471-43d7-876e-b198fa6c3a20,0.3118341303793532,Man in the Mirror,Michael Jackson,Bad,a52309e7-7471-43d7-876e-b198fa6c3a20
+Content-Based Filtering,dummy_user_29,4,mbid::778e7766-3e46-4b4a-9313-00e260e76c3e,0.2731380051921537,Another Part of Me,Michael Jackson,Bad,778e7766-3e46-4b4a-9313-00e260e76c3e
+Content-Based Filtering,dummy_user_29,5,mbid::b7053526-7b52-4b18-a7c5-085dcad03c78,0.26271102881032626,Queen of the Night (CJ Mackintosh mix),Whitney Houston,The Greatest Hits,b7053526-7b52-4b18-a7c5-085dcad03c78
+Content-Based Filtering,dummy_user_29,6,mbid::f8581c2b-61ac-465d-82ae-0fa2916a4799,0.2512528257682628,We Will Rock You,Queen,Greatest Hits,f8581c2b-61ac-465d-82ae-0fa2916a4799
+Content-Based Filtering,dummy_user_29,7,text::i want you back||the jackson 5,0.24994529107493804,I Want You Back,The Jackson 5,Diana Ross Presents The Jackson 5,
+Content-Based Filtering,dummy_user_29,8,mbid::9c6551a7-de65-46f3-b433-30c80286ad27,0.24864940537672098,Leave Me Alone,Michael Jackson,Bad,9c6551a7-de65-46f3-b433-30c80286ad27
+Content-Based Filtering,dummy_user_29,9,text::somebody to love||queen,0.24536520971790424,Somebody to Love,Queen,Greatest Hits,
+Content-Based Filtering,dummy_user_29,10,text::rock with you single version||michael jackson,0.24371977821508364,Rock with You - Single Version,Michael Jackson,Off the Wall,
+Content-Based Filtering,dummy_user_3,1,text::l d s||vald,0.4675879935969582,L.D.S,Vald,Vald - Agartha - Screwed and Chopped,
+Content-Based Filtering,dummy_user_3,2,text::petite chatte||vald,0.43694383898809663,Petite chatte,Vald,Vald - Agartha - Screwed and Chopped,
+Content-Based Filtering,dummy_user_3,3,text::neo||vald,0.43249634080479854,Neo,Vald,Vald - Agartha - Screwed and Chopped,
+Content-Based Filtering,dummy_user_3,4,text::blanc||vald,0.4288955637233955,Blanc,Vald,Vald - Agartha - Screwed and Chopped,
+Content-Based Filtering,dummy_user_3,5,text::vitrine||vald,0.4288955637233955,Vitrine,Vald,Vald - Agartha - Screwed and Chopped,
+Content-Based Filtering,dummy_user_3,6,text::sade||a13,0.33388145105555966,Sade,A13,H JeuneCrack - 1er Mouvement - Chopped & Screwed,
+Content-Based Filtering,dummy_user_3,7,text::le beau geste||a13,0.326363490030313,Le Beau Geste,A13,H JeuneCrack - 1er Mouvement - Chopped & Screwed,
+Content-Based Filtering,dummy_user_3,8,text::l amour est mort||a13,0.23683320140497105,L'Amour Est Mort,A13,Butter Bullets - Sans Titre - Chopped And Screwed,
+Content-Based Filtering,dummy_user_3,9,text::m me issue||damso,0.2300307182872215,Même issue,Damso,Lithopédion,
+Content-Based Filtering,dummy_user_3,10,text::hymne||la chatte,0.19867077882631295,Hymne,La Chatte,Amour futur,
+Content-Based Filtering,dummy_user_30,1,text::the maiden||the sound of animals fighting,0.32055448871685105,The Maiden,The Sound Of Animals Fighting,The Maiden,
+Content-Based Filtering,dummy_user_30,2,text::lady of the cosmos||the sound of animals fighting,0.3128334949193894,Lady Of The Cosmos,The Sound Of Animals Fighting,The Maiden,
+Content-Based Filtering,dummy_user_30,3,text::take me to the city||moron police,0.29277990005822063,Take Me to the City,Moron Police,Pachinko,
+Content-Based Filtering,dummy_user_30,4,text::kaleidoscope||the sound of animals fighting,0.286791089937183,Kaleidoscope,The Sound Of Animals Fighting,The Maiden,
+Content-Based Filtering,dummy_user_30,5,text::chrysanthemum||the sound of animals fighting,0.286791089937183,Chrysanthemum,The Sound Of Animals Fighting,The Maiden,
+Content-Based Filtering,dummy_user_30,6,mbid::3fa7dbf3-1bab-4eff-9076-3f796e1e2164,0.2757951088534982,Serenity,Agriculture,The Spiritual Sound,3fa7dbf3-1bab-4eff-9076-3f796e1e2164
+Content-Based Filtering,dummy_user_30,7,mbid::5ae1e591-e4e4-4e6f-8a68-2bc67df10ee0,0.27130740698139166,Flea,Agriculture,The Spiritual Sound,5ae1e591-e4e4-4e6f-8a68-2bc67df10ee0
+Content-Based Filtering,dummy_user_30,8,mbid::b9d87656-2827-47ce-9962-2c0b2edc25df,0.2580585535484657,The Same Without,Lost Crowns,The Heart Is In the Body,b9d87656-2827-47ce-9962-2c0b2edc25df
+Content-Based Filtering,dummy_user_30,9,text::kayfabe||fievel is glauque,0.2423915717011645,Kayfabe,Fievel Is Glauque,Rong Weicknes,
+Content-Based Filtering,dummy_user_30,10,text::transparent||fievel is glauque,0.2423915717011645,Transparent,Fievel Is Glauque,Rong Weicknes,
+Content-Based Filtering,dummy_user_31,1,text::algo de mi||pepe aguilar,0.5320133452856499,Algo De Mi,Pepe Aguilar,Mi Historia: Con Mariachi,
+Content-Based Filtering,dummy_user_31,2,text::lo mejor de mi||cristian castro,0.4915839322715732,Lo Mejor De Mi,Cristian Castro,Lo mejor de mi,
+Content-Based Filtering,dummy_user_31,3,text::si t me amaras||cristian castro,0.43229277351532247,Si Tú Me Amaras,Cristian Castro,Lo Mejor De Mi,
+Content-Based Filtering,dummy_user_31,4,text::necesitas amor||cristian castro,0.4311761947570393,Necesitas amor,Cristian Castro,Lo mejor de mi,
+Content-Based Filtering,dummy_user_31,5,text::nadie album version||cristian castro,0.4237374397957185,Nadie (Album Version),Cristian Castro,Lo mejor de mi,
+Content-Based Filtering,dummy_user_31,6,text::si acaba bien||cristian castro,0.39618702642911896,Si Acaba Bien,Cristian Castro,Lo Mejor De Mi,
+Content-Based Filtering,dummy_user_31,7,text::en donde est s t||cristian castro,0.38758826016496517,En Donde Estás Tú,Cristian Castro,Lo Mejor De Mi,
+Content-Based Filtering,dummy_user_31,8,text::perd name||pepe aguilar,0.3592086413453367,Perdóname,Pepe Aguilar,Mi Historia: Con Mariachi,
+Content-Based Filtering,dummy_user_31,9,text::almohada||pepe aguilar,0.3592086413453367,Almohada,Pepe Aguilar,Mi Historia: Con Mariachi,
+Content-Based Filtering,dummy_user_31,10,text::mi vida sin tu amor||cristian castro kike santander,0.35784411778451797,Mi Vida Sin Tu Amor,Cristian Castro • Kike Santander,Mi Vida Sin Tu Amor,
+Content-Based Filtering,dummy_user_32,1,mbid::277b0d5c-990c-4e6c-b37c-d9f354502095,0.5887190687350393,The Life of a Showgirl Intro,Taylor Swift,The Life of a Showgirl: Track by Track,277b0d5c-990c-4e6c-b37c-d9f354502095
+Content-Based Filtering,dummy_user_32,2,mbid::bcee9426-bd2e-4969-981a-9dc3bdf9b0fa,0.5522361974376141,Wood,Taylor Swift,The Life of a Showgirl: Track by Track,bcee9426-bd2e-4969-981a-9dc3bdf9b0fa
+Content-Based Filtering,dummy_user_32,3,mbid::74c92180-3008-4494-a8dc-795c888c31f3,0.5224138693614269,Eldest Daughter,Taylor Swift,The Life of a Showgirl: Track by Track,74c92180-3008-4494-a8dc-795c888c31f3
+Content-Based Filtering,dummy_user_32,4,mbid::8bfb29b6-2b61-443d-a7b1-c3c69d19dca5,0.3968785908091785,Friend,Benson Boone,Fireworks & Rollerblades,8bfb29b6-2b61-443d-a7b1-c3c69d19dca5
+Content-Based Filtering,dummy_user_32,5,mbid::d8e378e4-4076-46eb-8013-bfdab0440c3f,0.3968583738676679,Be Someone,Benson Boone,Fireworks & Rollerblades,d8e378e4-4076-46eb-8013-bfdab0440c3f
+Content-Based Filtering,dummy_user_32,6,mbid::fa90c52e-7f27-4154-a98f-810952de9239,0.3918059481248296,Hello Love,Benson Boone,Fireworks & Rollerblades,fa90c52e-7f27-4154-a98f-810952de9239
+Content-Based Filtering,dummy_user_32,7,mbid::94460b0f-3895-405a-b0fb-b9a0dd90bc90,0.3679545911119134,What Do You Want,Benson Boone,Fireworks & Rollerblades,94460b0f-3895-405a-b0fb-b9a0dd90bc90
+Content-Based Filtering,dummy_user_32,8,mbid::614ca6bf-d21d-4667-a79d-bbcc064f66c2,0.36079837761470845,Ghost Town,Benson Boone,Fireworks & Rollerblades,614ca6bf-d21d-4667-a79d-bbcc064f66c2
+Content-Based Filtering,dummy_user_32,9,mbid::e248a05c-6511-424b-a5ee-c16f5b0248e2,0.30054414800045137,Forever Winter (Taylor’s version) (from The Vault),Taylor Swift,Red (Taylor’s version),e248a05c-6511-424b-a5ee-c16f5b0248e2
+Content-Based Filtering,dummy_user_32,10,mbid::5a3e5acf-1af0-41e2-b44e-c8c7fb54941f,0.265713485049548,We Are Never Ever Getting Back Together (Taylor’s version),Taylor Swift,Red (Taylor’s version),5a3e5acf-1af0-41e2-b44e-c8c7fb54941f
+Content-Based Filtering,dummy_user_33,1,mbid::e1d8ac17-955d-4d4f-88a7-d2cc34b9425c,0.8272895447415124,Blood Island,Michael Land,The Curse of Monkey Island,e1d8ac17-955d-4d4f-88a7-d2cc34b9425c
+Content-Based Filtering,dummy_user_33,2,mbid::58da15c4-7a4c-4459-8995-69b8ed4f3c3b,0.8250854176294002,...And Again!,Michael Land,The Curse of Monkey Island,58da15c4-7a4c-4459-8995-69b8ed4f3c3b
+Content-Based Filtering,dummy_user_33,3,mbid::eae68a01-b6e3-45b9-a255-d0523b311bd7,0.7773436745918836,Lighthouse,Michael Land,The Curse of Monkey Island,eae68a01-b6e3-45b9-a255-d0523b311bd7
+Content-Based Filtering,dummy_user_33,4,mbid::1335d366-d030-4fe9-b819-592db3e32594,0.774312823640148,Swordfight,Michael Land,The Curse of Monkey Island,1335d366-d030-4fe9-b819-592db3e32594
+Content-Based Filtering,dummy_user_33,5,mbid::f2a28db1-7c07-4d05-9dce-02666590afc1,0.7735959756117565,Deck,Michael Land,The Curse of Monkey Island,f2a28db1-7c07-4d05-9dce-02666590afc1
+Content-Based Filtering,dummy_user_33,6,mbid::c79b9cae-07b1-42c1-9116-4711a8b12c3c,0.747586204838057,Juggling,Michael Land,The Curse of Monkey Island,c79b9cae-07b1-42c1-9116-4711a8b12c3c
+Content-Based Filtering,dummy_user_33,7,mbid::04c8d381-f802-4bf8-aa6d-2df92b42c327,0.747586204838057,Murray,Michael Land,The Curse of Monkey Island,04c8d381-f802-4bf8-aa6d-2df92b42c327
+Content-Based Filtering,dummy_user_33,8,mbid::8bb02fde-3dc8-41f5-b284-fa395bde06a9,0.747586204838057,Windmill,Michael Land,The Curse of Monkey Island,8bb02fde-3dc8-41f5-b284-fa395bde06a9
+Content-Based Filtering,dummy_user_33,9,mbid::7793f74d-fd09-4510-8bd2-c705e30b4590,0.747586204838057,Meadow,Michael Land,The Curse of Monkey Island,7793f74d-fd09-4510-8bd2-c705e30b4590
+Content-Based Filtering,dummy_user_33,10,mbid::5ac83b2f-3aa2-4032-ba8e-70e7df3fc9f6,0.710740506642517,The Lost Welshman,Michael Land,The Curse of Monkey Island,5ac83b2f-3aa2-4032-ba8e-70e7df3fc9f6
+Content-Based Filtering,dummy_user_34,1,text::loyalty||king gizzard the lizard wizard,0.4351873547375522,Loyalty,King Gizzard & The Lizard Wizard,Polygondwanaland,
+Content-Based Filtering,dummy_user_34,2,text::the princess and the clock||kero kero bonito,0.4346430916955986,The Princess and the Clock,Kero Kero Bonito,Civilisation,
+Content-Based Filtering,dummy_user_34,3,text::the river||kero kero bonito,0.43276376785173803,The River,Kero Kero Bonito,Civilisation,
+Content-Based Filtering,dummy_user_34,4,text::cellophane||king gizzard the lizard wizard,0.42178941168952405,Cellophane,King Gizzard & The Lizard Wizard,I'm in Your Mind Fuzz,
+Content-Based Filtering,dummy_user_34,5,text::sometimes||kero kero bonito,0.4183670126381888,Sometimes,Kero Kero Bonito,Time 'n' Place,
+Content-Based Filtering,dummy_user_34,6,text::her and i slow jam 2||king gizzard the lizard wizard,0.41660974808731377,Her and I (Slow Jam 2),King Gizzard & The Lizard Wizard,I'm in Your Mind Fuzz,
+Content-Based Filtering,dummy_user_34,7,text::flyway||kero kero bonito,0.4118547100254666,Flyway,Kero Kero Bonito,Time 'n' Place,
+Content-Based Filtering,dummy_user_34,8,text::dump||kero kero bonito,0.4118547100254666,Dump,Kero Kero Bonito,Time 'n' Place,
+Content-Based Filtering,dummy_user_34,9,text::hot water||king gizzard the lizard wizard,0.4116623772951164,Hot Water,King Gizzard & The Lizard Wizard,I'm in Your Mind Fuzz,
+Content-Based Filtering,dummy_user_34,10,text::am i in heaven||king gizzard the lizard wizard,0.40696495541036437,Am I in Heaven?,King Gizzard & The Lizard Wizard,I'm in Your Mind Fuzz,
+Content-Based Filtering,dummy_user_35,1,text::netblocc||ytcracker yung innanet,0.45633603538685225,Netblocc,ytcracker • Yung Innanet,A Side Quest for Fractional Cents,
+Content-Based Filtering,dummy_user_35,2,text::fight||yuki kajiura,0.3618297430269148,Fight!,Yuki Kajiura,Sword Art Online - Original Soundtrack Volume 1,
+Content-Based Filtering,dummy_user_35,3,text::no way||yuki kajiura,0.36067665612602456,No Way,Yuki Kajiura,Sword Art Online - Original Soundtrack Volume 1,
+Content-Based Filtering,dummy_user_35,4,text::a squabble||yuki kajiura,0.3597919333348637,A Squabble,Yuki Kajiura,Sword Art Online - Original Soundtrack Volume 1,
+Content-Based Filtering,dummy_user_35,5,text::swordland||yuki kajiura,0.35821915741212923,Swordland,Yuki Kajiura,Sword Art Online - Original Soundtrack Volume 1,
+Content-Based Filtering,dummy_user_35,6,text::a close battle||yuki kajiura,0.35621792631313404,A Close Battle,Yuki Kajiura,Sword Art Online - Original Soundtrack Volume 1,
+Content-Based Filtering,dummy_user_35,7,text::in your past||yuki kajiura,0.35533478632064425,In Your Past,Yuki Kajiura,Sword Art Online - Original Soundtrack Volume 1,
+Content-Based Filtering,dummy_user_35,8,text::march down||yuki kajiura,0.3516431760245965,March Down,Yuki Kajiura,Sword Art Online - Original Soundtrack Volume 1,
+Content-Based Filtering,dummy_user_35,9,text::despaired||yuki kajiura,0.34848023445481,Despaired,Yuki Kajiura,Sword Art Online - Original Soundtrack Volume 1,
+Content-Based Filtering,dummy_user_35,10,text::a narrow escape||yuki kajiura,0.34833270347204726,A Narrow Escape,Yuki Kajiura,Sword Art Online - Original Soundtrack Volume 1,
+Content-Based Filtering,dummy_user_36,1,text::her and i slow jam 2||king gizzard the lizard wizard,0.47403721174741487,Her and I (Slow Jam 2),King Gizzard & The Lizard Wizard,I'm in Your Mind Fuzz,
+Content-Based Filtering,dummy_user_36,2,text::the castle in the air||king gizzard and the lizard wizard,0.4324436209923333,The Castle In The Air,King Gizzard And The Lizard Wizard,Polygondwanaland,
+Content-Based Filtering,dummy_user_36,3,text::gateway||kero kero bonito,0.42677639830034614,Gateway,Kero Kero Bonito,Civilisation,
+Content-Based Filtering,dummy_user_36,4,text::outside||kero kero bonito,0.425535503976423,Outside,Kero Kero Bonito,Time 'n' Place,
+Content-Based Filtering,dummy_user_36,5,text::satan speeds up||king gizzard the lizard wizard,0.4237284988480138,Satan Speeds Up,King Gizzard & The Lizard Wizard,I'm in Your Mind Fuzz,
+Content-Based Filtering,dummy_user_36,6,text::make believe||kero kero bonito,0.41335259974537086,Make Believe,Kero Kero Bonito,Time 'n' Place,
+Content-Based Filtering,dummy_user_36,7,text::rest stop||kero kero bonito,0.409609472165675,Rest Stop,Kero Kero Bonito,Time 'n' Place,
+Content-Based Filtering,dummy_user_36,8,text::time today||kero kero bonito,0.40154153950909527,Time Today,Kero Kero Bonito,Time 'n' Place,
+Content-Based Filtering,dummy_user_36,9,text::if i d known||kero kero bonito,0.39455937375808964,If I'd Known,Kero Kero Bonito,Time 'n' Place,
+Content-Based Filtering,dummy_user_36,10,text::visiting hours||kero kero bonito,0.389027918269946,Visiting Hours,Kero Kero Bonito,Time 'n' Place,
+Content-Based Filtering,dummy_user_37,1,text::36||system of a down,0.6248913825696237,36,System of a Down,Steal This Album!,
+Content-Based Filtering,dummy_user_37,2,text::roulette||system of a down,0.6248913825696237,Roulette,System of a Down,Steal This Album!,
+Content-Based Filtering,dummy_user_37,3,text::b y o b||system of a down,0.4253708399836259,B.Y.O.B.,System of a Down,Mezmerize,
+Content-Based Filtering,dummy_user_37,4,text::this cocaine makes me feel like i m on this song||system of a down,0.39859467920427927,This Cocaine Makes Me Feel Like I'm On This Song,System of a Down,Mezmerize,
+Content-Based Filtering,dummy_user_37,5,mbid::4380d82c-ac54-41d9-b75a-096c59615438,0.28912490597519075,Onwards System,Cell,Onwards System,4380d82c-ac54-41d9-b75a-096c59615438
+Content-Based Filtering,dummy_user_37,6,mbid::05ae7476-fbfd-4d3e-8200-acdfd1f092ba,0.2635691997486621,Lysergik Funeral Procession,Down,Down II: A Bustle in Your Hedgerow…,05ae7476-fbfd-4d3e-8200-acdfd1f092ba
+Content-Based Filtering,dummy_user_37,7,mbid::486d12ad-553b-4e8b-bc5b-7447e63a1bbc,0.22146680747652878,Adventure of a Lifetime,Coldplay,A Head Full of Dreams,486d12ad-553b-4e8b-bc5b-7447e63a1bbc
+Content-Based Filtering,dummy_user_37,8,text::s06 system||the thumpmonks,0.21246642368536262,S06 System,The ThumpMonks,Submachine Complete,
+Content-Based Filtering,dummy_user_37,9,text::slow it down||amy macdonald,0.19471948028622083,Slow It Down,Amy Macdonald,Life In A Beautiful Light,
+Content-Based Filtering,dummy_user_37,10,mbid::d6684c4a-7dd5-48d7-ba42-e6d4fccdcdab,0.19337280784730915,Geiger,Cell,Onwards System,d6684c4a-7dd5-48d7-ba42-e6d4fccdcdab
+Content-Based Filtering,dummy_user_38,1,mbid::58da15c4-7a4c-4459-8995-69b8ed4f3c3b,0.827633751077275,...And Again!,Michael Land,The Curse of Monkey Island,58da15c4-7a4c-4459-8995-69b8ed4f3c3b
+Content-Based Filtering,dummy_user_38,2,mbid::e1d8ac17-955d-4d4f-88a7-d2cc34b9425c,0.8251084964837334,Blood Island,Michael Land,The Curse of Monkey Island,e1d8ac17-955d-4d4f-88a7-d2cc34b9425c
+Content-Based Filtering,dummy_user_38,3,mbid::eae68a01-b6e3-45b9-a255-d0523b311bd7,0.7800081622992613,Lighthouse,Michael Land,The Curse of Monkey Island,eae68a01-b6e3-45b9-a255-d0523b311bd7
+Content-Based Filtering,dummy_user_38,4,mbid::1335d366-d030-4fe9-b819-592db3e32594,0.7727147258949739,Swordfight,Michael Land,The Curse of Monkey Island,1335d366-d030-4fe9-b819-592db3e32594
+Content-Based Filtering,dummy_user_38,5,mbid::708932af-a699-4aba-9556-6ed1c24ceb96,0.7665416312735259,Volcano,Michael Land,The Curse of Monkey Island,708932af-a699-4aba-9556-6ed1c24ceb96
+Content-Based Filtering,dummy_user_38,6,mbid::28398f8b-b36e-4c3a-a7cd-bad857595b1a,0.7659091866400637,The Fort,Michael Land,The Curse of Monkey Island,28398f8b-b36e-4c3a-a7cd-bad857595b1a
+Content-Based Filtering,dummy_user_38,7,mbid::34b1f714-9b2e-4c8c-b7e9-c138a35ba657,0.7501486933718988,Clearing,Michael Land,The Curse of Monkey Island,34b1f714-9b2e-4c8c-b7e9-c138a35ba657
+Content-Based Filtering,dummy_user_38,8,mbid::8370c392-8aa1-45ff-affc-bb71824ecb25,0.7501486933718988,Cabaña,Michael Land,The Curse of Monkey Island,8370c392-8aa1-45ff-affc-bb71824ecb25
+Content-Based Filtering,dummy_user_38,9,mbid::94707044-112a-4291-86a9-0abf83f41b2a,0.7501486933718988,Cemetary,Michael Land,The Curse of Monkey Island,94707044-112a-4291-86a9-0abf83f41b2a
+Content-Based Filtering,dummy_user_38,10,mbid::c79b9cae-07b1-42c1-9116-4711a8b12c3c,0.7501486933718988,Juggling,Michael Land,The Curse of Monkey Island,c79b9cae-07b1-42c1-9116-4711a8b12c3c
+Content-Based Filtering,dummy_user_39,1,text::mountaintop||ptasinski,0.4506830473989113,mountaintop,ptasinski,connection,
+Content-Based Filtering,dummy_user_39,2,text::no batid o guitar version||ptasinski,0.37852848488756236,NO BATIDÃO (guitar version),ptasinski,connection,
+Content-Based Filtering,dummy_user_39,3,text::garden state plaza||ptasinski,0.36403628746119265,garden state plaza,ptasinski,connection,
+Content-Based Filtering,dummy_user_39,4,text::celestial warrior||ptasinski,0.1894775287992919,celestial warrior,ptasinski,nature,
+Content-Based Filtering,dummy_user_39,5,text::must be love||laufey,0.17099241790678102,Must Be Love,Laufey,Bewitched: The Goddess Edition,
+Content-Based Filtering,dummy_user_39,6,text::the risk||laufey,0.12806516801873313,The Risk,Laufey,A Big Bold Beautiful Journey (Original Motion Picture Soundtrack),
+Content-Based Filtering,dummy_user_39,7,text::deaf hook up connection||don blackman,0.12387168233662313,Deaf Hook-Up Connection,Don Blackman,Don Blackman,
+Content-Based Filtering,dummy_user_39,8,text::you really got me||the kinks,0.12268232317261604,You Really Got Me,The Kinks,The Best of the Best Air Guitar Albums in the World… Ever!,
+Content-Based Filtering,dummy_user_39,9,text::love me please love me||poison girl friend,0.11364110376703332,"Love Me, Please Love Me",POiSON GiRL FRiEND,Love Me,
+Content-Based Filtering,dummy_user_39,10,text::computer cornflakes v2 0||kobaryo,0.11355553365562207,Computer Cornflakes v2.0,Kobaryo,SUPER WORLD REBOOT,
+Content-Based Filtering,dummy_user_4,1,mbid::bf643faa-2198-48c5-b86a-69aab768323c,0.4344690095949653,Something in the Water,Tom Grennan,Lighting Matches,bf643faa-2198-48c5-b86a-69aab768323c
+Content-Based Filtering,dummy_user_4,2,mbid::5a7587c6-8a29-4215-9adf-033b1bbd5828,0.3073844507814027,TRUTH,Katy Perry,143,5a7587c6-8a29-4215-9adf-033b1bbd5828
+Content-Based Filtering,dummy_user_4,3,mbid::47dc771a-6c54-4808-bb41-283092e5ac6a,0.289063095366958,Double Rainbow,Katy Perry,PRISM,47dc771a-6c54-4808-bb41-283092e5ac6a
+Content-Based Filtering,dummy_user_4,4,mbid::46274f82-c846-40de-b570-b767353b4f61,0.2618831720903258,"I’M HIS, HE’S MINE feat. Doechii",Katy Perry,143,46274f82-c846-40de-b570-b767353b4f61
+Content-Based Filtering,dummy_user_4,5,mbid::c9b0bb47-65be-430f-94b9-1fc6adbd7ecc,0.25293633121226083,The Beginning,Madison Beer,Life Support,c9b0bb47-65be-430f-94b9-1fc6adbd7ecc
+Content-Based Filtering,dummy_user_4,6,mbid::89407667-6a10-44de-a762-a973c3733d27,0.24589167277455784,Good in Goodbye,Madison Beer,Life Support,89407667-6a10-44de-a762-a973c3733d27
+Content-Based Filtering,dummy_user_4,7,mbid::8a8123a3-983a-4ea0-a3de-3582193934e8,0.24372055183769506,Interlude,Madison Beer,Life Support,8a8123a3-983a-4ea0-a3de-3582193934e8
+Content-Based Filtering,dummy_user_4,8,mbid::bd0c2b9c-b1e0-4384-bbb7-f8634cb8acb4,0.24204509634045335,Honey,Kesha,High Road,bd0c2b9c-b1e0-4384-bbb7-f8634cb8acb4
+Content-Based Filtering,dummy_user_4,9,mbid::9037fd5b-e74f-49c9-90aa-9c8d08ee160a,0.2006979068423103,Don’t,Ed Sheeran,+-=÷× (TOUR COLLECTION),9037fd5b-e74f-49c9-90aa-9c8d08ee160a
+Content-Based Filtering,dummy_user_4,10,mbid::bffb94fe-9259-4198-bb26-90faf7e06c85,0.20067748133388968,Emotional Bruises,Madison Beer,Life Support,bffb94fe-9259-4198-bb26-90faf7e06c85
+Content-Based Filtering,dummy_user_40,1,text::kannukkul kannai||a r rahman,0.4326352255505762,Kannukkul Kannai,A.R. Rahman,Vinnaithaandi Varuvaayaa (Original Motion Picture Soundtrack),
+Content-Based Filtering,dummy_user_40,2,text::veera raja veera||composition based on a dagarvani tradition dhrupad a r rahman shankar mahadevan k s chithra and harini,0.40901724478989465,Veera Raja Veera,"Composition Based on a Dagarvani Tradition Dhrupad, A.R. Rahman, Shankar Mahadevan, K.S. Chithra, and Harini",Ponniyin Selvan Part-2 (Original Motion Picture Soundtrack),
+Content-Based Filtering,dummy_user_40,3,text::raawadi||a r rahman shuba nivas,0.3969543327175034,Raawadi,"A.R. Rahman, Shuba, & Nivas",Pathu Thala (Original Motion Picture Soundtrack),
+Content-Based Filtering,dummy_user_40,4,text::raajali from 2 0||a r rahman blaaze arjun chandy and sid sriram,0.3967536793383484,"Raajali (From ""2. 0"")","A.R. Rahman, Blaaze, Arjun Chandy, and Sid Sriram",2.0 (Tamil) [Original Motion Picture Soundtrack],
+Content-Based Filtering,dummy_user_40,5,text::namma satham||a r rahman yogi sekar,0.39616234737432976,Namma Satham,"A.R. Rahman, Yogi Sekar",Pathu Thala (Original Motion Picture Soundtrack),
+Content-Based Filtering,dummy_user_40,6,text::irumbile oru idhaiyam||a r rahman lady kash,0.39352320503467775,Irumbile Oru Idhaiyam,A.R. Rahman & Lady Kash,Enthiran (Original Motion Picture Soundtrack),
+Content-Based Filtering,dummy_user_40,7,text::nee singam dhan||a r rahman sid sriram vivek,0.37246787188375924,Nee Singam Dhan,"A.R. Rahman, Sid Sriram, & Vivek",Pathu Thala (Original Motion Picture Soundtrack),
+Content-Based Filtering,dummy_user_40,8,text::alaikadal from ponniyin selvan part 1||antara nandy a r rahman,0.36852428144949445,"Alaikadal (From ""Ponniyin Selvan Part-1"")","Antara Nandy, A. R. Rahman","Alaikadal (From ""Ponniyin Selvan Part-1"") (Original Motion Picture Soundtrack)",
+Content-Based Filtering,dummy_user_40,9,text::cable raja||lawrence abhishek,0.3520168186875502,Cable Raja,"Lawrence, Abhishek",Vaanam (Original Motion Picture Soundtrack),
+Content-Based Filtering,dummy_user_40,10,text::naane varugiraen||shashaa tirupati sathyaprakash d a r rahman,0.35168662046823207,Naane Varugiraen,"Shashaa Tirupati, Sathyaprakash D, A. R. Rahman",O Kadhal Kanmani (Original Motion Picture Soundtrack),
+Content-Based Filtering,dummy_user_41,1,mbid::34527457-c29f-42ca-a15a-b471902ca61f,0.48835497730875926,Arabian Dream,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),34527457-c29f-42ca-a15a-b471902ca61f
+Content-Based Filtering,dummy_user_41,2,text::arabian dream||yoko shimomura,0.48835497730875926,Arabian Dream,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_41,3,text::lazy afternoons||yoko shimomura,0.4775555630235466,Lazy Afternoons,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_41,4,text::a walk in andante||yoko shimomura,0.4649003182725509,A Walk in Andante,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_41,5,text::to our surprise||yoko shimomura,0.4598820439722559,To Our Surprise,Yoko Shimomura,KINGDOM HEARTS -HD 1.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_41,6,text::floating in bliss||yoko shimomura,0.45491672032353997,Floating in Bliss,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_41,7,text::asteroid attack||yoko shimomura,0.4537842095175685,Asteroid Attack,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_41,8,text::byte bashing||yoko shimomura,0.4478114440441688,Byte Bashing,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_41,9,mbid::15f06cc6-a795-458b-8af0-cd1977b8d020,0.4476048967753013,Welcome to Wonderland,Yoko Shimomura,KINGDOM HEARTS -HD 1.5 ReMIX- (Original Soundtrack),15f06cc6-a795-458b-8af0-cd1977b8d020
+Content-Based Filtering,dummy_user_41,10,text::merlin s magical house||yoko shimomura,0.4306253230943669,Merlin's Magical House,Yoko Shimomura,KINGDOM HEARTS -HD 1.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_42,1,text::perfect disguise||modest mouse,0.45163473407508936,Perfect Disguise,Modest Mouse,The Moon & Antarctica,
+Content-Based Filtering,dummy_user_42,2,text::out of gas||modest mouse,0.40999324080191396,Out Of Gas,Modest Mouse,The Lonesome Crowded West,
+Content-Based Filtering,dummy_user_42,3,text::grey ice water||modest mouse,0.3946110288585325,Grey Ice Water,Modest Mouse,Building Nothing Out of Something,
+Content-Based Filtering,dummy_user_42,4,text::bukowski||modest mouse,0.38419738576919116,Bukowski,Modest Mouse,Good News For People Who Love Bad News,
+Content-Based Filtering,dummy_user_42,5,text::satin in a coffin||modest mouse,0.3734235130814372,Satin In A Coffin,Modest Mouse,Good News For People Who Love Bad News,
+Content-Based Filtering,dummy_user_42,6,text::trailer trash||modest mouse,0.3544414576835095,Trailer Trash,Modest Mouse,The Lonesome Crowded West,
+Content-Based Filtering,dummy_user_42,7,text::heart cooks brain||modest mouse,0.34879677385820373,Heart Cooks Brain,Modest Mouse,The Lonesome Crowded West,
+Content-Based Filtering,dummy_user_42,8,text::convenient parking||modest mouse,0.34802263404098593,Convenient Parking,Modest Mouse,The Lonesome Crowded West,
+Content-Based Filtering,dummy_user_42,9,text::above and below||the bravery,0.2299191378480417,Above And Below,The Bravery,The Sun And The Moon,
+Content-Based Filtering,dummy_user_42,10,text::to the moon||meghan trainor,0.19114624926148796,To The Moon,Meghan Trainor,To The Moon,
+Content-Based Filtering,dummy_user_43,1,mbid::5b1c893a-16da-4e3d-b9b7-6cc57afc360c,0.13798464539011904,Dracula,Tame Impala,Deadbeat,5b1c893a-16da-4e3d-b9b7-6cc57afc360c
+Content-Based Filtering,dummy_user_43,2,text::w o u||gems,0.13392498895232288,w/o u,GEMS,Kill the One You Love,
+Content-Based Filtering,dummy_user_43,3,mbid::e374d8c3-da4b-42ce-84dd-26f7236907c3,0.12064575402964989,back to friends,sombr,I Barely Know Her,e374d8c3-da4b-42ce-84dd-26f7236907c3
+Content-Based Filtering,dummy_user_43,4,text::w||bongripper,0.11638966709858943,W,Bongripper,Terminal,
+Content-Based Filtering,dummy_user_43,5,text::undressed||sombr,0.09690227311802305,undressed,sombr,I Barely Know Her,
+Content-Based Filtering,dummy_user_43,6,text::pach pach||majki major spz,0.09272556131371268,Pach Pach,"Majki, Major SPZ",Nie dla wszystkich,
+Content-Based Filtering,dummy_user_43,7,mbid::78be434c-0908-458f-9693-f16cdebb68ef,0.09012092809589142,The Less I Know the Better,Tame Impala,Currents,78be434c-0908-458f-9693-f16cdebb68ef
+Content-Based Filtering,dummy_user_43,8,text::the less i know the better||tame impala,0.09012092809589142,The Less I Know the Better,Tame Impala,Currents,
+Content-Based Filtering,dummy_user_43,9,text::supreme ascendancy||king gizzard the lizard wizard,0.085105675096375,Supreme Ascendancy,King Gizzard & The Lizard Wizard,L.W.,
+Content-Based Filtering,dummy_user_43,10,text::the more i try to trace you forthwith the less i want to know where to find you||eleventwelfth,0.08382016915211121,"the more i try to trace you forthwith, the less i want to know where to find you",eleventwelfth,Album,
+Content-Based Filtering,dummy_user_44,1,text::tears||sabrina carpenter,0.5201325913467282,Tears,Sabrina Carpenter,Man’s Best Friend,
+Content-Based Filtering,dummy_user_44,2,mbid::29b7345f-d351-4cde-8d24-166d826b3605,0.3892159303065849,We Almost Broke Up Again Last Night,Sabrina Carpenter,Man’s Best Friend,29b7345f-d351-4cde-8d24-166d826b3605
+Content-Based Filtering,dummy_user_44,3,text::you re my best friend||queen,0.3307483627108577,You’re My Best Friend,Queen,Greatest Hits,
+Content-Based Filtering,dummy_user_44,4,mbid::4921c2fe-0f4a-404f-88f5-233bcc7c74c2,0.29556336341173906,I Don’t Know Who I Am Without You,Tessa Violet,MY GOD!,4921c2fe-0f4a-404f-88f5-233bcc7c74c2
+Content-Based Filtering,dummy_user_44,5,mbid::e466891d-a234-48ff-a35e-23052e054029,0.2860807809856993,Call Me,Go West,"Grand Theft Auto: Vice City, Volume 4: Flash FM",e466891d-a234-48ff-a35e-23052e054029
+Content-Based Filtering,dummy_user_44,6,mbid::6aa82417-e992-4af5-a3ca-70a704d02a3d,0.27781864353866065,Busy Woman,Sabrina Carpenter,Short n’ Sweet,6aa82417-e992-4af5-a3ca-70a704d02a3d
+Content-Based Filtering,dummy_user_44,7,text::turn up the radio||autograph,0.25105387954425296,Turn Up the Radio,Autograph,"Grand Theft Auto: Vice City, Volume 1: V-Rock",
+Content-Based Filtering,dummy_user_44,8,mbid::c8dcd1e5-f798-4091-98dd-abd23f345e9b,0.25105387954425296,Turn Up the Radio,Autograph,"Grand Theft Auto: Vice City, Volume 1: V‐Rock",c8dcd1e5-f798-4091-98dd-abd23f345e9b
+Content-Based Filtering,dummy_user_44,9,mbid::b48167bf-fb14-4222-b3cf-2151d5b0a9b0,0.25044449531995083,Dangerous Bastard,Love Fist,"Grand Theft Auto: Vice City, Volume 1: V‐Rock",b48167bf-fb14-4222-b3cf-2151d5b0a9b0
+Content-Based Filtering,dummy_user_44,10,mbid::2ca6f627-e6cd-46e6-94d2-96fcbeedf98b,0.246710738380008,Intro,DJ Lazlow,"Grand Theft Auto: Vice City, Volume 1: V‐Rock",2ca6f627-e6cd-46e6-94d2-96fcbeedf98b
+Content-Based Filtering,dummy_user_45,1,text::end of the world||yoko shimomura,0.5269689679489098,End of the World,Yoko Shimomura,KINGDOM HEARTS -HD 1.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_45,2,text::the home of dragons||yoko shimomura,0.5173136105377777,The Home of Dragons,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_45,3,text::dance of the daring||yoko shimomura,0.5090395134294724,Dance of the Daring,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_45,4,mbid::9edb2546-7e9a-458b-a02f-46ea43df3e37,0.4832349951676414,Gearing Up,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),9edb2546-7e9a-458b-a02f-46ea43df3e37
+Content-Based Filtering,dummy_user_45,5,text::blast off||yoko shimomura,0.475970525673466,Blast Off!,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_45,6,text::lazy afternoons||yoko shimomura,0.4750707690775066,Lazy Afternoons,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_45,7,text::to our surprise||yoko shimomura,0.4698456938394696,To Our Surprise,Yoko Shimomura,KINGDOM HEARTS -HD 1.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_45,8,mbid::15f06cc6-a795-458b-8af0-cd1977b8d020,0.45730255409585646,Welcome to Wonderland,Yoko Shimomura,KINGDOM HEARTS -HD 1.5 ReMIX- (Original Soundtrack),15f06cc6-a795-458b-8af0-cd1977b8d020
+Content-Based Filtering,dummy_user_45,9,text::desire for all that is lost||yoko shimomura,0.4450094147628826,Desire for All That Is Lost,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_45,10,text::bounce o rama||yoko shimomura,0.43678472868775076,Bounce-O-Rama,Yoko Shimomura,KINGDOM HEARTS -HD 1.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_46,1,text::in the garden||johnny cash,0.5564962624480779,In The Garden,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_46,2,text::i got a boy and his name is john||johnny cash with june carter cash,0.4808705474928077,I Got a Boy and His Name Is John,Johnny Cash with June Carter Cash,The Johnny Cash Children’s Album,
+Content-Based Filtering,dummy_user_46,3,text::that s the truth||johnny cash,0.4583853148794801,That’s the Truth,Johnny Cash,Johnny 99,
+Content-Based Filtering,dummy_user_46,4,text::the man comes around||johnny cash,0.4485367502867606,The Man Comes Around,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_46,5,text::banks of the ohio||johnny cash,0.43761326626156793,Banks Of The Ohio,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_46,6,text::johnny 99||johnny cash,0.42053831524283364,Johnny 99,Johnny Cash,Johnny 99,
+Content-Based Filtering,dummy_user_46,7,text::just the other side of nowhere||johnny cash,0.39614126088707624,Just The Other Side Of Nowhere,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_46,8,text::understand your man||johnny cash,0.3941769001257646,Understand Your Man,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_46,9,text::christmas time s a comin||johnny cash with the cash family,0.3774037305274196,Christmas Time’s a Comin’,Johnny Cash with The Cash Family,The Classic Christmas Album,
+Content-Based Filtering,dummy_user_46,10,text::ghost riders in the sky||johnny cash,0.37649942185718027,(Ghost) Riders in the Sky,Johnny Cash,The Great Lost Performance,
+Content-Based Filtering,dummy_user_47,1,mbid::fd8ce25b-0c83-4e71-8853-b1b6bcf11db2,0.571820818946565,"Oh, the Vanity",Röyksopp,Nebulous Nights - An Ambient Excursion Into Profound Mysteries,fd8ce25b-0c83-4e71-8853-b1b6bcf11db2
+Content-Based Filtering,dummy_user_47,2,mbid::535c2591-e6f1-43c9-8971-e70b65f967cd,0.5636104365886105,Moments We Lost,Röyksopp & Susanne Sundfør,Nebulous Nights - An Ambient Excursion Into Profound Mysteries,535c2591-e6f1-43c9-8971-e70b65f967cd
+Content-Based Filtering,dummy_user_47,3,text::we remain hidden consolation||r yksopp pixx,0.5335671579952946,We Remain Hidden / Consolation,Röyksopp & Pixx,Nebulous Nights - An Ambient Excursion Into Profound Mysteries,
+Content-Based Filtering,dummy_user_47,4,mbid::845a4859-92aa-4031-b2ad-f53fa55adccb,0.5332379427562034,Soft Ascension,Röyksopp & Pixx,Nebulous Nights - An Ambient Excursion Into Profound Mysteries,845a4859-92aa-4031-b2ad-f53fa55adccb
+Content-Based Filtering,dummy_user_47,5,mbid::29b13e1a-86d8-4234-a96c-1621f0067f75,0.5154645829504566,The Space Between Stars / Paramnesia,Röyksopp,Nebulous Nights - An Ambient Excursion Into Profound Mysteries,29b13e1a-86d8-4234-a96c-1621f0067f75
+Content-Based Filtering,dummy_user_47,6,mbid::454ee7fd-3621-4d2c-a900-dc43b23d2ef4,0.5147644905961103,Come With Me,Röyksopp & KAREN HARDING,Nebulous Nights - An Ambient Excursion Into Profound Mysteries,454ee7fd-3621-4d2c-a900-dc43b23d2ef4
+Content-Based Filtering,dummy_user_47,7,mbid::2e86f93a-9970-427d-b348-d7edc1b6b67a,0.49598598296768165,Flumen Aeternum,Röyksopp & Jamie Irrepressible,Nebulous Nights - An Ambient Excursion Into Profound Mysteries,2e86f93a-9970-427d-b348-d7edc1b6b67a
+Content-Based Filtering,dummy_user_47,8,text::until we meet again||christian l ffler,0.3633412072577399,Until We Meet Again,Christian Löffler,Until We Meet Again,
+Content-Based Filtering,dummy_user_47,9,mbid::1aa80b5b-0ce3-4f5a-9a1c-67823f332a12,0.3427765301549978,Sorry,Röyksopp feat. Jamie Irrepressible,Profound Mysteries II,1aa80b5b-0ce3-4f5a-9a1c-67823f332a12
+Content-Based Filtering,dummy_user_47,10,text::ily||christian l ffler,0.3340347609397747,ILY,Christian Löffler,Until We Meet Again,
+Content-Based Filtering,dummy_user_48,1,text::chinnanjiru nilave||a r rahman haricharan,0.4008067296749109,Chinnanjiru Nilave,A. R. Rahman & Haricharan,Ponniyin Selvan Part-2 (Original Motion Picture Soundtrack),
+Content-Based Filtering,dummy_user_48,2,text::namma satham||a r rahman yogi sekar,0.39171253371236436,Namma Satham,"A.R. Rahman, Yogi Sekar",Pathu Thala (Original Motion Picture Soundtrack),
+Content-Based Filtering,dummy_user_48,3,text::omana penne||a r rahman,0.3893241004858878,Omana Penne,A.R. Rahman,Vinnaithaandi Varuvaayaa (Original Motion Picture Soundtrack),
+Content-Based Filtering,dummy_user_48,4,text::veera raja veera||a r rahman shankar mahadevan k s chithra and harini,0.3853883474278404,Veera Raja Veera,"A.R. Rahman, Shankar Mahadevan, K.S. Chithra, and Harini",Ponniyin Selvan Part-2 (Original Motion Picture Soundtrack),
+Content-Based Filtering,dummy_user_48,5,text::raajali from 2 0||a r rahman blaaze arjun chandy and sid sriram,0.3852934199884499,"Raajali (From ""2. 0"")","A.R. Rahman, Blaaze, Arjun Chandy, and Sid Sriram",2.0 (Tamil) [Original Motion Picture Soundtrack],
+Content-Based Filtering,dummy_user_48,6,text::aga naga from ponniyin selvan part 2||shakthisree gopalan a r rahman,0.36132696561042554,Aga Naga (From “Ponniyin Selvan Part-2”),"Shakthisree Gopalan, A. R. Rahman",Aga Naga (From “Ponniyin Selvan Part-2”) (Original Motion Picture Soundtrack),
+Content-Based Filtering,dummy_user_48,7,text::needhane||pa vijay yuvan shankar raja,0.35891847069384997,Needhane,"Pa. Vijay, Yuvan Shankar Raja",Sarvam (Original Motion Picture Soundtrack),
+Content-Based Filtering,dummy_user_48,8,text::alaikadal from ponniyin selvan part 1||antara nandy a r rahman,0.34965849027228746,"Alaikadal (From ""Ponniyin Selvan Part-1"")","Antara Nandy, A. R. Rahman","Alaikadal (From ""Ponniyin Selvan Part-1"") (Original Motion Picture Soundtrack)",
+Content-Based Filtering,dummy_user_48,9,text::naane varugiraen||shashaa tirupati sathyaprakash d a r rahman,0.3404990019935985,Naane Varugiraen,"Shashaa Tirupati, Sathyaprakash D, A. R. Rahman",O Kadhal Kanmani (Original Motion Picture Soundtrack),
+Content-Based Filtering,dummy_user_48,10,text::pazhagikalaam||hiphop tamizha,0.33840369104652585,Pazhagikalaam,Hiphop Tamizha,Aambala (Original Motion Picture Soundtrack),
+Content-Based Filtering,dummy_user_49,1,text::dance in the dark||yung lean,0.4311161632191267,Dance in the Dark,Yung Lean,Starz,
+Content-Based Filtering,dummy_user_49,2,text::dogboy||yung lean,0.36745070140162595,Dogboy,Yung Lean,Starz,
+Content-Based Filtering,dummy_user_49,3,text::iceheart||yung lean,0.36745070140162595,Iceheart,Yung Lean,Starz,
+Content-Based Filtering,dummy_user_49,4,text::pigeonometry||aesop rock,0.34927286053670203,Pigeonometry,Aesop Rock,Integrated Tech Solutions,
+Content-Based Filtering,dummy_user_49,5,text::vititus||aesop rock,0.34927286053670203,Vititus,Aesop Rock,Integrated Tech Solutions,
+Content-Based Filtering,dummy_user_49,6,text::put me in a spell||yung lean,0.3284128185197789,Put Me in a Spell,Yung Lean,Starz,
+Content-Based Filtering,dummy_user_49,7,text::butterfly paralyzed||yung lean,0.32493028253667633,Butterfly Paralyzed,Yung Lean,Starz,
+Content-Based Filtering,dummy_user_49,8,text::mindful solutionism||aesop rock,0.3092371261211876,Mindful Solutionism,Aesop Rock,Integrated Tech Solutions,
+Content-Based Filtering,dummy_user_49,9,text::bermuda||aesop rock lealani,0.3092371261211876,Bermuda,"Aesop Rock, Lealani",Integrated Tech Solutions,
+Content-Based Filtering,dummy_user_49,10,text::all city nerve map||aesop rock,0.2951523416916707,All City Nerve Map,Aesop Rock,Integrated Tech Solutions,
+Content-Based Filtering,dummy_user_5,1,text::boy||odesza,0.2613290715436575,Boy,ODESZA,A Moment Apart,
+Content-Based Filtering,dummy_user_5,2,text::something about you odesza remix||hayden james odesza,0.23236143119449393,Something About You - ODESZA Remix,"Hayden James, ODESZA",Something About You (The Remixes),
+Content-Based Filtering,dummy_user_5,3,text::love letter||odesza the knocks,0.2140997707714115,Love Letter,"ODESZA, The Knocks",The Last Goodbye,
+Content-Based Filtering,dummy_user_5,4,text::reflections||the neighbourhood,0.20651236993033878,Reflections,The Neighbourhood,Hard To Imagine The Neighbourhood Ever Changing,
+Content-Based Filtering,dummy_user_5,5,text::across the room||odesza leon bridges,0.20511489465560917,Across The Room,"ODESZA, Leon Bridges",A Moment Apart,
+Content-Based Filtering,dummy_user_5,6,text::habits stay high||tove lo,0.20468006462417415,Habits (Stay High),Tove Lo,Queen Of The Clouds,
+Content-Based Filtering,dummy_user_5,7,text::i love you nor do i||anita lane,0.19556097860876456,I Love You...Nor Do I,Anita Lane,The World's a Girl,
+Content-Based Filtering,dummy_user_5,8,text::higher ground||odesza naomi wild,0.18395231907951665,Higher Ground,"ODESZA, Naomi Wild",A Moment Apart,
+Content-Based Filtering,dummy_user_5,9,text::line of sight||odesza wynne mansionair,0.18014547637126183,Line Of Sight,"ODESZA, WYNNE, Mansionair",A Moment Apart,
+Content-Based Filtering,dummy_user_5,10,text::wide awake||odesza charlie houston,0.17344058828451056,Wide Awake,"ODESZA, Charlie Houston",The Last Goodbye,
+Content-Based Filtering,dummy_user_50,1,text::the man comes around||johnny cash,0.45928090294591545,The Man Comes Around,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_50,2,text::that s the truth||johnny cash,0.4584354606508167,That’s the Truth,Johnny Cash,Johnny 99,
+Content-Based Filtering,dummy_user_50,3,text::banks of the ohio||johnny cash,0.4494869357149202,Banks Of The Ohio,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_50,4,text::johnny 99||johnny cash,0.4274902491126072,Johnny 99,Johnny Cash,Johnny 99,
+Content-Based Filtering,dummy_user_50,5,text::where the soul of man never dies||johnny cash,0.4261022291202768,Where The Soul Of Man Never Dies,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_50,6,text::understand your man||johnny cash,0.41161554191640903,Understand Your Man,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_50,7,text::brand new dance||johnny cash,0.3901803523041791,Brand New Dance,Johnny Cash,Johnny 99,
+Content-Based Filtering,dummy_user_50,8,text::nobody||johnny cash,0.36666300034994337,Nobody,Johnny Cash,American III: Solitary Man,
+Content-Based Filtering,dummy_user_50,9,text::get rhythm||johnny cash,0.36243803866862245,Get Rhythm,Johnny Cash,The Survivors,
+Content-Based Filtering,dummy_user_50,10,text::down there by the train alternate take||johnny cash,0.35733308768731403,Down There By The Train (Alternate Take),Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_51,1,text::shadows of the ancient empire||incantation,0.32271830004142454,Shadows of the Ancient Empire,Incantation,Diabolical Conquest,
+Content-Based Filtering,dummy_user_51,2,text::passion kill||immolation,0.3152695698761017,Passion Kill,Immolation,Shadows in the Light,
+Content-Based Filtering,dummy_user_51,3,text::hate s plague||immolation,0.3075197492641418,Hate's Plague,Immolation,Shadows in the Light,
+Content-Based Filtering,dummy_user_51,4,text::world damnation live in houston tx october 13 2001||mortician,0.28549050939128995,"World Damnation - Live in Houston, TX October 13, 2001",Mortician,Zombie Massacre Live,
+Content-Based Filtering,dummy_user_51,5,text::internal decadence||immolation,0.28366585726566707,Internal Decadence,Immolation,Dawn Of Possession,
+Content-Based Filtering,dummy_user_51,6,text::here in after||immolation,0.2824128681450434,Here In After,Immolation,Here In After,
+Content-Based Filtering,dummy_user_51,7,text::lord of the dead live in holland feb 3 2002||mortician,0.2706348985199221,"Lord Of The Dead - Live in Holland Feb 3, 2002",Mortician,Zombie Massacre Live,
+Content-Based Filtering,dummy_user_51,8,text::nailed to gold||immolation,0.26710920465706256,Nailed To Gold,Immolation,Here In After,
+Content-Based Filtering,dummy_user_51,9,text::blissful bloodshower||incantation,0.2614932077805071,Blissful Bloodshower,Incantation,Upon the Throne of Apocalypse (Reissue),
+Content-Based Filtering,dummy_user_51,10,text::object oriented||grind bot,0.2609078923005852,Object.Oriented,GRIND.bot,object.Oriented,
+Content-Based Filtering,dummy_user_52,1,text::the home of dragons||yoko shimomura,0.44876207327162043,The Home of Dragons,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_52,2,text::dance of the daring||yoko shimomura,0.4415844137298315,Dance of the Daring,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_52,3,mbid::34527457-c29f-42ca-a15a-b471902ca61f,0.4321369885297621,Arabian Dream,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),34527457-c29f-42ca-a15a-b471902ca61f
+Content-Based Filtering,dummy_user_52,4,text::lazy afternoons||yoko shimomura,0.4169660422428884,Lazy Afternoons,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_52,5,mbid::9edb2546-7e9a-458b-a02f-46ea43df3e37,0.409187277748135,Gearing Up,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),9edb2546-7e9a-458b-a02f-46ea43df3e37
+Content-Based Filtering,dummy_user_52,6,text::arabian daydream||yoko shimomura,0.4011241636395927,Arabian Daydream,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_52,7,text::theme of the sages||nintendo,0.3994713114182172,Theme of the Sages,Nintendo,The Legend of Zelda: Twilight Princess HD Original Soundtrack | ゼルダの伝説 トワイライトプリンセス HD オリジナルサウンドトラック,
+Content-Based Filtering,dummy_user_52,8,mbid::15f06cc6-a795-458b-8af0-cd1977b8d020,0.39773328296622545,Welcome to Wonderland,Yoko Shimomura,KINGDOM HEARTS -HD 1.5 ReMIX- (Original Soundtrack),15f06cc6-a795-458b-8af0-cd1977b8d020
+Content-Based Filtering,dummy_user_52,9,text::floating in bliss||yoko shimomura,0.3928950652932685,Floating in Bliss,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_52,10,text::asteroid attack||yoko shimomura,0.39140999703828544,Asteroid Attack,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_53,1,text::lo mejor de mi||cristian castro,0.5117202639285165,Lo Mejor De Mi,Cristian Castro,Lo mejor de mi,
+Content-Based Filtering,dummy_user_53,2,text::se mi aire||cristian castro,0.4681221888948356,Se Mi Aire,Cristian Castro,Lo Mejor De Mi,
+Content-Based Filtering,dummy_user_53,3,text::nadie album version||cristian castro,0.4451564118790746,Nadie (Album Version),Cristian Castro,Lo mejor de mi,
+Content-Based Filtering,dummy_user_53,4,text::ser para ti||cristian castro,0.4360388961650209,Seré Para Ti,Cristian Castro,Lo mejor de mi,
+Content-Based Filtering,dummy_user_53,5,text::si t te vas||pepe aguilar,0.42927012923483154,Si tú Te Vas,Pepe Aguilar,Mi Historia: Con Mariachi,
+Content-Based Filtering,dummy_user_53,6,text::despu s de ti qu with cristian castro||raul di blasio,0.3975096244316499,Después de Ti... Qué? (with Cristian Castro),Raul di Blasio,Lo Mejor De Mi,
+Content-Based Filtering,dummy_user_53,7,text::estoy enamorado de ti||cristian castro,0.39658649759976833,Estoy Enamorado de Ti,Cristian Castro,Mi Tributo a Juan Gabriel,
+Content-Based Filtering,dummy_user_53,8,text::me tomas me sueltas||cristian castro,0.3946777524454581,"Me Tomas, Me Sueltas",Cristian Castro,Lo Mejor De Mi,
+Content-Based Filtering,dummy_user_53,9,text::si me ves llorar album version||cristian castro,0.3864889732429985,Si Me Ves Llorar (Album Version),Cristian Castro,Mi Vida Sin Tu Amor,
+Content-Based Filtering,dummy_user_53,10,text::lloran las rosas||cristian castro,0.38328499224003326,Lloran las rosas,Cristian Castro,Lo mejor de mi,
+Content-Based Filtering,dummy_user_54,1,text::of doom||bathory,0.3297916022110281,Of Doom......,Bathory,Under the Sign of the Black Mark,
+Content-Based Filtering,dummy_user_54,2,text::the red in the sky is ours the season to come||at the gates,0.3103812824222608,The Red in the Sky Is Ours / The Season to Come,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,dummy_user_54,3,text::woman of dark desires||bathory,0.29517886465466026,Woman of Dark Desires,Bathory,Under the Sign of the Black Mark,
+Content-Based Filtering,dummy_user_54,4,text::windows||at the gates,0.29124050124604034,Windows,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,dummy_user_54,5,text::neverwhere||at the gates,0.29124050124604034,Neverwhere,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,dummy_user_54,6,text::kingdom gone||at the gates,0.2895715692493326,Kingdom Gone,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,dummy_user_54,7,text::city of screaming statues||at the gates,0.2769633742049879,City of Screaming Statues,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,dummy_user_54,8,text::black breath||repulsion,0.2394060917746188,Black Breath,Repulsion,Horrified,
+Content-Based Filtering,dummy_user_54,9,text::a||bongripper,0.2320190667415178,A,Bongripper,Terminal,
+Content-Based Filtering,dummy_user_54,10,text::the weedeater||bongzilla,0.21672163141520678,The Weedeater,Bongzilla,Weedsconsin (Deluxe Edition),
+Content-Based Filtering,dummy_user_55,1,text::we remain hidden consolation||r yksopp pixx,0.5574305427313702,We Remain Hidden / Consolation,Röyksopp & Pixx,Nebulous Nights - An Ambient Excursion Into Profound Mysteries,
+Content-Based Filtering,dummy_user_55,2,mbid::29b13e1a-86d8-4234-a96c-1621f0067f75,0.5433759731856559,The Space Between Stars / Paramnesia,Röyksopp,Nebulous Nights - An Ambient Excursion Into Profound Mysteries,29b13e1a-86d8-4234-a96c-1621f0067f75
+Content-Based Filtering,dummy_user_55,3,mbid::9b5400bc-f155-48ee-8811-f0369f197797,0.5395371347987882,Misconceptions / The Crux of It All,Röyksopp & Astrid S,Nebulous Nights - An Ambient Excursion Into Profound Mysteries,9b5400bc-f155-48ee-8811-f0369f197797
+Content-Based Filtering,dummy_user_55,4,mbid::4bafc834-9a17-4416-8725-58b794b4ba3c,0.5287911144389136,"Back Then, Back When",Röyksopp,Nebulous Nights - An Ambient Excursion Into Profound Mysteries,4bafc834-9a17-4416-8725-58b794b4ba3c
+Content-Based Filtering,dummy_user_55,5,text::beyond beyond the weathered gate the head of the statue||r yksopp,0.5106831284247209,Beyond Beyond / The Weathered Gate / The Head of the Statue,Röyksopp,Nebulous Nights - An Ambient Excursion Into Profound Mysteries,
+Content-Based Filtering,dummy_user_55,6,mbid::31b51b2b-de17-4ccd-8437-25f0abbae92a,0.5037655039692338,Reaching for Secrets,Röyksopp & Maurissa Rose,Nebulous Nights - An Ambient Excursion Into Profound Mysteries,31b51b2b-de17-4ccd-8437-25f0abbae92a
+Content-Based Filtering,dummy_user_55,7,text::until we meet again||christian l ffler,0.39443255116515674,Until We Meet Again,Christian Löffler,Until We Meet Again,
+Content-Based Filtering,dummy_user_55,8,text::home||christian l ffler,0.37682827677975844,Home,Christian Löffler,Until We Meet Again,
+Content-Based Filtering,dummy_user_55,9,mbid::0a1edcdb-dc54-4a12-b71e-7d7746020483,0.37682827677975844,Home,Christian Löffler,Until We Meet Again,0a1edcdb-dc54-4a12-b71e-7d7746020483
+Content-Based Filtering,dummy_user_55,10,mbid::a8eb2940-b706-4e35-afd2-f15feec4eb20,0.35574157605177464,Remembering the Departed,Röyksopp,Profound Mysteries II,a8eb2940-b706-4e35-afd2-f15feec4eb20
+Content-Based Filtering,dummy_user_56,1,text::the demon of unreality limping like a dog||the callous daoboys,0.30501360478820955,The Demon of Unreality Limping Like a Dog,The Callous Daoboys,I Don’t Want to See You in Heaven,
+Content-Based Filtering,dummy_user_56,2,text::pulse||neko hacker,0.3042027046717319,Pulse,Neko Hacker,Neko Hacker Ⅳ: Mirai Post,
+Content-Based Filtering,dummy_user_56,3,text::ii opt out||the callous daoboys,0.29459890258969607,II. Opt Out,The Callous Daoboys,I Don’t Want to See You in Heaven,
+Content-Based Filtering,dummy_user_56,4,text::distracted by the mona lisa||the callous daoboys,0.28815469120000975,Distracted by The Mona Lisa,The Callous Daoboys,I Don’t Want to See You in Heaven,
+Content-Based Filtering,dummy_user_56,5,text::stars feat setsat mochari||neko hacker,0.2860531922631895,Stars feat. setsat & mochari,Neko Hacker,Neko Hacker Ⅳ: Mirai Post,
+Content-Based Filtering,dummy_user_56,6,text::pachinko pt 1||moron police,0.2730167621997013,"Pachinko, Pt. 1",Moron Police,Pachinko,
+Content-Based Filtering,dummy_user_56,7,text::giving up the ghost||moron police,0.2584631934539147,Giving Up the Ghost,Moron Police,Pachinko,
+Content-Based Filtering,dummy_user_56,8,mbid::fe76f440-37d8-4b76-9012-906de20ccc0e,0.25528102895505544,The Weight,Agriculture,The Spiritual Sound,fe76f440-37d8-4b76-9012-906de20ccc0e
+Content-Based Filtering,dummy_user_56,9,text::the curse||terralgia,0.2530930545620208,The Curse,Terralgia,The Living Weight Of The World,
+Content-Based Filtering,dummy_user_56,10,text::the knife in me||yves jarvis,0.24803380632945654,The Knife In Me,Yves Jarvis,All Cylinders,
+Content-Based Filtering,dummy_user_57,1,text::the castle in the air||king gizzard and the lizard wizard,0.5001665119260778,The Castle In The Air,King Gizzard And The Lizard Wizard,Polygondwanaland,
+Content-Based Filtering,dummy_user_57,2,text::empty||king gizzard the lizard wizard,0.4673994101377818,Empty,King Gizzard & The Lizard Wizard,I'm in Your Mind Fuzz,
+Content-Based Filtering,dummy_user_57,3,text::am i in heaven||king gizzard the lizard wizard,0.4544347328134637,Am I in Heaven?,King Gizzard & The Lizard Wizard,I'm in Your Mind Fuzz,
+Content-Based Filtering,dummy_user_57,4,text::hot water||king gizzard the lizard wizard,0.4529686933730663,Hot Water,King Gizzard & The Lizard Wizard,I'm in Your Mind Fuzz,
+Content-Based Filtering,dummy_user_57,5,text::sometimes||kero kero bonito,0.4451653779298015,Sometimes,Kero Kero Bonito,Time 'n' Place,
+Content-Based Filtering,dummy_user_57,6,text::i m not in your mind||king gizzard the lizard wizard,0.44126239961060154,I'm Not in Your Mind,King Gizzard & The Lizard Wizard,I'm in Your Mind Fuzz,
+Content-Based Filtering,dummy_user_57,7,text::dump||kero kero bonito,0.43823593185444165,Dump,Kero Kero Bonito,Time 'n' Place,
+Content-Based Filtering,dummy_user_57,8,text::flyway||kero kero bonito,0.43823593185444165,Flyway,Kero Kero Bonito,Time 'n' Place,
+Content-Based Filtering,dummy_user_57,9,text::make believe||kero kero bonito,0.43729531136296584,Make Believe,Kero Kero Bonito,Time 'n' Place,
+Content-Based Filtering,dummy_user_57,10,text::tetrachromacy||king gizzard the lizard wizard,0.43114027058830184,Tetrachromacy,King Gizzard & The Lizard Wizard,Polygondwanaland,
+Content-Based Filtering,dummy_user_58,1,text::banks of the ohio||johnny cash,0.4951398018065339,Banks Of The Ohio,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_58,2,text::the man comes around||johnny cash,0.4819060928815641,The Man Comes Around,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_58,3,text::girl from the canyon||johnny cash,0.4700170075297877,Girl From the Canyon,Johnny Cash,Johnny 99,
+Content-Based Filtering,dummy_user_58,4,text::just the other side of nowhere||johnny cash,0.45794895442281713,Just The Other Side Of Nowhere,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_58,5,text::t for texas||johnny cash,0.4337562808947117,“T” for Texas,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_58,6,text::understand your man||johnny cash,0.4305396765735523,Understand Your Man,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_58,7,text::brand new dance||johnny cash,0.41375482526942703,Brand New Dance,Johnny Cash,Johnny 99,
+Content-Based Filtering,dummy_user_58,8,text::just as i am||johnny cash,0.4110722984599749,Just As I Am,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_58,9,text::christmas time s a comin||johnny cash with the cash family,0.4096174394308622,Christmas Time’s a Comin’,Johnny Cash with The Cash Family,The Classic Christmas Album,
+Content-Based Filtering,dummy_user_58,10,text::highway patrolman||johnny cash,0.40587266487700296,Highway Patrolman,Johnny Cash,Johnny 99,
+Content-Based Filtering,dummy_user_59,1,mbid::51e66c1c-1666-4962-8b21-5d3e705ee57a,0.3801898366578049,YES MOM,Tessa Violet,MY GOD!,51e66c1c-1666-4962-8b21-5d3e705ee57a
+Content-Based Filtering,dummy_user_59,2,mbid::48f73745-0235-4244-9610-82f506fb40a7,0.3300022114328077,Tears,Sabrina Carpenter,Man’s Best Friend,48f73745-0235-4244-9610-82f506fb40a7
+Content-Based Filtering,dummy_user_59,3,text::tears||sabrina carpenter,0.3300022114328077,Tears,Sabrina Carpenter,Man’s Best Friend,
+Content-Based Filtering,dummy_user_59,4,mbid::6095702d-b48f-46a9-80a3-4f5723fe3b28,0.3141209629887488,House Tour,Sabrina Carpenter,Man’s Best Friend,6095702d-b48f-46a9-80a3-4f5723fe3b28
+Content-Based Filtering,dummy_user_59,5,mbid::e466891d-a234-48ff-a35e-23052e054029,0.27811863650861685,Call Me,Go West,"Grand Theft Auto: Vice City, Volume 4: Flash FM",e466891d-a234-48ff-a35e-23052e054029
+Content-Based Filtering,dummy_user_59,6,mbid::6af83cf4-2b5e-4bcf-aa04-5921ae79416c,0.2776994419544318,When Did You Get Hot?,Sabrina Carpenter,Man’s Best Friend,6af83cf4-2b5e-4bcf-aa04-5921ae79416c
+Content-Based Filtering,dummy_user_59,7,text::you re my best friend||queen,0.26341041934075404,You’re My Best Friend,Queen,Greatest Hits,
+Content-Based Filtering,dummy_user_59,8,mbid::6aa82417-e992-4af5-a3ca-70a704d02a3d,0.24544693459857048,Busy Woman,Sabrina Carpenter,Short n’ Sweet,6aa82417-e992-4af5-a3ca-70a704d02a3d
+Content-Based Filtering,dummy_user_59,9,mbid::d2c767b5-74ac-43ff-82da-0244e670da0f,0.24082808462979946,Don’t Worry I’ll Make You Worry,Sabrina Carpenter,Man’s Best Friend,d2c767b5-74ac-43ff-82da-0244e670da0f
+Content-Based Filtering,dummy_user_59,10,text::turn up the radio||autograph,0.23982605647797442,Turn Up the Radio,Autograph,"Grand Theft Auto: Vice City, Volume 1: V-Rock",
+Content-Based Filtering,dummy_user_6,1,text::s10 void||the thumpmonks,0.5240897715309879,S10 Void,The ThumpMonks,Submachine Complete,
+Content-Based Filtering,dummy_user_6,2,text::s10 lighthouse||the thumpmonks,0.5077901778769126,S10 Lighthouse,The ThumpMonks,Submachine Complete,
+Content-Based Filtering,dummy_user_6,3,text::s10 castle||the thumpmonks,0.4914447411658511,S10 Castle,The ThumpMonks,Submachine Complete,
+Content-Based Filtering,dummy_user_6,4,text::s10 digouts||the thumpmonks,0.4895819369885027,S10 Digouts,The ThumpMonks,Submachine Complete,
+Content-Based Filtering,dummy_user_6,5,text::s10 loop||the thumpmonks,0.48791544492988975,S10 Loop,The ThumpMonks,Submachine Complete,
+Content-Based Filtering,dummy_user_6,6,text::s10 temple||the thumpmonks,0.48791544492988975,S10 Temple,The ThumpMonks,Submachine Complete,
+Content-Based Filtering,dummy_user_6,7,text::s10 church||the thumpmonks,0.48359151218007335,S10 Church,The ThumpMonks,Submachine Complete,
+Content-Based Filtering,dummy_user_6,8,text::s10 core||the thumpmonks,0.48359151218007335,S10 Core,The ThumpMonks,Submachine Complete,
+Content-Based Filtering,dummy_user_6,9,text::s06 under||the thumpmonks,0.47805451770088697,S06 Under,The ThumpMonks,Submachine Complete,
+Content-Based Filtering,dummy_user_6,10,text::s10 pyramid||the thumpmonks,0.4780164019780291,S10 Pyramid,The ThumpMonks,Submachine Complete,
+Content-Based Filtering,dummy_user_60,1,text::the maiden||the sound of animals fighting,0.312655755235714,The Maiden,The Sound Of Animals Fighting,The Maiden,
+Content-Based Filtering,dummy_user_60,2,text::take me to the city||moron police,0.30785195600135606,Take Me to the City,Moron Police,Pachinko,
+Content-Based Filtering,dummy_user_60,3,text::kanda||the sound of animals fighting,0.28098107586985344,Kanda,The Sound Of Animals Fighting,The Maiden,
+Content-Based Filtering,dummy_user_60,4,text::the fall of western civilization||the sound of animals fighting,0.2755704259782538,The Fall Of Western Civilization,The Sound Of Animals Fighting,The Maiden,
+Content-Based Filtering,dummy_user_60,5,text::make things easier||moron police,0.26160836532682186,Make Things Easier,Moron Police,Pachinko,
+Content-Based Filtering,dummy_user_60,6,text::the core||josh meader matthew thomson alex hirlian,0.23630306502741372,The Core,"Josh Meader, Matthew Thomson, Alex Hirlian",Tides of Time,
+Content-Based Filtering,dummy_user_60,7,text::the curse||terralgia,0.2290263456487467,The Curse,Terralgia,The Living Weight Of The World,
+Content-Based Filtering,dummy_user_60,8,mbid::5b725944-ced8-4fd4-ace6-6c1e38e1d7aa,0.22383298807151736,Domesticate (live),Immortal Onion,Ocelot of Salvation | Live in Sopot,5b725944-ced8-4fd4-ace6-6c1e38e1d7aa
+Content-Based Filtering,dummy_user_60,9,mbid::0d2d01a3-aa94-43df-9076-dcc5e803540c,0.22383298807151736,Bugaboo (live),Immortal Onion,Ocelot of Salvation | Live in Sopot,0d2d01a3-aa94-43df-9076-dcc5e803540c
+Content-Based Filtering,dummy_user_60,10,mbid::37bd24da-dcd5-418f-a22d-998fa849cb5d,0.22383298807151736,Torpor (live),Immortal Onion,Ocelot of Salvation | Live in Sopot,37bd24da-dcd5-418f-a22d-998fa849cb5d
+Content-Based Filtering,dummy_user_61,1,text::night comes blood black||at the gates,0.3656848724747951,"Night Comes, Blood Black",At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,dummy_user_61,2,text::neverwhere||at the gates,0.335542508475042,Neverwhere,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,dummy_user_61,3,text::city of screaming statues||at the gates,0.31161238227077065,City of Screaming Statues,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,dummy_user_61,4,text::equimanthorn||bathory,0.30157177628628784,Equimanthorn,Bathory,Under the Sign of the Black Mark,
+Content-Based Filtering,dummy_user_61,5,text::chariots of fire||bathory,0.2980106595236976,Chariots of Fire,Bathory,Under the Sign of the Black Mark,
+Content-Based Filtering,dummy_user_61,6,text::t||bongripper,0.23950999465238337,T,Bongripper,Terminal,
+Content-Based Filtering,dummy_user_61,7,text::the sun has turned to black||electric wizard,0.22952891367132086,The Sun Has Turned to Black,Electric Wizard,We Live,
+Content-Based Filtering,dummy_user_61,8,text::the weedeater||bongzilla,0.2252754448112067,The Weedeater,Bongzilla,Weedsconsin (Deluxe Edition),
+Content-Based Filtering,dummy_user_61,9,text::w||bongripper,0.21013062582108755,W,Bongripper,Terminal,
+Content-Based Filtering,dummy_user_61,10,text::the place||sepultura,0.2007974987031956,The Place,Sepultura,The Cloud Of Unknowing,
+Content-Based Filtering,dummy_user_62,1,text::roulette||system of a down,0.6102050150234412,Roulette,System of a Down,Steal This Album!,
+Content-Based Filtering,dummy_user_62,2,text::dreaming||system of a down,0.5552722361632937,Dreaming,System of a Down,Hypnotize,
+Content-Based Filtering,dummy_user_62,3,text::revenga||system of a down,0.5368891925207471,Revenga,System of a Down,Mezmerize,
+Content-Based Filtering,dummy_user_62,4,text::cigaro||system of a down,0.5368891925207471,Cigaro,System of a Down,Mezmerize,
+Content-Based Filtering,dummy_user_62,5,text::this cocaine makes me feel like i m on this song||system of a down,0.3832868096976545,This Cocaine Makes Me Feel Like I'm On This Song,System of a Down,Mezmerize,
+Content-Based Filtering,dummy_user_62,6,mbid::4380d82c-ac54-41d9-b75a-096c59615438,0.28991167586105726,Onwards System,Cell,Onwards System,4380d82c-ac54-41d9-b75a-096c59615438
+Content-Based Filtering,dummy_user_62,7,mbid::05ae7476-fbfd-4d3e-8200-acdfd1f092ba,0.2571113064953615,Lysergik Funeral Procession,Down,Down II: A Bustle in Your Hedgerow…,05ae7476-fbfd-4d3e-8200-acdfd1f092ba
+Content-Based Filtering,dummy_user_62,8,text::s06 system||the thumpmonks,0.20976876372099235,S06 System,The ThumpMonks,Submachine Complete,
+Content-Based Filtering,dummy_user_62,9,mbid::486d12ad-553b-4e8b-bc5b-7447e63a1bbc,0.20799067143237654,Adventure of a Lifetime,Coldplay,A Head Full of Dreams,486d12ad-553b-4e8b-bc5b-7447e63a1bbc
+Content-Based Filtering,dummy_user_62,10,mbid::8cf4f29d-ffc1-457b-b35f-cbfc4365a5ad,0.1938990160667172,Auxin,Cell,Onwards System,8cf4f29d-ffc1-457b-b35f-cbfc4365a5ad
+Content-Based Filtering,dummy_user_63,1,text::all we are slowed reverb ft richello||euphoria,0.19636889001702462,All We Are(slowed+reverb) ft. Richello,Euphoria,,
+Content-Based Filtering,dummy_user_63,2,text::quang nhat remix nh c chi n t n t remix tiktok||h i ph p s vn remix,0.1800249658365043,QUANG NHAT REMIX - NHẠC CHIẾN ĐÉT ĐÈN ĐẸT REMIX TIKTOK,HỘI PHÁP SƯ VN REMIX,,
+Content-Based Filtering,dummy_user_63,3,text::fairy tail remix instrumental||quang nh t,0.146209295201533,Fairy Tail (Remix) (Instrumental),Quang Nhật,,
+Content-Based Filtering,dummy_user_63,4,text::c est une belle journ e the hacker remix||myl ne farmer,0.14333597686980912,C'est une belle journée - The Hacker Remix,Mylène Farmer,Remix XL,
+Content-Based Filtering,dummy_user_63,5,text::phan nh th y m c k th i m nh y u m t ai l mong g n b n remix||n i gi l n ng x thazh remix,0.13928784093201566,Phan Như Thùy ♫ Mặc Kệ Thôi Mình Yêu Một Ai Là Mong Gần Bên Remix,Nổi Gió Lên (Đông x Thazh Remix),,
+Content-Based Filtering,dummy_user_63,6,text::hazel eyes remix||bonjr yui,0.13850702132939302,hazel eyes (Remix),Bonjr • YUI,hazel eyes (Remix),
+Content-Based Filtering,dummy_user_63,7,text::saola odesza remix||beat connection odesza,0.13724502896561053,Saola (ODESZA Remix),"Beat Connection, ODESZA",Saola (ODESZA Remix),
+Content-Based Filtering,dummy_user_63,8,text::dokuzu steaka remix||nakiso,0.13511252411601155,DOKUZU - STEAKA Remix,Nakiso,DOKUZU (STEAKA Remix),
+Content-Based Filtering,dummy_user_63,9,text::fendi remix||hellfield niko pandetta macias crackhouse,0.133663702966197,Fendi - Remix,"Hellfield, Niko Pandetta, Macias, CrackHouse",Fendi (Remix),
+Content-Based Filtering,dummy_user_63,10,text::best friend remix||deco 27,0.13325045741597968,モニタリング (Best Friend Remix),DECO*27,モニタリング (Best Friend Remix),
+Content-Based Filtering,dummy_user_64,1,text::namma satham||a r rahman yogi sekar,0.4243885460251097,Namma Satham,"A.R. Rahman, Yogi Sekar",Pathu Thala (Original Motion Picture Soundtrack),
+Content-Based Filtering,dummy_user_64,2,text::veera raja veera||composition based on a dagarvani tradition dhrupad a r rahman shankar mahadevan k s chithra and harini,0.418131066517101,Veera Raja Veera,"Composition Based on a Dagarvani Tradition Dhrupad, A.R. Rahman, Shankar Mahadevan, K.S. Chithra, and Harini",Ponniyin Selvan Part-2 (Original Motion Picture Soundtrack),
+Content-Based Filtering,dummy_user_64,3,text::needhane||pa vijay yuvan shankar raja,0.41271477813203084,Needhane,"Pa. Vijay, Yuvan Shankar Raja",Sarvam (Original Motion Picture Soundtrack),
+Content-Based Filtering,dummy_user_64,4,text::raajali from 2 0||a r rahman blaaze arjun chandy and sid sriram,0.4074737672300523,"Raajali (From ""2. 0"")","A.R. Rahman, Blaaze, Arjun Chandy, and Sid Sriram",2.0 (Tamil) [Original Motion Picture Soundtrack],
+Content-Based Filtering,dummy_user_64,5,text::pazhagikalaam||hiphop tamizha,0.40377099172962544,Pazhagikalaam,Hiphop Tamizha,Aambala (Original Motion Picture Soundtrack),
+Content-Based Filtering,dummy_user_64,6,text::azhage||hiphop tamizha,0.374277386650036,Azhage,Hiphop Tamizha,Kathakali - Tamil (Original Motion Picture Soundtrack),
+Content-Based Filtering,dummy_user_64,7,text::naane varugiraen||shashaa tirupati sathyaprakash d a r rahman,0.3734001141655784,Naane Varugiraen,"Shashaa Tirupati, Sathyaprakash D, A. R. Rahman",O Kadhal Kanmani (Original Motion Picture Soundtrack),
+Content-Based Filtering,dummy_user_64,8,text::aga naga from ponniyin selvan part 2||shakthisree gopalan a r rahman,0.36145442040842385,Aga Naga (From “Ponniyin Selvan Part-2”),"Shakthisree Gopalan, A. R. Rahman",Aga Naga (From “Ponniyin Selvan Part-2”) (Original Motion Picture Soundtrack),
+Content-Based Filtering,dummy_user_64,9,text::alaikadal from ponniyin selvan part 1||antara nandy a r rahman,0.35970176630990086,"Alaikadal (From ""Ponniyin Selvan Part-1"")","Antara Nandy, A. R. Rahman","Alaikadal (From ""Ponniyin Selvan Part-1"") (Original Motion Picture Soundtrack)",
+Content-Based Filtering,dummy_user_64,10,text::naane varugiraen||a r rahman shashaa tirupati sathya prakash,0.3580606592727348,Naane Varugiraen,"A.R. Rahman, Shashaa Tirupati, Sathya Prakash",O Kadhal Kanmani (Original Motion Picture Soundtrack),
+Content-Based Filtering,dummy_user_65,1,mbid::4b00e893-8b1c-4afd-9606-ee135f5882a6,0.5269007395748309,Intro - Elizabeth Taylor,Taylor Swift,The Life of a Showgirl: Track by Track,4b00e893-8b1c-4afd-9606-ee135f5882a6
+Content-Based Filtering,dummy_user_65,2,mbid::bcee9426-bd2e-4969-981a-9dc3bdf9b0fa,0.5203744184456339,Wood,Taylor Swift,The Life of a Showgirl: Track by Track,bcee9426-bd2e-4969-981a-9dc3bdf9b0fa
+Content-Based Filtering,dummy_user_65,3,mbid::982a47e1-1b5b-4165-a208-2e7e809084be,0.5040360148294921,Intro - Eldest Daughter,Taylor Swift,The Life of a Showgirl: Track by Track,982a47e1-1b5b-4165-a208-2e7e809084be
+Content-Based Filtering,dummy_user_65,4,mbid::bba87b11-c389-4129-a3c2-8689e26bda62,0.4926873896472168,Intro - Father Figure,Taylor Swift,The Life of a Showgirl: Track by Track,bba87b11-c389-4129-a3c2-8689e26bda62
+Content-Based Filtering,dummy_user_65,5,mbid::49179839-8e49-47cb-895e-ec66b455b7b3,0.4247701065931568,In the Stars,Benson Boone,Fireworks & Rollerblades,49179839-8e49-47cb-895e-ec66b455b7b3
+Content-Based Filtering,dummy_user_65,6,mbid::d4175a7b-b9d3-400c-bc12-1a13b340bad1,0.4163480298972071,Love of Mine,Benson Boone,Fireworks & Rollerblades,d4175a7b-b9d3-400c-bc12-1a13b340bad1
+Content-Based Filtering,dummy_user_65,7,mbid::d8e378e4-4076-46eb-8013-bfdab0440c3f,0.3839808799381123,Be Someone,Benson Boone,Fireworks & Rollerblades,d8e378e4-4076-46eb-8013-bfdab0440c3f
+Content-Based Filtering,dummy_user_65,8,mbid::fa90c52e-7f27-4154-a98f-810952de9239,0.3838574355090829,Hello Love,Benson Boone,Fireworks & Rollerblades,fa90c52e-7f27-4154-a98f-810952de9239
+Content-Based Filtering,dummy_user_65,9,mbid::94460b0f-3895-405a-b0fb-b9a0dd90bc90,0.37705123318516415,What Do You Want,Benson Boone,Fireworks & Rollerblades,94460b0f-3895-405a-b0fb-b9a0dd90bc90
+Content-Based Filtering,dummy_user_65,10,mbid::3c16716c-2ffa-4f81-b6f8-4d868705d12e,0.269939711914568,Haunted (Taylor’s version),Taylor Swift,Speak Now (Taylor’s version),3c16716c-2ffa-4f81-b6f8-4d868705d12e
+Content-Based Filtering,dummy_user_66,1,text::feu de bois||damso,0.3181308243307859,Feu de bois,Damso,Lithopédion,
+Content-Based Filtering,dummy_user_66,2,text::petite chatte||vald,0.28658805822598593,Petite chatte,Vald,Vald - Agartha - Screwed and Chopped,
+Content-Based Filtering,dummy_user_66,3,text::neo||vald,0.257843385228711,Neo,Vald,Vald - Agartha - Screwed and Chopped,
+Content-Based Filtering,dummy_user_66,4,text::totem||vald,0.2556966929575225,Totem,Vald,Vald - Agartha - Screwed and Chopped,
+Content-Based Filtering,dummy_user_66,5,text::eurotrap||vald,0.2556966929575225,Eurotrap,Vald,Vald - Agartha - Screwed and Chopped,
+Content-Based Filtering,dummy_user_66,6,text::vitrine||vald,0.2556966929575225,Vitrine,Vald,Vald - Agartha - Screwed and Chopped,
+Content-Based Filtering,dummy_user_66,7,text::animal perdu||la chatte,0.24787901310598492,Animal perdu,La Chatte,Amour futur,
+Content-Based Filtering,dummy_user_66,8,text::kid cudi||vald,0.24191247974558713,Kid Cudi,Vald,Vald - Agartha - Screwed and Chopped,
+Content-Based Filtering,dummy_user_66,9,text::dernier verre||vald,0.23631480141422362,Dernier Verre,Vald,Vald - Agartha - Screwed and Chopped,
+Content-Based Filtering,dummy_user_66,10,text::ma meilleure amie||vald,0.2229819225590624,Ma meilleure amie,Vald,Vald - Agartha - Screwed and Chopped,
+Content-Based Filtering,dummy_user_67,1,text::ansel||modest mouse,0.4562089865419013,Ansel,Modest Mouse,Strangers to Ourselves,
+Content-Based Filtering,dummy_user_67,2,text::we re lucky||modest mouse,0.43460658619458603,We're Lucky,Modest Mouse,The Golden Casket,
+Content-Based Filtering,dummy_user_67,3,text::heart cooks brain||modest mouse,0.42633288552022486,Heart Cooks Brain,Modest Mouse,The Lonesome Crowded West,
+Content-Based Filtering,dummy_user_67,4,text::the world at large||modest mouse,0.4233250205840779,The World At Large,Modest Mouse,Good News For People Who Love Bad News,
+Content-Based Filtering,dummy_user_67,5,text::interstate 8||modest mouse,0.4189266143562701,Interstate 8,Modest Mouse,Building Nothing Out of Something,
+Content-Based Filtering,dummy_user_67,6,text::beach side property||modest mouse,0.415532775816041,Beach Side Property,Modest Mouse,This Is a Long Drive for Someone with Nothing to Think About,
+Content-Based Filtering,dummy_user_67,7,text::satin in a coffin||modest mouse,0.4025621161473571,Satin In A Coffin,Modest Mouse,Good News For People Who Love Bad News,
+Content-Based Filtering,dummy_user_67,8,text::sleep walkin||modest mouse,0.3921259308179591,Sleep Walkin',Modest Mouse,Building Nothing Out of Something,
+Content-Based Filtering,dummy_user_67,9,text::paper thin walls||modest mouse,0.3918888130907172,Paper Thin Walls,Modest Mouse,The Moon & Antarctica,
+Content-Based Filtering,dummy_user_67,10,text::satellite skin||modest mouse,0.3430704915524919,Satellite Skin,Modest Mouse,"No One's First, And You're Next",
+Content-Based Filtering,dummy_user_68,1,text::i got a boy and his name is john||johnny cash with june carter cash,0.4912454942102534,I Got a Boy and His Name Is John,Johnny Cash with June Carter Cash,The Johnny Cash Children’s Album,
+Content-Based Filtering,dummy_user_68,2,text::sunday morning coming down||johnny cash,0.48060847511432647,Sunday Morning Coming Down,Johnny Cash,The Johnny Cash Show,
+Content-Based Filtering,dummy_user_68,3,text::girl from the canyon||johnny cash,0.47869473138732943,Girl From the Canyon,Johnny Cash,Johnny 99,
+Content-Based Filtering,dummy_user_68,4,text::solitary man||johnny cash,0.4622033390219607,Solitary Man,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_68,5,text::banks of the ohio||johnny cash,0.45971622614810764,Banks Of The Ohio,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_68,6,text::the man comes around||johnny cash,0.4556314240581872,The Man Comes Around,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_68,7,text::highway patrolman||johnny cash,0.42375215171041536,Highway Patrolman,Johnny Cash,Johnny 99,
+Content-Based Filtering,dummy_user_68,8,text::just the other side of nowhere||johnny cash,0.41811154072261336,Just The Other Side Of Nowhere,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_68,9,text::where the soul of man never dies||johnny cash,0.4126633255596975,Where The Soul Of Man Never Dies,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_68,10,text::heavy metal don t mean rock roll to me||johnny cash,0.4058093555097615,Heavy Metal (Don’t Mean Rock & Roll to Me),Johnny Cash,Johnny Cash Is Coming to Town,
+Content-Based Filtering,dummy_user_69,1,mbid::873c5719-bc94-4e5d-8e50-fbd77969965c,0.5523398267642954,I'm There With You,Röyksopp,Nebulous Nights - An Ambient Excursion Into Profound Mysteries,873c5719-bc94-4e5d-8e50-fbd77969965c
+Content-Based Filtering,dummy_user_69,2,mbid::5b20eeb5-dcab-4542-b33c-cf92090ea2aa,0.5347875129073817,Dandelion Pleasantries,Röyksopp,Nebulous Nights - An Ambient Excursion Into Profound Mysteries,5b20eeb5-dcab-4542-b33c-cf92090ea2aa
+Content-Based Filtering,dummy_user_69,3,text::we remain hidden consolation||r yksopp pixx,0.5187101333572274,We Remain Hidden / Consolation,Röyksopp & Pixx,Nebulous Nights - An Ambient Excursion Into Profound Mysteries,
+Content-Based Filtering,dummy_user_69,4,mbid::29b13e1a-86d8-4234-a96c-1621f0067f75,0.5016350902192532,The Space Between Stars / Paramnesia,Röyksopp,Nebulous Nights - An Ambient Excursion Into Profound Mysteries,29b13e1a-86d8-4234-a96c-1621f0067f75
+Content-Based Filtering,dummy_user_69,5,text::beyond beyond the weathered gate the head of the statue||r yksopp,0.4494341960046453,Beyond Beyond / The Weathered Gate / The Head of the Statue,Röyksopp,Nebulous Nights - An Ambient Excursion Into Profound Mysteries,
+Content-Based Filtering,dummy_user_69,6,text::home||christian l ffler,0.38969431204422456,Home,Christian Löffler,Until We Meet Again,
+Content-Based Filtering,dummy_user_69,7,mbid::2f7b73a4-be4a-4ce3-b69f-c3159f8c522a,0.38429675398041113,It's Okay,Christian Löffler feat. Adna,Until We Meet Again,2f7b73a4-be4a-4ce3-b69f-c3159f8c522a
+Content-Based Filtering,dummy_user_69,8,mbid::8c53e45f-c0e9-4e66-887a-aa9f798a6018,0.36104248773417014,Islands,Christian Löffler,Until We Meet Again,8c53e45f-c0e9-4e66-887a-aa9f798a6018
+Content-Based Filtering,dummy_user_69,9,text::our rhythm||christian l ffler,0.3574657850752189,Our Rhythm,Christian Löffler,Until We Meet Again,
+Content-Based Filtering,dummy_user_69,10,text::nothing feat adna||christian l ffler adna,0.3549924041236924,Nothing (feat. Adna),"Christian Löffler, Adna",Until We Meet Again,
+Content-Based Filtering,dummy_user_7,1,mbid::e374d8c3-da4b-42ce-84dd-26f7236907c3,0.14619139184742425,back to friends,sombr,I Barely Know Her,e374d8c3-da4b-42ce-84dd-26f7236907c3
+Content-Based Filtering,dummy_user_7,2,text::w o u||gems,0.12654763398300578,w/o u,GEMS,Kill the One You Love,
+Content-Based Filtering,dummy_user_7,3,mbid::78be434c-0908-458f-9693-f16cdebb68ef,0.12613882660754347,The Less I Know the Better,Tame Impala,Currents,78be434c-0908-458f-9693-f16cdebb68ef
+Content-Based Filtering,dummy_user_7,4,text::undressed||sombr,0.12411461119469701,undressed,sombr,I Barely Know Her,
+Content-Based Filtering,dummy_user_7,5,text::you got me like||nic d,0.11463625397776048,You Got Me Like,Nic D,You Got Me Like,
+Content-Based Filtering,dummy_user_7,6,text::the more i try to trace you forthwith the less i want to know where to find you||eleventwelfth,0.11395015662001388,"the more i try to trace you forthwith, the less i want to know where to find you",eleventwelfth,Album,
+Content-Based Filtering,dummy_user_7,7,text::you me||evl n,0.1113291895340689,You & Me,EVL-N,You & Me,
+Content-Based Filtering,dummy_user_7,8,text::12 to 12||sombr,0.10629671314251357,12 to 12,sombr,I Barely Know Her,
+Content-Based Filtering,dummy_user_7,9,text::mono no aware||mattia cupelli,0.10440344462549275,MONO NO AWARE,Mattia Cupelli,UNDERNEATH,
+Content-Based Filtering,dummy_user_7,10,text::like i love you megan fox tribute||r i o,0.10164783711362137,Like I Love You ( Megan Fox tribute ),R.I.O.,,
+Content-Based Filtering,dummy_user_70,1,text::end of the world||yoko shimomura,0.49877931916002943,End of the World,Yoko Shimomura,KINGDOM HEARTS -HD 1.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_70,2,text::the home of dragons||yoko shimomura,0.48507822271894185,The Home of Dragons,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_70,3,mbid::34527457-c29f-42ca-a15a-b471902ca61f,0.45864805303947265,Arabian Dream,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),34527457-c29f-42ca-a15a-b471902ca61f
+Content-Based Filtering,dummy_user_70,4,text::arabian dream||yoko shimomura,0.45864805303947265,Arabian Dream,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_70,5,text::a walk in andante||yoko shimomura,0.4453285041997248,A Walk in Andante,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_70,6,text::lazy afternoons||yoko shimomura,0.44185084969309785,Lazy Afternoons,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_70,7,text::floating in bliss||yoko shimomura,0.4344640808527466,Floating in Bliss,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_70,8,text::arabian daydream||yoko shimomura,0.43148535367817786,Arabian Daydream,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_70,9,text::asteroid attack||yoko shimomura,0.43148535367817786,Asteroid Attack,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_70,10,text::desire for all that is lost||yoko shimomura,0.41552435067762233,Desire for All That Is Lost,Yoko Shimomura,KINGDOM HEARTS -HD 2.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,dummy_user_8,1,text::rong weicknes||fievel is glauque,0.2866977289140926,Rong Weicknes,Fievel Is Glauque,Rong Weicknes,
+Content-Based Filtering,dummy_user_8,2,mbid::662f1fff-40dc-412b-8d13-4f4c7110fb67,0.2835214674721181,Asthenia (live),Immortal Onion,Ocelot of Salvation | Live in Sopot,662f1fff-40dc-412b-8d13-4f4c7110fb67
+Content-Based Filtering,dummy_user_8,3,mbid::37bd24da-dcd5-418f-a22d-998fa849cb5d,0.2835214674721181,Torpor (live),Immortal Onion,Ocelot of Salvation | Live in Sopot,37bd24da-dcd5-418f-a22d-998fa849cb5d
+Content-Based Filtering,dummy_user_8,4,text::kayfabe||fievel is glauque,0.26219749015748534,Kayfabe,Fievel Is Glauque,Rong Weicknes,
+Content-Based Filtering,dummy_user_8,5,text::my oubliette||fievel is glauque,0.258699174952703,My Oubliette,Fievel Is Glauque,Rong Weicknes,
+Content-Based Filtering,dummy_user_8,6,text::take me to the city||moron police,0.2584475434690993,Take Me to the City,Moron Police,Pachinko,
+Content-Based Filtering,dummy_user_8,7,text::great blues||fievel is glauque,0.2566082234240665,Great Blues,Fievel Is Glauque,Rong Weicknes,
+Content-Based Filtering,dummy_user_8,8,text::i m scanning things i can t see||fievel is glauque,0.25461076487287354,I'm Scanning Things I Can't See,Fievel Is Glauque,Rong Weicknes,
+Content-Based Filtering,dummy_user_8,9,text::the demon of unreality limping like a dog||the callous daoboys,0.2531123314737879,The Demon of Unreality Limping Like a Dog,The Callous Daoboys,I Don’t Want to See You in Heaven,
+Content-Based Filtering,dummy_user_8,10,text::the living weight of the world||terralgia,0.24872748943210626,The Living Weight Of The World,Terralgia,The Living Weight Of The World,
+Content-Based Filtering,dummy_user_9,1,text::call of the wild||johnny cash,0.5525059453541766,Call of the Wild,Johnny Cash,The Johnny Cash Children’s Album,
+Content-Based Filtering,dummy_user_9,2,text::sunday morning coming down||johnny cash,0.44792246710227734,Sunday Morning Coming Down,Johnny Cash,The Johnny Cash Show,
+Content-Based Filtering,dummy_user_9,3,text::i got a boy and his name is john||johnny cash with june carter cash,0.44737402377090946,I Got a Boy and His Name Is John,Johnny Cash with June Carter Cash,The Johnny Cash Children’s Album,
+Content-Based Filtering,dummy_user_9,4,text::girl from the canyon||johnny cash,0.44336870006675677,Girl From the Canyon,Johnny Cash,Johnny 99,
+Content-Based Filtering,dummy_user_9,5,text::the man comes around||johnny cash,0.43937387453373145,The Man Comes Around,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_9,6,text::solitary man||johnny cash,0.42973072306123866,Solitary Man,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_9,7,text::where the soul of man never dies||johnny cash,0.41633822967762313,Where The Soul Of Man Never Dies,Johnny Cash,Unearthed,
+Content-Based Filtering,dummy_user_9,8,text::ghost riders in the sky||johnny cash,0.40339811871240244,(Ghost) Riders in the Sky,Johnny Cash,The Great Lost Performance,
+Content-Based Filtering,dummy_user_9,9,text::highway patrolman||johnny cash,0.3950721928816576,Highway Patrolman,Johnny Cash,Johnny 99,
+Content-Based Filtering,dummy_user_9,10,text::just as i am||johnny cash,0.38984528745454805,Just As I Am,Johnny Cash,Unearthed,
+Content-Based Filtering,ercd,1,text::durag activity with travis scott||baby keem travis scott,0.16319808124538804,durag activity (with Travis Scott),"Baby Keem, Travis Scott",The Melodic Blue (Deluxe),
+Content-Based Filtering,ercd,2,text::my collar s blue but my neck is red||johnson blue collar anthem lyrics,0.14718804638679875,my collar's blue but my neck is red,Johnson - Blue Collar Anthem (Lyrics),,
+Content-Based Filtering,ercd,3,text::i m good blue||david guetta bebe rexha,0.14361731694369836,I'm Good (Blue),David Guetta & Bebe Rexha,I’m Good (Blue),
+Content-Based Filtering,ercd,4,text::end love||ok go,0.137941865604746,End Love,OK Go,Of the Blue Colour of the Sky,
+Content-Based Filtering,ercd,5,mbid::7b0ccd88-be61-4cbe-b33c-84326ccb07b0,0.12772866141082737,BLUE,Billie Eilish,HIT ME HARD AND SOFT,7b0ccd88-be61-4cbe-b33c-84326ccb07b0
+Content-Based Filtering,ercd,6,text::circle with me||spiritbox,0.12668504943419048,Circle With Me,Spiritbox,Eternal Blue,
+Content-Based Filtering,ercd,7,text::the summit||spiritbox,0.12509038432256117,The Summit,Spiritbox,Eternal Blue,
+Content-Based Filtering,ercd,8,text::an interlude||atreyu,0.12308908086010292,An Interlude,Atreyu,The Curse,
+Content-Based Filtering,ercd,9,text::issues||baby keem,0.12067828149348468,issues,Baby Keem,The Melodic Blue (Deluxe),
+Content-Based Filtering,ercd,10,mbid::745bc191-03f6-442f-b56a-1df38816aa49,0.12027335806317507,Mr Electric Blue,Benson Boone,American Heart,745bc191-03f6-442f-b56a-1df38816aa49
+Content-Based Filtering,foz,1,text::we will rock you||queen,0.2793085937905903,We Will Rock You,Queen,"Greatest Hits I, II & III: The Platinum Collection",
+Content-Based Filtering,foz,2,text::somebody to love||queen,0.2763962672843938,Somebody to Love,Queen,Greatest Hits,
+Content-Based Filtering,foz,3,mbid::a52309e7-7471-43d7-876e-b198fa6c3a20,0.27046640225226015,Man in the Mirror,Michael Jackson,Bad,a52309e7-7471-43d7-876e-b198fa6c3a20
+Content-Based Filtering,foz,4,text::you re my best friend||queen,0.26164404922625034,You’re My Best Friend,Queen,Greatest Hits,
+Content-Based Filtering,foz,5,text::killer queen||queen,0.24665175211885296,Killer Queen,Queen,Greatest Hits,
+Content-Based Filtering,foz,6,text::rock with you single version||michael jackson,0.24191019901616032,Rock with You - Single Version,Michael Jackson,Off the Wall,
+Content-Based Filtering,foz,7,mbid::778e7766-3e46-4b4a-9313-00e260e76c3e,0.24024343755181435,Another Part of Me,Michael Jackson,Bad,778e7766-3e46-4b4a-9313-00e260e76c3e
+Content-Based Filtering,foz,8,text::i want you back||the jackson 5,0.2332163750225602,I Want You Back,The Jackson 5,Diana Ross Presents The Jackson 5,
+Content-Based Filtering,foz,9,text::another one bites the dust||queen,0.2222091460860048,Another One Bites the Dust,Queen,"Greatest Hits I, II & III: The Platinum Collection",
+Content-Based Filtering,foz,10,mbid::0cb204fd-ce20-45da-b5c3-cfcd2f43798a,0.22196087190731084,Todo mi amor eres tu (I Just Can’t Stop Loving You),Michael Jackson,Bad,0cb204fd-ce20-45da-b5c3-cfcd2f43798a
+Content-Based Filtering,fwv,1,text::timeless feat playboi carti||the weeknd playboi carti,0.19156808287331362,Timeless (feat Playboi Carti),"The Weeknd, Playboi Carti",Hurry Up Tomorrow,
+Content-Based Filtering,fwv,2,text::the scar||at the gates,0.12859414392856713,The Scar,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,fwv,3,text::the red in the sky is ours the season to come||at the gates,0.1279613395862371,The Red in the Sky Is Ours / The Season to Come,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,fwv,4,text::how do you dance||yung kai,0.1269396738116178,how do you dance?,yung kai,"stay with the ocean, i'll find you",
+Content-Based Filtering,fwv,5,text::within||at the gates,0.11789086114769948,Within,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,fwv,6,text::neverwhere||at the gates,0.11609152247273737,Neverwhere,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,fwv,7,text::windows||at the gates,0.11609152247273737,Windows,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,fwv,8,text::kingdom gone||at the gates,0.11542626865133428,Kingdom Gone,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,fwv,9,text::through gardens of grief||at the gates,0.11516860490686738,Through Gardens of Grief,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,fwv,10,text::rock that body||black eyed peas,0.11400953659059596,Rock That Body,Black Eyed Peas,THE E.N.D. (THE ENERGY NEVER DIES) [Deluxe Version],
+Content-Based Filtering,fzacca,1,text::the curse||terralgia,0.30456926759431013,The Curse,Terralgia,The Living Weight Of The World,
+Content-Based Filtering,fzacca,2,text::the curse of the lovely fox||kanemiko,0.28933934783448,The Curse Of The Lovely Fox,kanemiko,The Curse Of The Lovely Fox,
+Content-Based Filtering,fzacca,3,text::narayan||the prodigy,0.2569612350066347,Narayan,The Prodigy,The Fat of the Land - Expanded Edition,
+Content-Based Filtering,fzacca,4,text::mindfields||the prodigy,0.2512326456696453,Mindfields,The Prodigy,The Fat of the Land - Expanded Edition,
+Content-Based Filtering,fzacca,5,text::firestarter||the prodigy,0.2512326456696453,Firestarter,The Prodigy,The Fat of the Land - Expanded Edition,
+Content-Based Filtering,fzacca,6,text::fuel my fire||the prodigy,0.23092877078505303,Fuel My Fire,The Prodigy,The Fat of the Land - Expanded Edition,
+Content-Based Filtering,fzacca,7,text::in a land||the melting minds iklim,0.2284781733782729,In A Land,"The Melting Minds, IKLIM",In A Land,
+Content-Based Filtering,fzacca,8,text::serial thrilla||the prodigy,0.22680053622232532,Serial Thrilla,The Prodigy,The Fat of the Land - Expanded Edition,
+Content-Based Filtering,fzacca,9,text::dream island||alyzea,0.22014659720389188,dream island,alyzea,dream island,
+Content-Based Filtering,fzacca,10,text::ser al thr lla||prod gy,0.219304267543944,Serıal Thrılla,Prodıgy,The Fat Of The Land,
+Content-Based Filtering,ha.mog,1,mbid::f8801069-71b0-4151-b3b6-714e5033c962,0.1842187325426064,hidden love,梶浦由記,El Cazador de la Bruja Original Soundtrack 2,f8801069-71b0-4151-b3b6-714e5033c962
+Content-Based Filtering,ha.mog,2,text::hotel del sol||,0.18318646709447178,hotel del sol,梶浦由記,El Cazador de la Bruja Original Soundtrack 1,
+Content-Based Filtering,ha.mog,3,text::the ripper||,0.182947072913407,the ripper,梶浦由記,El Cazador de la Bruja Original Soundtrack 2,
+Content-Based Filtering,ha.mog,4,text::just for love l a 2||,0.17889272082224789,just for love ~ L.A. #2,梶浦由記,El Cazador de la Bruja Original Soundtrack 2,
+Content-Based Filtering,ha.mog,5,mbid::2d14d72e-01ef-47e7-a025-508f7c9cbcfc,0.16987728033131083,the ballad of a bounty hunter,梶浦由記,El Cazador de la Bruja Original Soundtrack 1,2d14d72e-01ef-47e7-a025-508f7c9cbcfc
+Content-Based Filtering,ha.mog,6,text::ciencia de la lluvia||enjambre,0.16151281398331788,Ciencia De La Lluvia,Enjambre,Daltónico,
+Content-Based Filtering,ha.mog,7,text::lloret de mar||mata,0.1531697257341214,Lloret de Mar,Mata,Lloret de Mar,
+Content-Based Filtering,ha.mog,8,text::pouppee de cire pouppee de son||bal par,0.1530259764338357,"Pouppee De Cire, Pouppee De Son",Bal Paré,Best Of...,
+Content-Based Filtering,ha.mog,9,text::i reach for the sun||emily bindiger,0.15230696057971946,I reach for the sun,Emily Bindiger,El Cazador de la Bruja Original Soundtrack 2,
+Content-Based Filtering,ha.mog,10,mbid::0cb204fd-ce20-45da-b5c3-cfcd2f43798a,0.14897638623165196,Todo mi amor eres tu (I Just Can’t Stop Loving You),Michael Jackson,Bad,0cb204fd-ce20-45da-b5c3-cfcd2f43798a
+Content-Based Filtering,haxe,1,text::gehra hua from dhurandhar||arijit singh irshad kamil armaan khan shashwat sachdev,0.2580621685293321,"Gehra Hua (From ""Dhurandhar"")","Arijit Singh, Irshad Kamil, Armaan Khan, Shashwat Sachdev","Gehra Hua (From ""Dhurandhar"")",
+Content-Based Filtering,haxe,2,text::gehra hua from dhurandhar||shashwat sachdev arijit singh armaan khan and irshad kamil,0.25667363926441783,"Gehra Hua (From ""Dhurandhar"")","Shashwat Sachdev, Arijit Singh, Armaan Khan, and Irshad Kamil","Gehra Hua (From ""Dhurandhar"")",
+Content-Based Filtering,haxe,3,text::cocoa with don toliver||baby keem don toliver,0.18975698676037234,cocoa (with Don Toliver),"Baby Keem, Don Toliver",The Melodic Blue (Deluxe),
+Content-Based Filtering,haxe,4,text::when you me dance||grabbitz,0.16881083549529077,When You & Me Dance,Grabbitz,When You & Me Dance,
+Content-Based Filtering,haxe,5,mbid::3e48bced-3faa-441a-beaa-1bf24a9201b2,0.1584163481648407,Never Gonna Give You Up,Rick Astley,Ultimate Collection,3e48bced-3faa-441a-beaa-1bf24a9201b2
+Content-Based Filtering,haxe,6,text::got to give it up||pharoah sanders,0.1442275798845453,Got to Give It Up,Pharoah Sanders,Love Will Find a Way (Expanded Edition),
+Content-Based Filtering,haxe,7,text::i can t wait to get there||the weeknd,0.13103294552019704,I Can't Wait To Get There,The Weeknd,Hurry Up Tomorrow,
+Content-Based Filtering,haxe,8,text::you me||evl n,0.12875696787521984,You & Me,EVL-N,You & Me,
+Content-Based Filtering,haxe,9,text::give it||helmet,0.12735257892673985,Give It,Helmet,Meantime,
+Content-Based Filtering,haxe,10,text::be still my heart||the postal service,0.12235852272706914,Be Still My Heart,The Postal Service,Give Up,
+Content-Based Filtering,htsnk,1,text::c est une belle journ e the hacker remix||myl ne farmer,0.1359372269468927,C'est une belle journée - The Hacker Remix,Mylène Farmer,Remix XL,
+Content-Based Filtering,htsnk,2,text::so cold remix||breaking benjamin,0.13232332369150776,So Cold - Remix,Breaking Benjamin,We Are Not Alone,
+Content-Based Filtering,htsnk,3,text::hazel eyes remix||bonjr yui,0.12959203441492656,hazel eyes (Remix),Bonjr • YUI,hazel eyes (Remix),
+Content-Based Filtering,htsnk,4,text::saola odesza remix||beat connection odesza,0.1292902556829703,Saola (ODESZA Remix),"Beat Connection, ODESZA",Saola (ODESZA Remix),
+Content-Based Filtering,htsnk,5,text::la diferencia||enjambre,0.12765196713273816,La diferencia,Enjambre,Daños Luz,
+Content-Based Filtering,htsnk,6,text::dokuzu steaka remix||nakiso,0.12641602358547013,DOKUZU - STEAKA Remix,Nakiso,DOKUZU (STEAKA Remix),
+Content-Based Filtering,htsnk,7,text::fendi remix||hellfield niko pandetta macias crackhouse,0.12506045562576845,Fendi - Remix,"Hellfield, Niko Pandetta, Macias, CrackHouse",Fendi (Remix),
+Content-Based Filtering,htsnk,8,text::delete bossfight remix||meganeko,0.12454680884772894,Delete - Bossfight Remix,meganeko,Delete - Bossfight Remix,
+Content-Based Filtering,htsnk,9,text::best friend remix||deco 27,0.12379012365247323,モニタリング (Best Friend Remix),DECO*27,モニタリング (Best Friend Remix),
+Content-Based Filtering,htsnk,10,text::bonetrousle undertale remix||gamechops the living tombstone,0.12001445627910258,Bonetrousle (Undertale Remix),GameChops • The Living Tombstone,Bonetrousle (Undertale Remix),
+Content-Based Filtering,hught,1,mbid::5810454e-fca7-4ef6-9479-2d95e30d85c6,0.20777395269564997,Open Your Ears,Ed Sheeran,Ed Sheeran,5810454e-fca7-4ef6-9479-2d95e30d85c6
+Content-Based Filtering,hught,2,mbid::3bc8deda-3163-45f6-8b38-2ff23ceb4877,0.18427849800063334,In Other Words,Ed Sheeran,Play,3bc8deda-3163-45f6-8b38-2ff23ceb4877
+Content-Based Filtering,hught,3,mbid::f942f4fd-e5ad-43b3-ba4b-e6c0384222ba,0.17965609781701797,Boat,Ed Sheeran,-,f942f4fd-e5ad-43b3-ba4b-e6c0384222ba
+Content-Based Filtering,hught,4,mbid::84ace94b-c3c9-4d65-a5e6-e13efd30084f,0.17423297759603343,Another Love,Tom Odell,Another Love (Tiësto remix),84ace94b-c3c9-4d65-a5e6-e13efd30084f
+Content-Based Filtering,hught,5,mbid::e5ee11e4-ca7c-4cc2-bb22-ef17022ce84c,0.1726768468363647,Dusty,Ed Sheeran,-,e5ee11e4-ca7c-4cc2-bb22-ef17022ce84c
+Content-Based Filtering,hught,6,mbid::ed0b0682-23a9-462b-b57c-264bca3c6414,0.17057580619290083,End of Youth,Ed Sheeran,-,ed0b0682-23a9-462b-b57c-264bca3c6414
+Content-Based Filtering,hught,7,mbid::2c80bca2-06b4-4026-9759-640358520a8a,0.14604520446798389,Old Phone,Ed Sheeran,Play,2c80bca2-06b4-4026-9759-640358520a8a
+Content-Based Filtering,hught,8,text::tom s diner||annenmaykantereit,0.13856621855020332,Tom's Diner,AnnenMayKantereit,Tom's Diner,
+Content-Based Filtering,hught,9,mbid::9bd18564-2e65-4834-b43f-45308ea9ccea,0.13496668139418955,2step,Ed Sheeran feat. Lil Baby,2step,9bd18564-2e65-4834-b43f-45308ea9ccea
+Content-Based Filtering,hught,10,mbid::fce32245-6c4c-4599-984b-d27042434bae,0.12847254839093625,Firefly,Ed Sheeran,Loose Change,fce32245-6c4c-4599-984b-d27042434bae
+Content-Based Filtering,mhor,1,text::around the world la la la la la||a touch of class,0.13372820737423108,Around the World (La la la la La),A Touch of Class,Fetenhits - One Hit Wonder (Best Of),
+Content-Based Filtering,mhor,2,text::just for love l a 2||,0.11202689635758797,just for love ~ L.A. #2,梶浦由記,El Cazador de la Bruja Original Soundtrack 2,
+Content-Based Filtering,mhor,3,text::l amour toujours remix dj flower||gigi d agostino,0.09551519153012585,L' Amour Toujours Remix Dj Flower,Gigi D'Agostino,,
+Content-Based Filtering,mhor,4,text::l a woman||the doors,0.09464804264002327,L.A. Woman,The Doors,L.A. Woman,
+Content-Based Filtering,mhor,5,text::hard on you||flotsam and jetsam,0.08861282946640452,Hard On You,Flotsam and Jetsam,No Place for Disgrace,
+Content-Based Filtering,mhor,6,text::mi razon de ser||griss romero pedro pablo pe a,0.08750674758219025,Mi Razon De Ser,Griss Romero • Pedro Pablo Peña,Mis Canciones de la Web,
+Content-Based Filtering,mhor,7,mbid::583bdc51-88f8-4e2f-941a-0291f1dfddc6,0.08570518775913799,It’s a Hard Life,Queen,Greatest Hits I & II,583bdc51-88f8-4e2f-941a-0291f1dfddc6
+Content-Based Filtering,mhor,8,mbid::e7909a01-bf9c-47f6-90ea-52c775f05696,0.08208370129463417,La dolce vita,Alice et Moi,Photographie,e7909a01-bf9c-47f6-90ea-52c775f05696
+Content-Based Filtering,mhor,9,mbid::58771756-6292-4ae3-8663-d0f78403cc35,0.08017781155218195,Le Départ,L’Impératrice,Odyssée,58771756-6292-4ae3-8663-d0f78403cc35
+Content-Based Filtering,mhor,10,text::||la la larks,0.07876020522174852,さよならワルツ,la la larks,Culture Vulture,
+Content-Based Filtering,mhzen,1,text::the red in the sky is ours the season to come||at the gates,0.22808499119612416,The Red in the Sky Is Ours / The Season to Come,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,mhzen,2,mbid::68df0baf-0f99-4f45-805a-1ba3ae07c160,0.22589277838791677,"King André, the Smuggler King",Michael Land,The Curse of Monkey Island,68df0baf-0f99-4f45-805a-1ba3ae07c160
+Content-Based Filtering,mhzen,3,text::the scar||at the gates,0.21697505067880132,The Scar,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,mhzen,4,text::night comes blood black||at the gates,0.19896171464092988,"Night Comes, Blood Black",At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,mhzen,5,text::city of screaming statues||at the gates,0.19219376157372514,City of Screaming Statues,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,mhzen,6,text::believe||the bravery,0.18878721879140095,Believe,The Bravery,The Sun And The Moon,
+Content-Based Filtering,mhzen,7,text::the curse||terralgia,0.1881800724792294,The Curse,Terralgia,The Living Weight Of The World,
+Content-Based Filtering,mhzen,8,text::within||at the gates,0.1865459837595771,Within,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,mhzen,9,text::windows||at the gates,0.18369877915041802,Windows,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,mhzen,10,text::neverwhere||at the gates,0.18369877915041802,Neverwhere,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,ohhh,1,text::the dawn of man continuous mix||mattia cupelli,0.1840028627716831,The Dawn of Man (Continuous Mix),Mattia Cupelli,THE DAWN OF MAN,
+Content-Based Filtering,ohhh,2,text::dawn of possession||immolation,0.16570626961544416,Dawn of Possession,Immolation,Dawn Of Possession,
+Content-Based Filtering,ohhh,3,text::dance with the devil||breaking benjamin,0.15550310222511898,Dance With The Devil,Breaking Benjamin,Phobia (Explicit Version),
+Content-Based Filtering,ohhh,4,text::dragon||king gizzard the lizard wizard,0.14995714353728393,Dragon,King Gizzard & The Lizard Wizard,"PetroDragonic Apocalypse; or, Dawn of Eternal Night: An Annihilation of Planet Earth and the Beginning of Merciless Damnation",
+Content-Based Filtering,ohhh,5,text::witchcraft||king gizzard the lizard wizard,0.14856805867449027,Witchcraft,King Gizzard & The Lizard Wizard,"PetroDragonic Apocalypse; or, Dawn of Eternal Night: An Annihilation of Planet Earth and the Beginning of Merciless Damnation",
+Content-Based Filtering,ohhh,6,text::call from the grave||bathory,0.14823806969991826,Call From the Grave,Bathory,Under the Sign of the Black Mark,
+Content-Based Filtering,ohhh,7,text::not to call the police||karate,0.1476003585496751,Not To Call The Police,Karate,The Bed Is In The Ocean,
+Content-Based Filtering,ohhh,8,text::archetypes||mattia cupelli,0.1456911222252641,Archetypes,Mattia Cupelli,THE DAWN OF MAN,
+Content-Based Filtering,ohhh,9,text::gila monster||king gizzard the lizard wizard,0.1439955711794496,Gila Monster,King Gizzard & The Lizard Wizard,"PetroDragonic Apocalypse; or, Dawn of Eternal Night: An Annihilation of Planet Earth and the Beginning of Merciless Damnation",
+Content-Based Filtering,ohhh,10,text::the red in the sky is ours the season to come||at the gates,0.14159639877483246,The Red in the Sky Is Ours / The Season to Come,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,ohmz,1,text::digital black||king gizzard the lizard wizard,0.180360183399005,Digital Black,King Gizzard & The Lizard Wizard,Murder of the Universe,
+Content-Based Filtering,ohmz,2,text::first breath after coma||explosions in the sky,0.17841866402715217,First Breath After Coma,Explosions In The Sky,The Earth Is Not a Cold Dead Place,
+Content-Based Filtering,ohmz,3,text::not to call the police||karate,0.1654162524246852,Not To Call The Police,Karate,The Bed Is In The Ocean,
+Content-Based Filtering,ohmz,4,text::from the pinnacle to the pit||ghost,0.16447261934906815,From The Pinnacle To The Pit,Ghost,Meliora (Deluxe Edition),
+Content-Based Filtering,ohmz,5,text::the castle in the air||king gizzard and the lizard wizard,0.16124187211138197,The Castle In The Air,King Gizzard And The Lizard Wizard,Polygondwanaland,
+Content-Based Filtering,ohmz,6,text::narayan||the prodigy,0.1555240585960842,Narayan,The Prodigy,The Fat of the Land - Expanded Edition,
+Content-Based Filtering,ohmz,7,mbid::b437ae47-3ef7-4a24-b867-6a18ff455c50,0.15481860591498278,The Prophecy,Howard Shore,The Lord of the Rings: The Fellowship of the Ring,b437ae47-3ef7-4a24-b867-6a18ff455c50
+Content-Based Filtering,ohmz,8,text::firestarter||the prodigy,0.15205686844307986,Firestarter,The Prodigy,The Fat of the Land - Expanded Edition,
+Content-Based Filtering,ohmz,9,text::mindfields||the prodigy,0.15205686844307986,Mindfields,The Prodigy,The Fat of the Land - Expanded Edition,
+Content-Based Filtering,ohmz,10,mbid::bc8afdcc-08a8-4d7c-af7a-101b10c72478,0.14949598442026135,The Scientist,Coldplay,A Rush of Blood to the Head (instrumental),bc8afdcc-08a8-4d7c-af7a-101b10c72478
+Content-Based Filtering,ohso4,1,text::a god s machine||nightmargin,0.15094210477376369,A God's Machine,Nightmargin,Oneshot (Original Game Soundtrack),
+Content-Based Filtering,ohso4,2,text::into the light||nightmargin,0.1465023241462523,Into The Light,Nightmargin,Oneshot (Original Game Soundtrack),
+Content-Based Filtering,ohso4,3,text::the prophecy||nightmargin,0.1408699064512752,The Prophecy,Nightmargin,Oneshot (Original Game Soundtrack),
+Content-Based Filtering,ohso4,4,mbid::db5048af-ddbf-40e4-be46-9246c5d20d5b,0.13312394590690096,The Art of Letting Go,gnash,The Art of Letting Go,db5048af-ddbf-40e4-be46-9246c5d20d5b
+Content-Based Filtering,ohso4,5,text::my burden is light||nightmargin,0.13295293067550654,My Burden Is Light,Nightmargin,Oneshot (Original Game Soundtrack),
+Content-Based Filtering,ohso4,6,text::end of the world||yoko shimomura,0.13149042397166508,End of the World,Yoko Shimomura,KINGDOM HEARTS -HD 1.5 ReMIX- (Original Soundtrack),
+Content-Based Filtering,ohso4,7,text::phosphor||nightmargin,0.1241069815832302,Phosphor,Nightmargin,Oneshot (Original Game Soundtrack),
+Content-Based Filtering,ohso4,8,text::just for love l a 2||,0.12398372201275447,just for love ~ L.A. #2,梶浦由記,El Cazador de la Bruja Original Soundtrack 2,
+Content-Based Filtering,ohso4,9,text::meet me on the equinox||death cab for cutie,0.12103588846206664,Meet Me on the Equinox,Death Cab for Cutie,The Twilight Saga: New Moon: Original Motion Picture Soundtrack,
+Content-Based Filtering,ohso4,10,text::distant||nightmargin,0.11862395298229349,Distant,Nightmargin,Oneshot (Original Game Soundtrack),
+Content-Based Filtering,onoh,1,text::payphone||maroon 5 wiz khalifa,0.21471451084239795,Payphone,"Maroon 5, Wiz Khalifa",Overexposed Track By Track,
+Content-Based Filtering,onoh,2,text::the end of avatar||the track team,0.20646371871382566,The End of Avatar,The Track Team,Avatar: The Last Airbender Soundtrack,
+Content-Based Filtering,onoh,3,text::by the light of the moon||seven lions kerli,0.20509838537773892,By the Light of the Moon,"Seven Lions, Kerli",By the Light of the Moon,
+Content-Based Filtering,onoh,4,text::blank space||taylor swift,0.203423164533518,Blank Space,Taylor Swift,1989 (Deluxe),
+Content-Based Filtering,onoh,5,text::the avatar s love||the track team,0.19773445036393708,The Avatar's Love,The Track Team,Avatar: The Last Airbender Soundtrack,
+Content-Based Filtering,onoh,6,text::taylor||jess yaffa,0.19335406047044673,Taylor,Jess Yaffa,Taylor,
+Content-Based Filtering,onoh,7,text::end love||ok go,0.1918624659036277,End Love,OK Go,Of the Blue Colour of the Sky,
+Content-Based Filtering,onoh,8,text::mystery of love from the original motion picture call me by your name||sufjan stevens,0.1744503025821313,Mystery of Love (From the Original Motion Picture “Call Me by Your Name”),Sufjan Stevens,Mystery of Love (From the Original Motion Picture “Call Me by Your Name”),
+Content-Based Filtering,onoh,9,mbid::9f09899d-f1dd-40f4-89bd-eef98868828e,0.1743807502979157,The Facts of Life,The Fires of Ork,The Fires of Ork,9f09899d-f1dd-40f4-89bd-eef98868828e
+Content-Based Filtering,onoh,10,text::if by chance||windy city,0.17121263240743562,If by Chance,Windy City,Let Me Ride (Bonus Track Version),
+Content-Based Filtering,rob,1,mbid::ec1d8ab9-41ff-44cd-aaf7-b9f2c4698147,0.21915920247781112,Vortex,Carbon Based Lifeforms,World of Sleepers,ec1d8ab9-41ff-44cd-aaf7-b9f2c4698147
+Content-Based Filtering,rob,2,mbid::237dea1d-fb2c-4137-bdd7-a2a6f93936b7,0.21915920247781112,Gryning,Carbon Based Lifeforms,World of Sleepers,237dea1d-fb2c-4137-bdd7-a2a6f93936b7
+Content-Based Filtering,rob,3,mbid::5cf786bb-58b6-4d24-9f56-41fe6b8a1b29,0.21633693412817379,Abiogenesis,Carbon Based Lifeforms,World of Sleepers,5cf786bb-58b6-4d24-9f56-41fe6b8a1b29
+Content-Based Filtering,rob,4,mbid::6682f6af-22eb-49f0-8520-9bf15eca70bb,0.21633693412817379,Photosynthesis,Carbon Based Lifeforms,World of Sleepers,6682f6af-22eb-49f0-8520-9bf15eca70bb
+Content-Based Filtering,rob,5,mbid::37d808bf-694b-4106-84e6-34bbe4fade1f,0.20660441519626602,Set Theory,Carbon Based Lifeforms,World of Sleepers,37d808bf-694b-4106-84e6-34bbe4fade1f
+Content-Based Filtering,rob,6,mbid::d6edfd63-2627-4a69-bfb0-dcdfeb497a9b,0.19245928955446073,Transmission/Intermission,Carbon Based Lifeforms,World of Sleepers,d6edfd63-2627-4a69-bfb0-dcdfeb497a9b
+Content-Based Filtering,rob,7,mbid::2c9b9197-3c1b-4612-bd2d-d0a25cf51243,0.19245928955446073,Erratic Patterns,Carbon Based Lifeforms,World of Sleepers,2c9b9197-3c1b-4612-bd2d-d0a25cf51243
+Content-Based Filtering,rob,8,mbid::8eb01cd7-3374-4a1a-9db3-f0c1abb66453,0.19053950600406966,Proton/Electron,Carbon Based Lifeforms,World of Sleepers,8eb01cd7-3374-4a1a-9db3-f0c1abb66453
+Content-Based Filtering,rob,9,mbid::722bd1e2-8b55-4157-b7a0-e242ea15f89d,0.19053950600406966,Betula Pendula,Carbon Based Lifeforms,World of Sleepers,722bd1e2-8b55-4157-b7a0-e242ea15f89d
+Content-Based Filtering,rob,10,mbid::579d673f-c05d-4354-add9-8f89e36a6742,0.1773709323466894,World of Sleepers,Carbon Based Lifeforms,World of Sleepers,579d673f-c05d-4354-add9-8f89e36a6742
+Content-Based Filtering,sk_mb,1,text::never think||rob pattinson,0.3313904153791116,Never Think,Rob Pattinson,Twilight: Original Motion Picture Soundtrack,
+Content-Based Filtering,sk_mb,2,text::eyes on fire||blue foundation,0.3226146911872972,Eyes on Fire,Blue Foundation,Twilight: Original Motion Picture Soundtrack,
+Content-Based Filtering,sk_mb,3,text::mystery of love from the original motion picture call me by your name||sufjan stevens,0.31658692153064916,Mystery of Love (From the Original Motion Picture “Call Me by Your Name”),Sufjan Stevens,Mystery of Love (From the Original Motion Picture “Call Me by Your Name”),
+Content-Based Filtering,sk_mb,4,text::i caught myself||paramore,0.30922198920382904,I Caught Myself,Paramore,Twilight: Original Motion Picture Soundtrack,
+Content-Based Filtering,sk_mb,5,text::the risk||laufey,0.29931266918916377,The Risk,Laufey,A Big Bold Beautiful Journey (Original Motion Picture Soundtrack),
+Content-Based Filtering,sk_mb,6,text::supermassive black hole||muse,0.29923894426028896,Supermassive Black Hole,Muse,Twilight: Original Motion Picture Soundtrack,
+Content-Based Filtering,sk_mb,7,text::a solitary woman||abel korzeniowski,0.2930173282771233,A Solitary Woman,Abel Korzeniowski,Nocturnal Animals (Original Motion Picture Soundtrack),
+Content-Based Filtering,sk_mb,8,text::bella s lullaby||carter burwell,0.289877666649324,Bella’s Lullaby,Carter Burwell,Twilight: Original Motion Picture Soundtrack,
+Content-Based Filtering,sk_mb,9,text::tremble for my beloved||collective soul,0.27736192092142326,Tremble for My Beloved,Collective Soul,Twilight: Original Motion Picture Soundtrack,
+Content-Based Filtering,sk_mb,10,mbid::8daaabf0-198b-4cd0-a446-20d5264d66ca,0.2761480792205302,Wicked Game,Chris Isaak,Wild at Heart: Original Motion Picture Soundtrack,8daaabf0-198b-4cd0-a446-20d5264d66ca
+Content-Based Filtering,uku,1,mbid::f5466411-2456-4ceb-a6b1-aa357eb39140,0.14225537051277462,Gloria,Laura Branigan,The Complete Atlantic Albums,f5466411-2456-4ceb-a6b1-aa357eb39140
+Content-Based Filtering,uku,2,text::niko and the world machine||nightmargin,0.14183503787467658,Niko and the World Machine,Nightmargin,OneShot (Original Game Soundtrack),
+Content-Based Filtering,uku,3,text::chase the fade b side||saxon,0.14177485734914236,Chase the Fade (B‐Side),Saxon,The Complete Albums 1979–1988,
+Content-Based Filtering,uku,4,mbid::3bb2fb8c-a099-4d40-8e45-f28d1f4da99d,0.14026211627209245,Self Control,Laura Branigan,The Complete Atlantic Albums,3bb2fb8c-a099-4d40-8e45-f28d1f4da99d
+Content-Based Filtering,uku,5,text::the scar||at the gates,0.12469994793046486,The Scar,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,uku,6,text::the red in the sky is ours the season to come||at the gates,0.1202003159213704,The Red in the Sky Is Ours / The Season to Come,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,uku,7,mbid::b437ae47-3ef7-4a24-b867-6a18ff455c50,0.11592272745882908,The Prophecy,Howard Shore,The Lord of the Rings: The Fellowship of the Ring,b437ae47-3ef7-4a24-b867-6a18ff455c50
+Content-Based Filtering,uku,8,text::yesterday don t mean shit||pantera,0.11520321513085094,Yesterday Don't Mean Shit,Pantera,The Complete Albums 1990-2000,
+Content-Based Filtering,uku,9,text::encounter||nightmargin,0.11234147479441714,Encounter,Nightmargin,Oneshot: Solstice (Original Game Soundtrack),
+Content-Based Filtering,uku,10,text::for ex lovers only||black tambourine,0.11132504152786805,For Ex-Lovers Only,Black Tambourine,Complete Recordings,
+Content-Based Filtering,uwu,1,text::not to call the police||karate,0.2435508093143916,Not To Call The Police,Karate,The Bed Is In The Ocean,
+Content-Based Filtering,uwu,2,text::the red in the sky is ours the season to come||at the gates,0.22578487471342115,The Red in the Sky Is Ours / The Season to Come,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,uwu,3,text::the scar||at the gates,0.21270027228386923,The Scar,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,uwu,4,text::through gardens of grief||at the gates,0.2088377772116751,Through Gardens of Grief,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,uwu,5,text::believe||the bravery,0.20527383429137935,Believe,The Bravery,The Sun And The Moon,
+Content-Based Filtering,uwu,6,mbid::b437ae47-3ef7-4a24-b867-6a18ff455c50,0.1990916592164797,The Prophecy,Howard Shore,The Lord of the Rings: The Fellowship of the Ring,b437ae47-3ef7-4a24-b867-6a18ff455c50
+Content-Based Filtering,uwu,7,mbid::8187a771-0e0e-4146-99a2-0e911e668e2e,0.1937154961715653,On the Deck of the Sea Cucumber,Michael Land,The Curse of Monkey Island,8187a771-0e0e-4146-99a2-0e911e668e2e
+Content-Based Filtering,uwu,8,mbid::fe846f9c-54c1-43f4-b60a-197171ef70cd,0.19011880149617083,Part V – The Kiss of the Spider Monkey,Michael Land,The Curse of Monkey Island,fe846f9c-54c1-43f4-b60a-197171ef70cd
+Content-Based Filtering,uwu,9,text::you really got me||the kinks,0.1889584456370672,You Really Got Me,The Kinks,The Best of the Best Air Guitar Albums in the World… Ever!,
+Content-Based Filtering,uwu,10,text::within||at the gates,0.18689034182594397,Within,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,vhnzero,1,mbid::4380d82c-ac54-41d9-b75a-096c59615438,0.2925723622110212,Onwards System,Cell,Onwards System,4380d82c-ac54-41d9-b75a-096c59615438
+Content-Based Filtering,vhnzero,2,mbid::05ae7476-fbfd-4d3e-8200-acdfd1f092ba,0.25915159634101015,Lysergik Funeral Procession,Down,Down II: A Bustle in Your Hedgerow…,05ae7476-fbfd-4d3e-8200-acdfd1f092ba
+Content-Based Filtering,vhnzero,3,mbid::486d12ad-553b-4e8b-bc5b-7447e63a1bbc,0.2164510454791603,Adventure of a Lifetime,Coldplay,A Head Full of Dreams,486d12ad-553b-4e8b-bc5b-7447e63a1bbc
+Content-Based Filtering,vhnzero,4,text::s06 system||the thumpmonks,0.2154059903373969,S06 System,The ThumpMonks,Submachine Complete,
+Content-Based Filtering,vhnzero,5,mbid::8cf4f29d-ffc1-457b-b35f-cbfc4365a5ad,0.1956785389637784,Auxin,Cell,Onwards System,8cf4f29d-ffc1-457b-b35f-cbfc4365a5ad
+Content-Based Filtering,vhnzero,6,mbid::68a6f4bb-9559-4027-9170-4e921a65a891,0.1956785389637784,Figment,Cell,Onwards System,68a6f4bb-9559-4027-9170-4e921a65a891
+Content-Based Filtering,vhnzero,7,mbid::d661fd5e-47e7-4808-a5fd-f513275ced6c,0.1956785389637784,Mi09,Cell,Onwards System,d661fd5e-47e7-4808-a5fd-f513275ced6c
+Content-Based Filtering,vhnzero,8,mbid::d6684c4a-7dd5-48d7-ba42-e6d4fccdcdab,0.1956785389637784,Geiger,Cell,Onwards System,d6684c4a-7dd5-48d7-ba42-e6d4fccdcdab
+Content-Based Filtering,vhnzero,9,text::slow it down||amy macdonald,0.1911358370932671,Slow It Down,Amy Macdonald,Life In A Beautiful Light,
+Content-Based Filtering,vhnzero,10,text::system of artifacts||john ferrara,0.18601527669616566,System of Artifacts,John Ferrara,Skinned Knees and Make Believe,
+Content-Based Filtering,vhsdream,1,text::the red in the sky is ours the season to come||at the gates,0.2095998451894512,The Red in the Sky Is Ours / The Season to Come,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,vhsdream,2,text::the scar||at the gates,0.20204757913809768,The Scar,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,vhsdream,3,text::the curse||terralgia,0.18254313125813784,The Curse,Terralgia,The Living Weight Of The World,
+Content-Based Filtering,vhsdream,4,text::within||at the gates,0.17665693249299574,Within,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,vhsdream,5,text::kingdom gone||at the gates,0.1760024227779848,Kingdom Gone,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,vhsdream,6,text::light up the night||the protomen,0.17500191464175094,Light Up The Night,The Protomen,Act II: The Father of Death,
+Content-Based Filtering,vhsdream,7,mbid::b9d87656-2827-47ce-9962-2c0b2edc25df,0.17488538661001118,The Same Without,Lost Crowns,The Heart Is In the Body,b9d87656-2827-47ce-9962-2c0b2edc25df
+Content-Based Filtering,vhsdream,8,text::city of screaming statues||at the gates,0.17421548403207301,City of Screaming Statues,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,vhsdream,9,text::neverwhere||at the gates,0.17396066199551777,Neverwhere,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,vhsdream,10,text::windows||at the gates,0.17396066199551777,Windows,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,xad,1,mbid::5b1c893a-16da-4e3d-b9b7-6cc57afc360c,0.1159907918087643,Dracula,Tame Impala,Deadbeat,5b1c893a-16da-4e3d-b9b7-6cc57afc360c
+Content-Based Filtering,xad,2,mbid::e374d8c3-da4b-42ce-84dd-26f7236907c3,0.11582180597280337,back to friends,sombr,I Barely Know Her,e374d8c3-da4b-42ce-84dd-26f7236907c3
+Content-Based Filtering,xad,3,text::w o u||gems,0.11332505884892025,w/o u,GEMS,Kill the One You Love,
+Content-Based Filtering,xad,4,mbid::78be434c-0908-458f-9693-f16cdebb68ef,0.1039446934090141,The Less I Know the Better,Tame Impala,Currents,78be434c-0908-458f-9693-f16cdebb68ef
+Content-Based Filtering,xad,5,text::the more i try to trace you forthwith the less i want to know where to find you||eleventwelfth,0.09251060410588602,"the more i try to trace you forthwith, the less i want to know where to find you",eleventwelfth,Album,
+Content-Based Filtering,xad,6,text::know love otr remix||rkcb otr,0.08614572681311734,Know Love - OTR Remix,"RKCB, OTR",Know Love (OTR Remix),
+Content-Based Filtering,xad,7,text::like i love you megan fox tribute||r i o,0.08605988208202008,Like I Love You ( Megan Fox tribute ),R.I.O.,,
+Content-Based Filtering,xad,8,text::w||bongripper,0.08193598617691894,W,Bongripper,Terminal,
+Content-Based Filtering,xad,9,text::something about you odesza remix||hayden james odesza,0.08026604284545859,Something About You - ODESZA Remix,"Hayden James, ODESZA",Something About You (The Remixes),
+Content-Based Filtering,xad,10,text::you got me like||nic d,0.07728199047492701,You Got Me Like,Nic D,You Got Me Like,
+Content-Based Filtering,xamm,1,mbid::b9e8436a-ef5d-4949-af67-f95ce1667f50,0.32295997485379824,I Walk the Line,Johnny Cash,Sings the Songs That Made Him Famous,b9e8436a-ef5d-4949-af67-f95ce1667f50
+Content-Based Filtering,xamm,2,text::the red in the sky is ours the season to come||at the gates,0.24347007545573418,The Red in the Sky Is Ours / The Season to Come,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,xamm,3,text::the scar||at the gates,0.23678230110432766,The Scar,At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,xamm,4,mbid::b437ae47-3ef7-4a24-b867-6a18ff455c50,0.22063022400961618,The Prophecy,Howard Shore,The Lord of the Rings: The Fellowship of the Ring,b437ae47-3ef7-4a24-b867-6a18ff455c50
+Content-Based Filtering,xamm,5,text::the curse||terralgia,0.2184369171178489,The Curse,Terralgia,The Living Weight Of The World,
+Content-Based Filtering,xamm,6,text::night comes blood black||at the gates,0.21656871352799914,"Night Comes, Blood Black",At the Gates,The Red In The Sky Is Ours (Deluxe),
+Content-Based Filtering,xamm,7,mbid::8187a771-0e0e-4146-99a2-0e911e668e2e,0.2151368480982335,On the Deck of the Sea Cucumber,Michael Land,The Curse of Monkey Island,8187a771-0e0e-4146-99a2-0e911e668e2e
+Content-Based Filtering,xamm,8,text::the castle in the air||king gizzard and the lizard wizard,0.2145132907265785,The Castle In The Air,King Gizzard And The Lizard Wizard,Polygondwanaland,
+Content-Based Filtering,xamm,9,text::light up the night||the protomen,0.20993621150629554,Light Up The Night,The Protomen,Act II: The Father of Death,
+Content-Based Filtering,xamm,10,mbid::f2c30a34-9fee-4ee0-ada8-b5d6d41a5b14,0.20498967878186558,In the Belly of the Massive Man-Eating Snake,Michael Land,The Curse of Monkey Island,f2c30a34-9fee-4ee0-ada8-b5d6d41a5b14
+Content-Based Filtering,xan,1,text::final intent||auvic,0.23823110226405392,Final Intent,Auvic,Instruments of Destruction Pt. 2 (Original Game Soundtrack),
+Content-Based Filtering,xan,2,text::around the world||auvic,0.2310570322335969,Around the World,Auvic,Instruments of Destruction Pt. 2 (Original Game Soundtrack),
+Content-Based Filtering,xan,3,text::into the light||nightmargin,0.2269868239863168,Into The Light,Nightmargin,Oneshot (Original Game Soundtrack),
+Content-Based Filtering,xan,4,text::the prophecy||nightmargin,0.2249274355365552,The Prophecy,Nightmargin,Oneshot (Original Game Soundtrack),
+Content-Based Filtering,xan,5,text::mallory s legacy||amine bouhafa,0.22124970322848114,Mallory's Legacy,Amine Bouhafa,The Summit of the Gods (Original Motion Picture Soundtrack),
+Content-Based Filtering,xan,6,text::the first town||yuki kajiura,0.2163446591126729,The First Town,Yuki Kajiura,Sword Art Online - Original Soundtrack Volume 1,
+Content-Based Filtering,xan,7,text::no way||yuki kajiura,0.21420156578600755,No Way,Yuki Kajiura,Sword Art Online - Original Soundtrack Volume 1,
+Content-Based Filtering,xan,8,text::a god s machine||nightmargin,0.21231042713279202,A God's Machine,Nightmargin,Oneshot (Original Game Soundtrack),
+Content-Based Filtering,xan,9,text::embrace the mayhem||auvic,0.21089014797097064,Embrace the Mayhem,Auvic,Instruments of Destruction Pt. 2 (Original Game Soundtrack),
+Content-Based Filtering,xan,10,text::a close battle||yuki kajiura,0.2104242697830675,A Close Battle,Yuki Kajiura,Sword Art Online - Original Soundtrack Volume 1,
